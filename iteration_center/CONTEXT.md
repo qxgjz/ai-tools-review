@@ -1,6 +1,6 @@
 # AIToolCrux Context (auto-generated)
 
-> Generated: 2026-11-28 22:48 UTC
+> Generated: 2026-11-29 23:09 UTC
 > This file is auto-updated by GitHub Actions (context-update.yml)
 
 ## Core Info
@@ -51,7 +51,7 @@
 | Impressions | N/A |
 | CTR | N/A |
 | Avg Ranking | N/A |
-| Report | ga4_ai_channel_regex_20261028.md |
+| Report | ga4_2026-10-20_2026-11-16.md |
 
 ## Audit Findings (pending)
 
