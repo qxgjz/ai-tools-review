@@ -1,6 +1,6 @@
 # AIToolCrux Full Site Audit Report
 
-**Date:** 2026-11-30 01:15:32
+**Date:** 2026-12-01 08:55:34
 **Mode:** Quick
 
 ## Summary
@@ -14,7 +14,7 @@
 | Pages audited | 20 |
 | Technical issues | 5 |
 | Critical issues | 0 |
-| Audit duration | 2.1s |
+| Audit duration | 1.4s |
 | GEO score | 100/100 |
 
 ## Content Quality Details
