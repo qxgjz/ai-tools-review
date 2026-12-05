@@ -1,0 +1,67 @@
+{
+  "aitoolcrux": {
+    "url": "https://aitoolcrux.com/sitemap.xml",
+    "ok": true,
+    "attempts": [
+      {
+        "try": 1,
+        "status": "ERR:ConnectionError",
+        "sec": 49.8
+      },
+      {
+        "try": 2,
+        "status": 200,
+        "bytes": 169180,
+        "sec": 5.7
+      }
+    ],
+    "bytes": 169180
+  },
+  "futurepedia": {
+    "url": "https://futurepedia.io/sitemap.xml",
+    "ok": true,
+    "attempts": [
+      {
+        "try": 1,
+        "status": 200,
+        "bytes": 16524,
+        "sec": 10.2
+      }
+    ],
+    "bytes": 16524
+  },
+  "topai": {
+    "url": "https://topai.tools/sitemap.xml",
+    "ok": false,
+    "attempts": [
+      {
+        "try": 1,
+        "status": "ERR:ConnectionError",
+        "sec": 47.8
+      },
+      {
+        "try": 2,
+        "status": "ERR:ReadTimeout",
+        "sec": 40.3
+      },
+      {
+        "try": 3,
+        "status": "ERR:ReadTimeout",
+        "sec": 40.3
+      },
+      {
+        "try": 4,
+        "status": 404,
+        "bytes": 16143,
+        "sec": 7.8
+      },
+      {
+        "try": 5,
+        "status": 404,
+        "bytes": 16143,
+        "sec": 3.1
+      }
+    ],
+    "bytes": 0
+  }
+}

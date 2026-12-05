@@ -1,0 +1,834 @@
+{
+  "own": {
+    "categories": [
+      "agent",
+      "agent-framework",
+      "agent-runtime",
+      "audio",
+      "chat",
+      "code",
+      "database",
+      "design",
+      "dev-tools",
+      "image",
+      "memory",
+      "observability",
+      "productivity",
+      "rag",
+      "search",
+      "video",
+      "writing"
+    ],
+    "subcategories": [
+      "agent-memory",
+      "agent-orchestration",
+      "agent-platforms",
+      "ai-search",
+      "autonomous-agents",
+      "blog-writers",
+      "code-assistants",
+      "code-review",
+      "deployment",
+      "deployment-platforms",
+      "document-ai",
+      "email",
+      "evaluation",
+      "evaluation-tools",
+      "general-assistants",
+      "knowledge-bases",
+      "knowledge-management",
+      "llm-frameworks",
+      "llm-monitoring",
+      "multi-agent",
+      "note-taking",
+      "observability",
+      "project-management",
+      "prompt-engineering",
+      "rag-frameworks",
+      "research-tools",
+      "search-assistants",
+      "task-automation",
+      "testing",
+      "text-to-image",
+      "text-to-video",
+      "ui-design",
+      "vector-databases",
+      "vector-db",
+      "voice-generators",
+      "web-agents",
+      "workflow-automation"
+    ],
+    "blog_count": 340,
+    "total_sitemap_urls": 960
+  },
+  "competitor": {
+    "futurepedia_cats": 50,
+    "topai_cats": 17
+  },
+  "rows": [
+    {
+      "source": "futurepedia",
+      "category": "ai-agents",
+      "own_category": false,
+      "blog_hits": 9,
+      "blog_sample": [
+        "agenta-ai-review-2026",
+        "ai-agent-vs-chatbot-2026",
+        "ai-agents"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "ai-detection",
+      "own_category": false,
+      "blog_hits": 1,
+      "blog_sample": [
+        "best-ai-detection-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "art",
+      "own_category": false,
+      "blog_hits": 4,
+      "blog_sample": [
+        "best-ai-art-generators-2026",
+        "best-ai-cartoon-generators-2026",
+        "best-ai-tools-for-startups-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "audio-editing",
+      "own_category": false,
+      "blog_hits": 3,
+      "blog_sample": [
+        "ai-image-editing",
+        "best-ai-audio-editing-tools-2026",
+        "best-ai-image-editing-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "audio-generators",
+      "own_category": false,
+      "blog_hits": 27,
+      "blog_sample": [
+        "ai-image-generators",
+        "ai-video-generator-credits-burn-fast-2026",
+        "best-ai-3d-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "automations",
+      "own_category": false,
+      "blog_hits": 4,
+      "blog_sample": [
+        "ai-automation",
+        "best-ai-automation-agents-2026",
+        "best-ai-automation-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "avatar-generator",
+      "own_category": false,
+      "blog_hits": 27,
+      "blog_sample": [
+        "ai-image-generators",
+        "ai-video-generator-credits-burn-fast-2026",
+        "best-ai-3d-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "business",
+      "own_category": false,
+      "blog_hits": 5,
+      "blog_sample": [
+        "ai-business",
+        "best-ai-business-tools-2026",
+        "best-ai-tools-for-business-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "cartoon-generators",
+      "own_category": false,
+      "blog_hits": 27,
+      "blog_sample": [
+        "ai-image-generators",
+        "ai-video-generator-credits-burn-fast-2026",
+        "best-ai-3d-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "chatbots",
+      "own_category": false,
+      "blog_hits": 4,
+      "blog_sample": [
+        "ai-agent-vs-chatbot-2026",
+        "ai-chatbots",
+        "best-ai-chatbot-builders-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "code",
+      "own_category": true,
+      "blog_hits": 7,
+      "blog_sample": [
+        "ai-no-code",
+        "best-ai-code-review-tools-2026",
+        "best-ai-no-code-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "code-assistant",
+      "own_category": false,
+      "blog_hits": 11,
+      "blog_sample": [
+        "ai-assistants",
+        "ai-coding-assistant",
+        "best-ai-coding-assistant-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "copywriting-assistant",
+      "own_category": false,
+      "blog_hits": 11,
+      "blog_sample": [
+        "ai-assistants",
+        "ai-coding-assistant",
+        "best-ai-coding-assistant-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "design-generators",
+      "own_category": false,
+      "blog_hits": 27,
+      "blog_sample": [
+        "ai-image-generators",
+        "ai-video-generator-credits-burn-fast-2026",
+        "best-ai-3d-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "finance",
+      "own_category": false,
+      "blog_hits": 2,
+      "blog_sample": [
+        "ai-finance",
+        "best-ai-finance-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "gaming",
+      "own_category": false,
+      "blog_hits": 1,
+      "blog_sample": [
+        "best-ai-gaming-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "health",
+      "own_category": false,
+      "blog_hits": 4,
+      "blog_sample": [
+        "ai-health",
+        "best-ai-health-apps-2026",
+        "best-ai-health-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "image",
+      "own_category": true,
+      "blog_hits": 7,
+      "blog_sample": [
+        "ai-image",
+        "ai-image-editing",
+        "ai-image-generation"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "image-editing",
+      "own_category": false,
+      "blog_hits": 3,
+      "blog_sample": [
+        "ai-image-editing",
+        "best-ai-audio-editing-tools-2026",
+        "best-ai-image-editing-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "image-generators",
+      "own_category": false,
+      "blog_hits": 27,
+      "blog_sample": [
+        "ai-image-generators",
+        "ai-video-generator-credits-burn-fast-2026",
+        "best-ai-3d-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "logo-generator",
+      "own_category": false,
+      "blog_hits": 27,
+      "blog_sample": [
+        "ai-image-generators",
+        "ai-video-generator-credits-burn-fast-2026",
+        "best-ai-3d-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "marketing",
+      "own_category": false,
+      "blog_hits": 2,
+      "blog_sample": [
+        "ai-marketing",
+        "best-ai-marketing-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "misc-tools",
+      "own_category": false,
+      "blog_hits": 89,
+      "blog_sample": [
+        "ai-coding-tools-comparison-2026",
+        "ai-tools",
+        "ai-tools-comparison-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "music-generator",
+      "own_category": false,
+      "blog_hits": 27,
+      "blog_sample": [
+        "ai-image-generators",
+        "ai-video-generator-credits-burn-fast-2026",
+        "best-ai-3d-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "no-code",
+      "own_category": false,
+      "blog_hits": 7,
+      "blog_sample": [
+        "ai-no-code",
+        "best-ai-code-review-tools-2026",
+        "best-ai-no-code-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "paraphrasing",
+      "own_category": false,
+      "blog_hits": 1,
+      "blog_sample": [
+        "best-ai-paraphrasing-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "personal-assistant",
+      "own_category": false,
+      "blog_hits": 11,
+      "blog_sample": [
+        "ai-assistants",
+        "ai-coding-assistant",
+        "best-ai-coding-assistant-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "portrait-generators",
+      "own_category": false,
+      "blog_hits": 27,
+      "blog_sample": [
+        "ai-image-generators",
+        "ai-video-generator-credits-burn-fast-2026",
+        "best-ai-3d-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "presentations",
+      "own_category": false,
+      "blog_hits": 3,
+      "blog_sample": [
+        "ai-presentation",
+        "best-ai-presentation-generators-2026",
+        "best-ai-presentation-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "productivity",
+      "own_category": true,
+      "blog_hits": 2,
+      "blog_sample": [
+        "ai-productivity",
+        "best-ai-productivity-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "project-management",
+      "own_category": true,
+      "blog_hits": 2,
+      "blog_sample": [
+        "ai-project-management",
+        "best-ai-project-management-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "prompt-generators",
+      "own_category": false,
+      "blog_hits": 27,
+      "blog_sample": [
+        "ai-image-generators",
+        "ai-video-generator-credits-burn-fast-2026",
+        "best-ai-3d-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "research-assistant",
+      "own_category": false,
+      "blog_hits": 11,
+      "blog_sample": [
+        "ai-assistants",
+        "ai-coding-assistant",
+        "best-ai-coding-assistant-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "social-media",
+      "own_category": false,
+      "blog_hits": 2,
+      "blog_sample": [
+        "ai-media",
+        "best-ai-social-media-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "spreadsheet-assistant",
+      "own_category": false,
+      "blog_hits": 11,
+      "blog_sample": [
+        "ai-assistants",
+        "ai-coding-assistant",
+        "best-ai-coding-assistant-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "sql-assistant",
+      "own_category": false,
+      "blog_hits": 11,
+      "blog_sample": [
+        "ai-assistants",
+        "ai-coding-assistant",
+        "best-ai-coding-assistant-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "storyteller",
+      "own_category": false,
+      "blog_hits": 1,
+      "blog_sample": [
+        "best-ai-storyteller-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "text-generators",
+      "own_category": false,
+      "blog_hits": 27,
+      "blog_sample": [
+        "ai-image-generators",
+        "ai-video-generator-credits-burn-fast-2026",
+        "best-ai-3d-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "text-to-image",
+      "own_category": true,
+      "blog_hits": 7,
+      "blog_sample": [
+        "ai-image",
+        "ai-image-editing",
+        "ai-image-generation"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "text-to-speech",
+      "own_category": false,
+      "blog_hits": 1,
+      "blog_sample": [
+        "best-ai-text-to-speech-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "text-to-video",
+      "own_category": true,
+      "blog_hits": 9,
+      "blog_sample": [
+        "ai-video",
+        "ai-video-generator-credits-burn-fast-2026",
+        "best-ai-text-to-video-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "transcriber",
+      "own_category": false,
+      "blog_hits": 0,
+      "blog_sample": [],
+      "gap": true
+    },
+    {
+      "source": "futurepedia",
+      "category": "translators",
+      "own_category": false,
+      "blog_hits": 1,
+      "blog_sample": [
+        "best-ai-translators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "video",
+      "own_category": true,
+      "blog_hits": 9,
+      "blog_sample": [
+        "ai-video",
+        "ai-video-generator-credits-burn-fast-2026",
+        "best-ai-text-to-video-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "video-editing",
+      "own_category": false,
+      "blog_hits": 3,
+      "blog_sample": [
+        "ai-image-editing",
+        "best-ai-audio-editing-tools-2026",
+        "best-ai-image-editing-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "video-enhancer",
+      "own_category": false,
+      "blog_hits": 1,
+      "blog_sample": [
+        "best-ai-video-enhancers-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "video-generators",
+      "own_category": false,
+      "blog_hits": 27,
+      "blog_sample": [
+        "ai-image-generators",
+        "ai-video-generator-credits-burn-fast-2026",
+        "best-ai-3d-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "website-builders",
+      "own_category": false,
+      "blog_hits": 3,
+      "blog_sample": [
+        "best-ai-chatbot-builders-2026",
+        "best-ai-resume-builders-2026",
+        "best-ai-website-builders-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "workflows",
+      "own_category": false,
+      "blog_hits": 1,
+      "blog_sample": [
+        "best-ai-workflow-automation-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "futurepedia",
+      "category": "writing-generators",
+      "own_category": false,
+      "blog_hits": 27,
+      "blog_sample": [
+        "ai-image-generators",
+        "ai-video-generator-credits-burn-fast-2026",
+        "best-ai-3d-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "topai",
+      "category": "3d",
+      "own_category": false,
+      "blog_hits": 2,
+      "blog_sample": [
+        "ai-3d",
+        "best-ai-3d-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "topai",
+      "category": "ai-agents",
+      "own_category": false,
+      "blog_hits": 9,
+      "blog_sample": [
+        "agenta-ai-review-2026",
+        "ai-agent-vs-chatbot-2026",
+        "ai-agents"
+      ],
+      "gap": false
+    },
+    {
+      "source": "topai",
+      "category": "ai-assistant",
+      "own_category": false,
+      "blog_hits": 11,
+      "blog_sample": [
+        "ai-assistants",
+        "ai-coding-assistant",
+        "best-ai-coding-assistant-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "topai",
+      "category": "chatbot-builder",
+      "own_category": false,
+      "blog_hits": 3,
+      "blog_sample": [
+        "best-ai-chatbot-builders-2026",
+        "best-ai-resume-builders-2026",
+        "best-ai-website-builders-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "topai",
+      "category": "code-assistant",
+      "own_category": false,
+      "blog_hits": 11,
+      "blog_sample": [
+        "ai-assistants",
+        "ai-coding-assistant",
+        "best-ai-coding-assistant-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "topai",
+      "category": "content-creation",
+      "own_category": false,
+      "blog_hits": 0,
+      "blog_sample": [],
+      "gap": true
+    },
+    {
+      "source": "topai",
+      "category": "development",
+      "own_category": false,
+      "blog_hits": 2,
+      "blog_sample": [
+        "ai-development",
+        "how-to-use-cursor-for-react-development"
+      ],
+      "gap": false
+    },
+    {
+      "source": "topai",
+      "category": "image-generation",
+      "own_category": false,
+      "blog_hits": 1,
+      "blog_sample": [
+        "ai-image-generation"
+      ],
+      "gap": false
+    },
+    {
+      "source": "topai",
+      "category": "interview-preparation",
+      "own_category": false,
+      "blog_hits": 0,
+      "blog_sample": [],
+      "gap": true
+    },
+    {
+      "source": "topai",
+      "category": "life-assistant",
+      "own_category": false,
+      "blog_hits": 11,
+      "blog_sample": [
+        "ai-assistants",
+        "ai-coding-assistant",
+        "best-ai-coding-assistant-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "topai",
+      "category": "music",
+      "own_category": false,
+      "blog_hits": 2,
+      "blog_sample": [
+        "ai-music",
+        "best-ai-music-generators-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "topai",
+      "category": "personal-assistant",
+      "own_category": false,
+      "blog_hits": 11,
+      "blog_sample": [
+        "ai-assistants",
+        "ai-coding-assistant",
+        "best-ai-coding-assistant-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "topai",
+      "category": "presentations",
+      "own_category": false,
+      "blog_hits": 3,
+      "blog_sample": [
+        "ai-presentation",
+        "best-ai-presentation-generators-2026",
+        "best-ai-presentation-tools-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "topai",
+      "category": "shopping-assistants",
+      "own_category": false,
+      "blog_hits": 11,
+      "blog_sample": [
+        "ai-assistants",
+        "ai-coding-assistant",
+        "best-ai-coding-assistant-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "topai",
+      "category": "study-assistant",
+      "own_category": false,
+      "blog_hits": 11,
+      "blog_sample": [
+        "ai-assistants",
+        "ai-coding-assistant",
+        "best-ai-coding-assistant-2026"
+      ],
+      "gap": false
+    },
+    {
+      "source": "topai",
+      "category": "video-generation",
+      "own_category": false,
+      "blog_hits": 1,
+      "blog_sample": [
+        "ai-image-generation"
+      ],
+      "gap": false
+    },
+    {
+      "source": "topai",
+      "category": "writing-assistant",
+      "own_category": false,
+      "blog_hits": 11,
+      "blog_sample": [
+        "ai-assistants",
+        "ai-coding-assistant",
+        "best-ai-coding-assistant-2026"
+      ],
+      "gap": false
+    }
+  ]
+}

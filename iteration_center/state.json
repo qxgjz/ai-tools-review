@@ -640,7 +640,7 @@
       "response": "immediate"
     }
   },
-  "last_updated": "2026-12-05T08:40:58",
+  "last_updated": "2026-12-05T09:21:51",
   "completed_tasks": [
     {
       "id": "GEO-PERF-AUDIT-R82-20261102",
@@ -3991,7 +3991,7 @@
         "window4"
       ],
       "priority": "P1",
-      "status": "pending",
+      "status": "blocked",
       "task": "GEO引用baseline审计：取top10目标关键词，在ChatGPT Search/Perplexity/Google AI Overviews各跑一遍，记录我们是否被引用、被哪些来源引用、输出iteration_center/geo_citation_baseline.md，此后每周追踪对比（被引用=Share of Voice增长）",
       "source": "commander_learning_2026SEO_GEO_20261013",
       "status_note_20261018": "需浏览器跑 ChatGPT Search/Perplexity，超出分析师只读范围，保持 pending",
@@ -4009,7 +4009,9 @@
       "status_note_20261025_1509": "2026-10-25 15:09 复查：引用级 baseline 需浏览器跑 ChatGPT Search/Perplexity/AIO，本机无 GUI 会话；技术就绪度 8.94 已确认，缺引用级实测，保持 pending",
       "status_note_20261025_2106": "2026-10-25 21:06 复查：需浏览器跑 ChatGPT Search/Perplexity/AIO，本机无 GUI 会话，保持 pending",
       "note": "r31 复查 2026-10-26 21:0x：仍阻塞——需浏览器 GUI 跑 ChatGPT Search/Perplexity/AIO SERP；无浏览器会话不可完成，保持 pending",
-      "blocker_note": "r38 复核：AdsPower 无 ChatGPT/Perplexity 登录态，无法 GUI 跑四引擎；ELMO 需本机 Docker（不可用）。保持 pending。"
+      "blocker_note": "r38 复核：AdsPower 无 ChatGPT/Perplexity 登录态，无法 GUI 跑四引擎；ELMO 需本机 Docker（不可用）。保持 pending。",
+      "evidence": "BLOCKED 2026-12-05: 需 ChatGPT Search / Perplexity / Google AI Overviews 登录态实跑；ego-browser 历史多轮不可用，本轮桌面锁定，未执行。",
+      "blocked_at": "2026-12-05T09:21:51"
     },
     {
       "id": "P1-GEO-THREE-20261012",
@@ -4306,7 +4308,7 @@
         "window4"
       ],
       "priority": "P1",
-      "status": "pending",
+      "status": "blocked",
       "source": "commander_learning_GitHub_trending_20261017",
       "created_at": "2026-10-17T08:10:00",
       "status_note_20261018": "elmo 未部署（无 docker-compose），需运维窗口，保持 pending",
@@ -4324,7 +4326,9 @@
       "status_note_20261025_1509": "2026-10-25 15:09 复查：elmo 部署需 Docker，本机 docker 不可用；已被 P0-GEO-ELMO-TRACKER 承接，保持 pending",
       "status_note_20261025_2106": "2026-10-25 21:06 复查：需 Docker 本机不可用，已被 P0-GEO-ELMO-TRACKER 承接，保持 pending",
       "note": "r31 复查 2026-10-26 21:0x：仍阻塞——本机 Docker 不可用（elmo 为 Docker Compose 自托管）；保持 pending",
-      "blocker_note": "r38 复核：AdsPower 无 ChatGPT/Perplexity 登录态，无法 GUI 跑四引擎；ELMO 需本机 Docker（不可用）。保持 pending。"
+      "blocker_note": "r38 复核：AdsPower 无 ChatGPT/Perplexity 登录态，无法 GUI 跑四引擎；ELMO 需本机 Docker（不可用）。保持 pending。",
+      "evidence": "BLOCKED 2026-12-05: 需 Docker Compose 自托管，本机无 Docker，未执行。",
+      "blocked_at": "2026-12-05T09:21:51"
     },
     {
       "id": "P1-UX-IMAGE-FORMAT-SRCSET-20261023",
@@ -8910,13 +8914,15 @@
       "id": "P0-DATA-PULL-STALE-20261205",
       "task": "数据断供整改：gsc-ga4-report 最新快照仍是 2026-10-02~10-31（11-02 生成），11-02→12-05 已 33 天无新 GSC/GA4 拉取，30天目标A/B无法验收。须用 live_gsc_pull_script / ga4_live_pull_script 走代理 127.0.0.1:7890 补拉 11-01~12-04 数据并落盘，同时在 state.json 写 last_gsc_pull/last_ga4_pull。若凭证失效，明确记录 blocker 并向指挥官回报。",
       "priority": "P0",
-      "status": "pending",
+      "status": "blocked",
       "assigned_to": [
         "分析师",
         "window4"
       ],
       "source": "SOP-20261205 数据新鲜度核查",
-      "created_at": "2026-12-05"
+      "created_at": "2026-12-05",
+      "evidence": "BLOCKED 2026-12-05: 代理 127.0.0.1:7890 未监听(WinError 10061)；oauth2.googleapis.com 直连两次 ConnectTimeout；Clash 核心未启动(仅 MyClashHelperService PID 5144)，MyClashCore 为 mihomo 包装器(dial unix -f 崩溃)，helper 47890 POST /start 返回 200 但端口仍不通；桌面锁定(LogonUI PID 1932 / CU_SESSION_LOCKED) 无法 GUI 启停。凭证未验证失效，依赖已装(PyJWT/google-auth/cryptography)。未写入假数据。",
+      "blocked_at": "2026-12-05T09:21:51"
     },
     {
       "id": "P1-WINDOW-LOG-AUDIT-20261205",
@@ -8939,6 +8945,114 @@
       ],
       "source": "SOP-20261205 Step6 资源协调",
       "created_at": "2026-12-05"
+    },
+    {
+      "id": "KW-P0-TRANSCRIBE-20261205",
+      "priority": "P0",
+      "status": "pending",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "基于关键词 [best ai transcription tools 2026] 写 2000 字新文章，标题建议 [Best AI Transcription Tools 2026: Accuracy, Price & Privacy Compared]，slug 建议 [best-ai-transcription-tools-2026]；同步建 transcriber 分类页（futurepedia 有该分类，本站 0 工具 0 文章）。切入角度=决策型四维表（准确率/价格/隐私/语言），勿写通用榜单",
+      "source": "keyword_mining_2026-12-05",
+      "created_at": "2026-12-05T09:21:51",
+      "completed_at": null,
+      "evidence": "",
+      "reopen_reason": "",
+      "reopened_at": "",
+      "serp_competition": "High",
+      "serp_verified": true,
+      "data_verified": true
+    },
+    {
+      "id": "KW-P0-INTERVIEW-20261205",
+      "priority": "P0",
+      "status": "pending",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "基于关键词 [best ai interview prep tools 2026] 写 2000 字新文章，标题建议 [Best AI Interview Prep Tools 2026: Which One Fits Your Interview Type]，slug 建议 [best-ai-interview-prep-tools-2026]；topai 有 interview-preparation 分类，本站 0 命中。切入角度=按面试类型（行为/技术/案例）分流，避开厂商泛榜单",
+      "source": "keyword_mining_2026-12-05",
+      "created_at": "2026-12-05T09:21:51",
+      "completed_at": null,
+      "evidence": "",
+      "reopen_reason": "",
+      "reopened_at": "",
+      "serp_competition": "High",
+      "serp_verified": true,
+      "data_verified": true
+    },
+    {
+      "id": "KW-P0-PARAPHRASE-20261205",
+      "priority": "P0",
+      "status": "pending",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "基于关键词 [best ai paraphrasing tools 2026] 写 2000 字新文章，标题建议 [Best AI Paraphrasing Tools 2026: Free Limits & Billing Traps]，slug 建议 [best-ai-paraphrasing-tools-2026]；本站仅 1 篇且无 paraphras 工具页。切入角度=免费额度与计费陷阱（SERP 已有 toolworthy 同类角度，需更细的额度表）",
+      "source": "keyword_mining_2026-12-05",
+      "created_at": "2026-12-05T09:21:51",
+      "completed_at": null,
+      "evidence": "",
+      "reopen_reason": "",
+      "reopened_at": "",
+      "serp_competition": "High",
+      "serp_verified": true,
+      "data_verified": true
+    },
+    {
+      "id": "CMP-P1-CONTENTCREATION-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "竞品 topai.tools 在做 content-creation 分类（本站 0 工具 0 文章），建议写 best-ai-content-creation-tools-2026 文章（决策型对比），slug best-ai-content-creation-tools-2026",
+      "source": "competitor_analysis_2026-12-05",
+      "created_at": "2026-12-05T09:21:51",
+      "completed_at": null,
+      "evidence": "",
+      "reopen_reason": "",
+      "reopened_at": "",
+      "data_verified": true
+    },
+    {
+      "id": "CMP-P1-GAMING-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "竞品 futurepedia 在做 gaming 分类（本站仅 1 篇博客、game 工具页 0），建议写 best-ai-game-generators-2026 文章并补 game 工具条目，slug best-ai-game-generators-2026",
+      "source": "competitor_analysis_2026-12-05",
+      "created_at": "2026-12-05T09:21:51",
+      "completed_at": null,
+      "evidence": "",
+      "reopen_reason": "",
+      "reopened_at": "",
+      "data_verified": true
+    },
+    {
+      "id": "CMP-P1-WORKFLOW-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "竞品 futurepedia 在做 workflows 分类（本站仅 1 篇博客、workflow 工具页 0），建议写 best-ai-workflow-automation-tools-2026 文章并补 workflow 工具条目，slug best-ai-workflow-automation-tools-2026",
+      "source": "competitor_analysis_2026-12-05",
+      "created_at": "2026-12-05T09:21:51",
+      "completed_at": null,
+      "evidence": "",
+      "reopen_reason": "",
+      "reopened_at": "",
+      "data_verified": true
     }
   ],
   "milestones": [
@@ -8954,8 +9068,8 @@
   "last_iteration_summary": "Iter 86: INP optimization - AdSense lazyOnload + GA4 events requestIdleCallback. tsc pass, online verified.",
   "latest_commit": "503f8b5",
   "last_commit": "aa7aa2d",
-  "last_update": "2026-10-28T21:26:31",
-  "last_action": "batch76: +3 articles (cold email / code review / subtitle generators), 6 real screenshots, zens-ink 100 avg, llmevalkit clean",
+  "last_update": "2026-12-05T09:21:51",
+  "last_action": "analyst r46: 竞品实抓(960/101/17分类) + 3 P0 SERP验证 + GSC断供blocker记录",
   "current_round": 79,
   "last_iteration_date": "2026-11-01",
   "current_strategy": "冷启动阶段：先把SEO排名做起来，目标月UV 1万。不要想变现多元化，先活下来。",
@@ -25990,7 +26104,7 @@
   ],
   "last_commander_review": "2026-10-24 18:58:09",
   "commander_health_score": 60,
-  "last_analytics_run": "2026-10-24T15:15:44",
+  "last_analytics_run": "2026-12-05",
   "ga4_api_status": "LIVE OK. property=properties/556518278. 1603 sessions / 127 engaged / ER=7.9%.",
   "gsc_latest_clicks": 0,
   "gsc_latest_impressions": 58,
@@ -26292,5 +26406,52 @@
       "score": 5.4,
       "note": "crawler 0/10=本机到AI引擎探测端点网络波动(r77同款; 本轮curl首页/robots/llms全200,r80连续3轮10.0已实锤站配置完好); AEO Content 10.0/GEO Content 64.3(Expert Quotes 0/2+Real Examples 0/2=内容缺口,r80已派window2 GEO-EXPERT-QUOTES,不重复开单); 无新技术问题"
     }
-  ]
+  ],
+  "gsc_pull_status_20261205": {
+    "status": "blocked",
+    "reason": "proxy 127.0.0.1:7890 not listening; oauth2.googleapis.com ConnectTimeout; desktop locked",
+    "attempted_window": "2026-11-01~2026-12-04",
+    "new_data": false,
+    "attempted_at": "2026-12-05T09:21:51",
+    "latest_snapshot": "gsc-ga4-report/2026-10-02_2026-10-31.md"
+  },
+  "competitor_gap_20261205": {
+    "own_categories": 17,
+    "own_subcategories": 37,
+    "own_tools": 533,
+    "own_blog": 340,
+    "own_sitemap_urls": 960,
+    "futurepedia_categories": 50,
+    "topai_categories": 17,
+    "full_gaps": [
+      "transcriber",
+      "content-creation",
+      "interview-preparation"
+    ],
+    "thin_coverage": [
+      "ai-detection",
+      "gaming",
+      "paraphrasing",
+      "storyteller",
+      "text-to-speech",
+      "translators",
+      "video-enhancer",
+      "workflows",
+      "image-generation",
+      "video-generation"
+    ],
+    "source_files": [
+      "sitemap_aitoolcrux_20261205.xml",
+      "sitemap_futurepedia_20261205.xml",
+      "html_futurepedia_categories_20261205.html",
+      "html_topai_home_20261205.html",
+      "competitor_gap_20261205.json"
+    ]
+  },
+  "ctr_optimization_20261205": {
+    "produced": 0,
+    "reason": "GSC 数据断供，无法判定 rank 5-15 & CTR<3%",
+    "existing_ctr_pending": 13
+  },
+  "pending_count_20261205": 506
 }

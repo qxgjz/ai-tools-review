@@ -4782,3 +4782,71 @@ shadcn/ui 基础组件（Button/Table/Tabs/Card）实现规范，符合 starter 
 ### P1 CTR 候选池耗尽（0 新开）
 - 新窗口 8 个 rank 4-20 候选（首页 5.2/ai-policy 8.0/guide 10.0/comparison 18.0/marketing 8.0/meeting 9.0/observability 9.5/productivity 10.5）**全部已被历史 13 张 pending 覆盖**
 - 需打磨师批量执行后才能释放新候选；积压本身是风险项
+
+
+## 2026-11-02 16:33 设计师巡检（定时任务轮6）
+
+### A. 文章配图核验（batch72-73 新发布 9 篇，date 2026-11-01/11-02）
+
+**A1. 9 篇 / 19 张 — 全部合规 ✅（0 错误配图）**
+
+本地逐张 Read 核验 16 张真实截图（全部为对应工具官网/产品真实界面）+ 3 张示意图（见 A2 判定）；本地 dev 渲染 9 篇全部无破图（broken=[]），含 6 篇使用 `![alt](<path> "title")` 尖括号 title 语法的截图（Next 渲染正常，无 404）。
+
+| 文章 | 配图核验 |
+|---|---|
+| best-ai-prompt-generators-2026 | aiprm-home ✅（"Your Cheat Code for ChatGPT"） / prompthero-home ✅（"Unlock Millions of Prompts"） |
+| best-ai-note-taking-apps-2026 | notion-ai ✅（"Meet your 24/7 AI team"） / notion-ai-product ✅（"Where teams and agents Create together"） |
+| best-ai-coding-assistant-2026 | cursor-home ✅（"your coding agent for building ambitious software"） / copilot-home ✅（"Command your craft"） |
+| best-ai-workflow-automation-tools-2026 | zapier-home-2026 ✅（"Welcome to automation in the agentic era"） / n8n-home-2026 ✅（"Build the agent. Understand its workflow."） |
+| best-ai-presentation-generators-2026 | gamma-home ✅（"Visual storytelling without limits."） / beautifulai-home-2026 ✅（"A faster way to create professional presentations"） |
+| best-ai-tools-for-students-2026 | khanmigo-home-2026 ✅（"always-available homework help"） / magicschool-home ✅（"The #1 AI platform for schools"） |
+| best-ai-paraphrasing-tools-2026 | quillbot-home ✅（"The only AI subscription you'll ever need"） / paraphraser-io ✅（Word Changer 0/400 Words） + 示意图 paraphrase-visual-2026（见 A2） |
+| best-ai-tools-for-teachers-2026 | magicschool-home ✅ / khanmigo-home-2026 ✅ + 示意图 teacher-classroom-visual-2026（见 A2） |
+| best-free-ai-courses-2026 | freecodecamp-home-2026 ✅（curriculum 认证列表） / elements-of-ai-home-2026 ✅（"Join over 2 million"） + 示意图 ai-learning-visual-2026（见 A2） |
+
+**A2. 3 张示意图判定（合规，非冒充）**：paraphrase-visual-2026 / teacher-classroom-visual-2026 / ai-learning-visual-2026 为扁平化矢量插画/信息图（非任何工具界面），但 alt 均为通用场景描述（"AI paraphrasing workflow" / "Mixed classroom with teacher using an AI assistant" / "Online AI learning"），**未冒充工具截图**，属于用户偏好"文章需同时包含高质量截图和其他类型图片"的补充图。**观察项**：这 3 篇 md_imgs=3 > screenshotCount=2，metadata 口径需统一（建议创作家把 screenshotCount 改为正文截图数 2 并注明另有示意图，或确认 screenshotCount 仅统计真实截图）。不构成违规待办。
+
+**A3. 线上（web_fetch 云端）抽查**：prompt-generators 正文引用 AIPRM"Your Cheat Code for ChatGPT"/PromptHero 截图优先布局、note-taking 引用 Notion"Meet your 24/7 AI team"/"Where teams and agents Create together"——与本地配图逐字吻合 ✅。
+
+### B. shadcn/ui 组件巡检（本地 dev，Playwright msedge）
+
+- **9 篇文章页（1440）**：全部 HTTP 200、无横向溢出、无破图（imgs 2-3 与 md 引用一致）✅
+- **5 组件页 × 1440/375 双视口**：全部 200、无溢出、无破图 ✅（btns 6/20/35/25/80、inputs 2/2/2/2/1，与轮5一致）
+- GH-20261027-012 修复状态延续（动态路由 dev 200）✅；P2 观察项与轮5相同（tabindex hydration / blog key prop / home 404 资源），不重复开单。
+
+### C. 历史待办线上复查
+- **GH-20261026-011（P1）：线上已修复 ✅ → 补录 completed**。suno-vs-udio-2026 线上 title 现为 "Suno vs Udio 2026: Which AI Music Generator Keeps Your Songs?"（与 slug 匹配），正文为 Suno vs Udio 对比（含下载权/商业用途分析）——内容-URL 错配已消失。state.json 此前仍标 pending（修复方未同步状态），设计师线上验证后补录 completed，附验证证据。
+- **GH-20261028-013（P1）：未修复**。essay-writing / thumbnail-makers / search-engines 线上全文仍无配图（web_fetch 复查无 img 引用）。
+- **GH-20261028-014（P1）：未修复**。search-engines 线上 title 仍为 "Best AI Research Tools 2026: Complete Compariso"（slug 承诺 search engines）。
+- GH-20261026-003（P0）：其他窗口新开（不在设计师职责），仅记录存活。
+- **本轮无新增 P0/P1**（配图 0 错误、组件 0 问题）。
+
+### D. 浏览器通道与环境（如实记录）
+- **ego-browser（v0.6.1.13 / skill guide v2.1.0）本轮再次不可用**：CLI 可用、guide 已读，但 example.com goto 15s 超时挂起（>2 分钟无返回）——本机出站网络持续不可达（代理 127.0.0.1:7890 故障，轮5/轮6 连续两轮确认，且拖死含 localhost 的全部导航）。线上核验走 web_fetch 云端通道，本地渲染巡检回退 Playwright channel:'msedge'（轮4 已验证路径，不受代理影响）。未伪造浏览器证据。
+- 临时文件：scripts/_tmp_ui_1102.js 已用后删除；ego 脚本目录 C:/Users/通明街/ego/design-r6-20261102/ 保留作证据。
+
+
+## r46（2026-12-05 · 分析师定时轮）
+
+### A. P0 数据断供（未闭环，已记 blocker）
+- `P0-DATA-PULL-STALE-20261205`：GSC/GA4 补拉 11-01~12-04 **失败**，断点在出站代理，不在凭证。
+  - `127.0.0.1:7890` 未监听（WinError 10061）；7891/7897/1080/10809 亦无监听；仅 `MyClashHelperService`(PID 5144) 在跑，**Clash 核心未启动**。
+  - 直连测试：baidu HTTP 200（723,855 bytes）、TLSv1.2 握手成功；aitoolcrux/futurepedia 首次 ReadTimeout、重试 200；**oauth2.googleapis.com 两次均 ConnectTimeout**（Google 必须走代理）。
+  - 已装 PyJWT 2.15.1 / google-auth 2.63.3 / cryptography 51.0.1 后，`fetch_gsc.py` 仍因 `ProxyError 10061` 失败 → 依赖不是断点。
+  - 拉起尝试：`MyClashCore.exe -f config.yaml` 报 `panic: dial unix -f`（mihomo-multi 包装器，首参被当作 socket 路径需 GUI 下发配置）；helper `127.0.0.1:47890` 的 `POST /start` 接受 `{path,arg}` 返回 200，但 7890 仍未监听；GUI 路径被桌面锁定阻断（`LogonUI` PID 1932、`cu.click` → `CU_SESSION_LOCKED`）。
+- **影响**：GSC 窗口停滞在 2026-10-02~10-31（156 imp / 0 clk / pos 15.56），30 天 A/B 无法验收；`last_gsc_pull`/`last_ga4_pull` 未更新（不写入假时间）。
+- **CTR 优化待办本轮 0 条**：无 GSC 数据，无法判定"排名 5-15 且 CTR<3%"，按硬约束不编造；历史 13 张 CTR 单仍 pending。
+
+### B. P1 两项持续阻塞（如实）
+- `P1-GEO-BASELINE-AUDIT-20261013`：需 ChatGPT Search / Perplexity / AI Overviews 登录态实跑，ego-browser 历史多轮不可用 + 本轮桌面锁定 → 未执行。
+- `P1-TOOL-ELMO-20261017`：需 Docker Compose，本机无 Docker → 未执行。
+
+### C. 竞品缺口（本轮实抓，非记忆）
+- futurepedia sitemap 已变浅：仅 101 locs，深层 `/ai-tools/<cat>/` 移出 sitemap → 改抓 `/ai-tools` 页面（248,296 bytes）取到 **50 个分类**；topai `/sitemap.xml` = 404（5 次尝试），改抓首页取到 17 分类。
+- 本站 sitemap 960 URLs：17 主分类 + 37 子分类 + 533 工具页 + 340 博客。
+- 缺口：**3 个完全缺口**（transcriber / content-creation / interview-preparation，工具页与博客均 0）；**10 个薄弱覆盖**（仅 1 篇博客、无对应工具页：ai-detection、gaming、paraphrasing、storyteller、text-to-speech、translators、video-enhancer、workflows、image-generation、video-generation）。
+- 相较 r45（GAP 9 全被历史覆盖）本轮结论变化：结构性完全缺口收窄到 3，但**薄覆盖问题首次量化**，属新发现 P1。
+
+### D. 新发现（写入 state.json）
+- P0 关键词 3 条（SERP 已验证，High 竞争）→ 创作家，走"决策型对比"而非通用榜单。
+- P1 竞品缺口 3 条（content-creation / gaming / workflow）→ 创作家。

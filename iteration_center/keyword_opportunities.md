@@ -731,3 +731,48 @@ Total keywords analyzed: 累计 70+（r29 起 SERP 验证口径），本轮 SERP
 - 竞品缺口 0 新（GAP 9 全历史覆盖；teachers 已被 batch74 覆盖，缺口池收窄）
 - CTR 候选 0 新（13 张历史单未执行，候选池耗尽）
 - Total keywords analyzed：6 查询 + 77 竞品分类
+
+
+## r46（2026-12-05 · 竞品直抓 + GSC 断供轮）
+
+**数据状态**：GSC/GA4 本轮**无法拉取**（代理 7890 未监听 + 桌面锁定，详见 audit_findings r46 段），因此本段关键词**全部来自竞品分类实抓与 SERP 实搜**，不含 GSC Easy Wins（0 条，因无数据）。所有搜索量均为"预估"，依据=竞品分类存在性 + SERP 首页密度。
+
+**Total keywords analyzed：50（futurepedia 分类）+ 17（topai 分类）+ 3（SERP 实搜查询）= 70 个信号，产出 15 个关键词（P0 3 / P1 8 / P2 4）。**
+
+### P0（已 SERP 验证，竞争度 High）
+
+| # | 关键词 | 预估月搜索量（预估） | 竞争度 | 建议标题 | 目标 slug | 依据 |
+|---|---|---|---|---|---|---|
+| 1 | best ai transcription tools 2026 | 2k-8k（预估） | High | Best AI Transcription Tools 2026: Accuracy, Price & Privacy Compared | `best-ai-transcription-tools-2026` | futurepedia 有 transcriber 分类；本站 0 工具 0 文章；SERP 6/6 为厂商/测评站 |
+| 2 | best ai interview prep tools 2026 | 1k-5k（预估） | High | Best AI Interview Prep Tools 2026: Which One Fits Your Interview Type | `best-ai-interview-prep-tools-2026` | topai 有 interview-preparation；本站 0 命中；SERP 全为厂商内容营销 |
+| 3 | best ai paraphrasing tools 2026 | 3k-10k（预估） | High | Best AI Paraphrasing Tools 2026: Free Limits & Billing Traps | `best-ai-paraphrasing-tools-2026` | futurepedia paraphrasing；本站仅 1 篇无工具页；SERP 测评站密集且月内更新 |
+
+### P1（薄弱覆盖，5+ 条）
+
+| # | 关键词 | 竞争度 | 建议 slug | 依据 |
+|---|---|---|---|---|
+| 4 | best ai game generators 2026 | Medium | `best-ai-game-generators-2026` | futurepedia gaming；本站 1 篇、`game` 工具页 0 |
+| 5 | best ai workflow automation tools | Medium | `best-ai-workflow-automation-tools-2026` | futurepedia workflows；`workflow` 工具页 0 |
+| 6 | best ai translator 2026 | Medium | `best-ai-translators-2026` | futurepedia translators；本站仅 openai-translator 1 个工具页 |
+| 7 | ai video enhancer tools | Medium | `best-ai-video-enhancers-2026` | futurepedia video-enhancer；本站 1 篇 |
+| 8 | ai storyteller tools for writers | Low-Medium | `best-ai-storyteller-tools-2026` | futurepedia storyteller；本站 1 篇 |
+| 9 | best ai content detector 2026 | High | `best-ai-content-detectors-2026` | futurepedia ai-detection；本站 1 篇 |
+| 10 | ai chatbot builder comparison | Medium | `best-ai-chatbot-builders-2026` | topai chatbot-builder；本站无对应工具页 |
+| 11 | ai content creation tools for teams | Medium | `best-ai-content-creation-tools-2026` | topai content-creation；本站 0 命中 |
+
+### P2（长尾，4 条）
+
+| # | 关键词 | 竞争度 | 建议 slug |
+|---|---|---|---|
+| 12 | free ai meeting transcriber no signup | Medium | `free-ai-meeting-transcriber` |
+| 13 | quillbot alternatives free 2026 | High | `quillbot-alternatives-2026` |
+| 14 | ai mock interview questions generator | Medium | `ai-mock-interview-questions` |
+| 15 | best ai text to speech tools 2026 | High | `best-ai-text-to-speech-tools-2026` |
+
+### SERP 验证结论（P0 3/3 已执行）
+
+- 三个 P0 首页均被**厂商自营博客 + 专业测评站**占满，纯榜单式内容无胜算 → 统一采用"决策型对比"（价格 / 免费额度 / 隐私 / 语言四维表）+ 同步建分类页。
+
+### 写入 state.json 的 P0 待办
+
+3 条（transcription / interview prep / paraphrasing），`assigned_to=["window2","创作家"]`、`source=keyword_mining_2026-12-05`、`serp_verified=true`。
