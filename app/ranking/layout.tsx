@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Best AI Tools Ranking 2026: Top 533 Rated | AIToolCrux',
+  title: 'Best AI Tools Ranking 2026: Top 10 Ranked & Scored',
   description:
-    'Discover the definitive ranking of the best AI tools in 2026. 533+ tools evaluated across 6 dimensions with expert reviews and pricing comparison.',
+    'Compare 291 AI tools ranked on our 6-dimension score. See the top 10 with prices, free tiers and honest verdicts — updated Dec 2026.',
   keywords: [
     'best ai tools ranking',
     'top ai tools 2026',
@@ -17,9 +17,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.aitoolcrux.com/ranking',
   },
   openGraph: {
-    title: 'Best AI Tools Ranking 2026: Top 533 Rated | AIToolCrux',
+    title: 'Best AI Tools Ranking 2026: Top 10 Ranked & Scored',
     description:
-      'Discover the definitive ranking of the best AI tools in 2026. 533+ tools evaluated across 6 dimensions with expert reviews.',
+      'Compare 291 AI tools on our 6-dimension score. Top 10 with prices, free tiers and verdicts.',
     url: 'https://www.aitoolcrux.com/ranking',
     type: 'website',
     siteName: 'AIToolCrux',
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Best AI Tools Ranking 2026: Top 533 Rated | AIToolCrux',
+    title: 'Best AI Tools Ranking 2026: Top 10 Ranked & Scored',
     description:
-      'Discover the definitive ranking of the best AI tools in 2026. 533+ tools evaluated across 6 dimensions.',
+      'Compare 291 AI tools on our 6-dimension score. Top 10 with prices, free tiers and verdicts.',
   },
 };
 

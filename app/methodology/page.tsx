@@ -18,9 +18,9 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Review Methodology - How We Score AI Tools | AIToolCrux',
+  title: 'How We Score AI Tools: Our 6-Dimension Test Method',
   description:
-    'Learn how AIToolCrux evaluates AI tools with our transparent six-dimensional scoring framework. We test every tool across functionality, UX, pricing, support...',
+    'See our transparent scoring: functionality 25%, UX, pricing, integrations, support and ethics. Every AI tool is tested hands-on first.',
   alternates: {
     canonical: 'https://www.aitoolcrux.com/methodology',
   },
