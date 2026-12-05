@@ -28017,7 +28017,10 @@
       "push_commit": "fbc2485a9ebd005471c9cbc646cf908e2fe0a0a6",
       "push_method": "GitHub Git Data API (api.github.com via 20.205.243.168/.169, --resolve + retry)",
       "push_verified": true,
-      "push_note": "github.com 域不可达；API 提交 27 文件，fetch 回读远端 main=fbc2485，本地 reset --mixed 对齐"
+      "push_note": "github.com 域不可达；API 提交 27 文件，fetch 回读远端 main=fbc2485，本地 reset --mixed 对齐",
+      "readingtime_fixed": 40,
+      "readingtime_residual_mismatch": 0,
+      "final_verify": "origin/main 回读：posts=294, template_sig=0, content_lt3000=0, state round=81, 7/7 待办 completed, about/methodology title-desc 达标"
     }
   },
   "backlinks_status_20261205b": {
