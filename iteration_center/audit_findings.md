@@ -1,4 +1,4 @@
-# 排版与FAQ审计报告
+﻿# 排版与FAQ审计报告
 生成时间: 2026-09-28 02:13:17
 抽样文章数: 10 / 108
 
@@ -5066,3 +5066,9 @@ P1 × 1 索引覆盖、P1 × 2 CTR、P1 × 3 竞品类目、P0 × 2 关键词（
 - 已修（`9cfb467` 之后的提交）：`pip install ... PyJWT`，本轮触发验证中。
 - 同类隐患：`continue-on-error` + `|| true` 会把取数失败伪装成成功；建议给 fetch 脚本加退出码检查与失败告警。
 
+### r49b 复拉校正（13:20 UTC / 21:20 CST，PyJWT 修复后首次成功拉取）
+修复 `gsc-fetch.yml` 缺 PyJWT 后重新 dispatch，工作流 success（commit `54de83d`）。同窗口（2026-11-04~2026-12-03）数据小幅更新：
+- Impressions **68 → 71**（+3），Avg Position 23.57 → **23.55**，Clicks 仍为 **0**，CTR 0%。
+- 页面表新增 `/blog/category/ai-writing-tools`（1 imp / pos 7.0）；`/` 4→5 imp（pos 14.8→12.0）、`/about/` 3→4 imp（pos 2.0→1.8）；`/blog/stable-diffusion-review-2026/` 掉出（原 2 imp / pos 4.0）。
+- 桌面 51→52 imp（pos 20.94）、移动 17→19 imp（pos 30.68）；12-03 当日 3 imp。
+结论方向不变：**全站 30 天零点击**；上表 A/B/D 段的百分比差异不影响判断（±3 曝光量级）。本轮不新增 CTR 待办（新增页仅 1 次曝光，证据量不足以开单），列为观察项。

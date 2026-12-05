@@ -1,4 +1,4 @@
-{
+﻿{
  "generated_at": "2026-12-05T21:30:00+08:00",
  "gsc": {
   "window": {
@@ -201,5 +201,13 @@
    "with_impressions": 0,
    "rate_pct": 0.0
   }
+ },
+ "gsc_repull_1320utc": {
+  "impressions": 71,
+  "clicks": 0,
+  "avg_position": 23.55,
+  "generated": "2026-12-05T13:20:11Z",
+  "workflow_commit": "54de83d",
+  "note": "PyJWT fix verified; +3 impressions, new page /blog/category/ai-writing-tools 1 imp pos 7.0"
  }
 }

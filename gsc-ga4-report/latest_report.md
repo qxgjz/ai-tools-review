@@ -1,4 +1,4 @@
-# GSC Report: aitoolcrux.com
+﻿# GSC Report: aitoolcrux.com
 
 Period: 2026-10-02 to 2026-10-31
 Generated: 2026-11-02T07:13:11.367446+00:00
@@ -137,3 +137,9 @@ Generated: 2026-11-02T07:13:11.367446+00:00
 4. **GSC 日更管线坏了**：`gsc-fetch.yml` 缺 PyJWT，连续静默失败；本轮已修并重触发。
 5. 近 7 天 GSC 曝光仅 15 次，7/29 天为 0——任何 CTR 结论都需先扩曝光基数。
 
+### r49b GSC re-pull (13:20 UTC, first successful pull after PyJWT fix)
+修复 `gsc-fetch.yml` 缺 PyJWT 后重新 dispatch，工作流 success（commit `54de83d`）。同窗口（2026-11-04~2026-12-03）数据小幅更新：
+- Impressions **68 → 71**（+3），Avg Position 23.57 → **23.55**，Clicks 仍为 **0**，CTR 0%。
+- 页面表新增 `/blog/category/ai-writing-tools`（1 imp / pos 7.0）；`/` 4→5 imp（pos 14.8→12.0）、`/about/` 3→4 imp（pos 2.0→1.8）；`/blog/stable-diffusion-review-2026/` 掉出（原 2 imp / pos 4.0）。
+- 桌面 51→52 imp（pos 20.94）、移动 17→19 imp（pos 30.68）；12-03 当日 3 imp。
+结论方向不变：**全站 30 天零点击**；上表 A/B/D 段的百分比差异不影响判断（±3 曝光量级）。本轮不新增 CTR 待办（新增页仅 1 次曝光，证据量不足以开单），列为观察项。
