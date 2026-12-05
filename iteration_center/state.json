@@ -16,7 +16,7 @@
   "total_iterations_completed": 62,
   "total_issues_fixed": 119,
   "total_pages_optimized": 5092,
-  "total_articles_generated": 193,
+  "total_articles_generated": 196,
   "current_todo": [
     {
       "id": "P0-CONTENT-TEMPLATE-EXPANSION-20261205",
@@ -585,6 +585,38 @@
         "flesch_note": "3 篇修复文章 Flesch 21.0/30.7/22.5 未达 50，已如实记录",
         "open_p0": "P0-CONTENT-TEMPLATE-EXPANSION-20261205"
       }
+    },
+    {
+      "id": "BATCH77-20261205",
+      "date": "2026-12-05",
+      "window": "window2/创作家",
+      "articles": [
+        {
+          "slug": "best-ai-interview-prep-tools-2026",
+          "type": "new",
+          "words": 3203,
+          "screenshots": 2,
+          "zens": 100,
+          "faq": 7
+        },
+        {
+          "slug": "best-ai-voice-agent-tools-2026",
+          "type": "new",
+          "words": 3177,
+          "screenshots": 3,
+          "zens": 100,
+          "faq": 7
+        },
+        {
+          "slug": "best-ai-dubbing-tools-2026",
+          "type": "new",
+          "words": 3052,
+          "screenshots": 3,
+          "zens": 100,
+          "faq": 7
+        }
+      ],
+      "llmeval": "3/3 score 100, hallucination false"
     }
   ],
   "phase_history": [
@@ -9001,7 +9033,7 @@
     {
       "id": "KW-P0-INTERVIEW-20261205",
       "priority": "P0",
-      "status": "pending",
+      "status": "completed",
       "assigned_to": [
         "window2",
         "创作家"
@@ -9009,8 +9041,8 @@
       "task": "基于关键词 [best ai interview prep tools 2026] 写 2000 字新文章，标题建议 [Best AI Interview Prep Tools 2026: Which One Fits Your Interview Type]，slug 建议 [best-ai-interview-prep-tools-2026]；topai 有 interview-preparation 分类，本站 0 命中。切入角度=按面试类型（行为/技术/案例）分流，避开厂商泛榜单",
       "source": "keyword_mining_2026-12-05",
       "created_at": "2026-12-05T09:21:51",
-      "completed_at": null,
-      "evidence": "",
+      "completed_at": "2026-12-05",
+      "evidence": "Published https://www.aitoolcrux.com/blog/best-ai-interview-prep-tools-2026/ (zens-ink 100, llmevalkit 100/no hallucination, 2 real screenshots)",
       "reopen_reason": "",
       "reopened_at": "",
       "serp_competition": "High",
@@ -26956,7 +26988,7 @@
   },
   "last_push_commit": "684c6de",
   "last_push_time": "2026-09-30T13:17:00+08:00",
-  "total_posts": 291,
+  "total_posts": 294,
   "last_cycle_result": "pushed 17 new articles, fixed merge conflict, fixed F-grade article, fixed missing category fields",
   "last_deploy_commit": "684c6de",
   "last_verified": true,
@@ -27106,7 +27138,7 @@
     ]
   },
   "last_commander_update": "2026-10-24T12:10:00+08:00",
-  "last_batch": "batch76",
+  "last_batch": "batch77",
   "last_batch_date": "2026-12-05",
   "geo_audit_20261026": {
     "score": "6.4/10 B",
