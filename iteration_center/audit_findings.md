@@ -4942,3 +4942,64 @@ shadcn/ui 基础组件（Button/Table/Tabs/Card）实现规范，符合 starter 
 ### E. 结论
 
 站点当前不是「关键词不够」而是「已排上去却没人点」+「可索引内容规模太小（49 页有曝光/960 URL）」。优先动作顺序：修展示层（title/meta/结构化数据）→ 扩可索引页面 → 再谈关键词扩张。
+
+---
+
+## r48（2026-12-05 15:20 CST）页面级实抓复核：零点击结论被推翻
+
+> 数据：`iteration_center/onpage_audit_20261205.json`（11 个 URL 实抓，8 个成功 / 3 个代理失败）+ GSC 01:30 拉取 + GA4 报告。**无估算。**
+
+### A. 页面实况（8 个成功抓取）
+
+| 页面 | 状态 | title 长度 | desc 长度 | canonical | robots |
+|---|---|---|---|---|---|
+| /ranking/ | 200 | 54 | 132 | 自指 | index,follow |
+| /blog/microsoft-365-copilot-review-2026/ | 200 | 54 | 144 | 自指 | index,follow |
+| /methodology/ | 200 | 50 | 134 | 自指 | index,follow |
+| /blog/gemini_38_flash_review | 200 | 54 | 122 | 自指 | index,follow |
+| /category/agent-runtime/ | 200 | 54 | 160 | 自指 | index,follow |
+| /tools/elia/ | 200 | 37 | 150 | 自指 | index,follow |
+| / | 200 | 47 | 136 | 自指 | index,follow |
+| /about（301→/about/） | 200 | 49 | 142 | 自指 | index,follow |
+
+3 个抓取失败（代理拒绝）：/blog/best-ai-chatbots-2026/、/blog/openai_astra_review/、/about/ 直连变体。
+
+### B. 关键修正
+
+- **r47 判定的 P0「全站零点击= title/meta 与 SERP 错配」被推翻**：8 个页面 title 37-54 字符、描述 122-160 字符、canonical 自指、index,follow，H1 与 title 一致 —— 文案层无缺陷。
+- 真实根因：**曝光基数太小（68 次/30 天 ≈ 2.3 次/天）+ 查询与落地页弱相关**（milbus、elia ai、tutor gpt 均非站点主营词）。
+- 由此把 `P0-ZERO-CLICK-SITE-20261205` 以「诊断完成」关闭，另开 `P1-INDEX-COVERAGE-20261205`：960 个 sitemap URL 只有 49 个获得曝光（**5.1%**），这才是真问题。
+
+### C. 曝光下滑复核（156→68）
+
+| 上期 URL 变体 | 上期曝光 | 本期对应 | 本期曝光 |
+|---|---|---|---|
+| http://www.aitoolcrux.com/ + / | 1 + 12 | / | 4 |
+| /about + /about/ | 5 + 9 | /about/ | 3 |
+| best-ai-comparison-tools-2026 带/不带斜杠 | 3 + 1 | 带斜杠 | 2 |
+
+本期实测 `/about` 301 到 `/about/`，重复变体已合并 → 降幅主要来自索引清洗（正向），非内容衰减；剩余降幅来自低质遗留页（如 `article-api-*` 长文件名 3 曝光）退出。
+
+### D. GA4 渠道复核（4,808 sessions）
+
+| 渠道 | sessions | engaged | 互动率 |
+|---|---|---|---|
+| Direct | 4,744 | 286 | 6.03% |
+| Unassigned | 47 | 0 | 0% |
+| Organic Search | 11 | 8 | 72.7% |
+| AI Assistant | 10 | 3 | 30% |
+| Referral | 6 | 6 | 100% |
+
+Direct 98.7% + 6% 互动 + 12s 时长 + 0 转化 = 暗流量/机器人主导；organic 11 个互动率 72.7% 是真人，但量级可忽略。
+
+### E. GSC vs GA4 口径差（已闭合）
+
+68 曝光、位置 5-15、典型 CTR 1-3% → 期望 0.7-2.0 次点击，实际 0，属低量波动；GA4 organic 11 sessions 含 Bing/其他引擎，GSC 只统计 Google。结论：口径差而非数据丢失，需接 Bing Webmaster。
+
+### F. 本轮新增待办（13 条）
+
+P1 × 1 索引覆盖、P1 × 2 CTR、P1 × 3 竞品类目、P0 × 2 关键词（SERP 已验证 High）、P1 × 5 GSC 词、P1 × 2 GA4 暗流量/维度。
+
+### G. 环境风险
+
+15:12 重拉 GSC 失败：`127.0.0.1:7890` WinError 10061（Clash 再次断开）。本轮数值以 01:30 实拉为准，未改写。

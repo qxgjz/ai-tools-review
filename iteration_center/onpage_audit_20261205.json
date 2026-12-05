@@ -1,0 +1,124 @@
+{
+ "generated_at": "2026-12-05T07:10:41Z",
+ "rows": [
+  {
+   "url": "https://www.aitoolcrux.com/ranking/",
+   "final_url": "https://www.aitoolcrux.com/ranking/",
+   "status": 200,
+   "sec": 3.9,
+   "title": "Best AI Tools Ranking 2026: Top 10 Ranked &amp; Scored",
+   "title_len": 54,
+   "description": "Compare 291 AI tools ranked on our 6-dimension score. See the top 10 with prices, free tiers and honest verdicts — updated Dec 2026.",
+   "desc_len": 132,
+   "canonical": "https://www.aitoolcrux.com/ranking/",
+   "robots": "index, follow",
+   "h1": "AI Tool Ranking</"
+  },
+  {
+   "url": "https://www.aitoolcrux.com/blog/best-ai-chatbots-2026/",
+   "error": "ProxyError: HTTPSConnectionPool(host='www.aitoolcrux.com', port=443): Max retries exceeded with url: /blog/best-ai-chatbots-2026/ (C",
+   "sec": 27.4
+  },
+  {
+   "url": "https://www.aitoolcrux.com/blog/microsoft-365-copilot-review-2026/",
+   "final_url": "https://www.aitoolcrux.com/blog/microsoft-365-copilot-review-2026/",
+   "status": 200,
+   "sec": 9.5,
+   "title": "Microsoft 365 Copilot Review 2026: Worth It for Teams?",
+   "title_len": 54,
+   "description": "Microsoft 365 Copilot review 2026: We tested Copilot for 30 days across Word, Excel, PowerPoint, Outlook, Teams. See our 7.9/10 rating, pricing.",
+   "desc_len": 144,
+   "canonical": "https://www.aitoolcrux.com/blog/microsoft-365-copilot-review-2026/",
+   "robots": "index, follow",
+   "h1": "Microsoft 365 Copilot Review 2026: Worth It for Teams?"
+  },
+  {
+   "url": "https://www.aitoolcrux.com/methodology/",
+   "final_url": "https://www.aitoolcrux.com/methodology/",
+   "status": 200,
+   "sec": 6.2,
+   "title": "How We Score AI Tools: Our 6-Dimension Test Method",
+   "title_len": 50,
+   "description": "See our transparent scoring: functionality 25%, UX, pricing, integrations, support and ethics. Every AI tool is tested hands-on first.",
+   "desc_len": 134,
+   "canonical": "https://www.aitoolcrux.com/methodology/",
+   "robots": "index, follow",
+   "h1": "Our Review Methodology"
+  },
+  {
+   "url": "https://www.aitoolcrux.com/blog/openai_astra_review/",
+   "error": "ProxyError: HTTPSConnectionPool(host='www.aitoolcrux.com', port=443): Max retries exceeded with url: /blog/openai_astra_review/ (Cau",
+   "sec": 52.9
+  },
+  {
+   "url": "https://www.aitoolcrux.com/blog/gemini_38_flash_review",
+   "final_url": "https://www.aitoolcrux.com/blog/gemini_38_flash_review/",
+   "status": 200,
+   "sec": 21.5,
+   "title": "Gemini 3.8 Flash Review 2026: Cheaper, Faster, Enough?",
+   "title_len": 54,
+   "description": "We ran 50 side-by-side prompts on Gemini 3.8 Flash vs GPT-4o Mini. See real price, latency, and when it beats paid models.",
+   "desc_len": 122,
+   "canonical": "https://www.aitoolcrux.com/blog/gemini_38_flash_review/",
+   "robots": "index, follow",
+   "h1": "Gemini 3.8 Flash Review 2026: Cheaper, Faster, Enough?"
+  },
+  {
+   "url": "https://www.aitoolcrux.com/category/agent-runtime/",
+   "final_url": "https://www.aitoolcrux.com/category/agent-runtime/",
+   "status": 200,
+   "sec": 2.2,
+   "title": "Best Agent Runtime AI Tools: Top 29 Rated | AIToolCrux",
+   "title_len": 54,
+   "description": "Discover the best Agent Runtime AI tools in 2026. Expert reviews with 6-dimension ratings, pricing comparison, pros and cons. Top picks: gemini-cli, goose, next",
+   "desc_len": 160,
+   "canonical": "https://www.aitoolcrux.com/category/agent-runtime/",
+   "robots": "index, follow",
+   "h1": "AI Agent Runtime"
+  },
+  {
+   "url": "https://www.aitoolcrux.com/tools/elia/",
+   "final_url": "https://www.aitoolcrux.com/tools/elia/",
+   "status": 200,
+   "sec": 5.2,
+   "title": "elia Review 2026: 6.9/10 | AIToolCrux",
+   "title_len": 37,
+   "description": "elia by darrenburns — Agent-runtime AI tool rated 6.9/10 (C grade). Expert review: features, pricing, pros (Fully open-source and free, self-hostable…",
+   "desc_len": 150,
+   "canonical": "https://www.aitoolcrux.com/tools/elia/",
+   "robots": "index, follow",
+   "h1": "elia"
+  },
+  {
+   "url": "https://www.aitoolcrux.com/",
+   "final_url": "https://www.aitoolcrux.com/",
+   "status": 200,
+   "sec": 7.2,
+   "title": "Best AI Tools 2026: Expert Reviews | AIToolCrux",
+   "title_len": 47,
+   "description": "Discover 500+ AI tools with expert 6-dimension reviews. Compare ChatGPT, Claude, Midjourney and more. Find your perfect AI tool in 2026.",
+   "desc_len": 136,
+   "canonical": "https://www.aitoolcrux.com/",
+   "robots": "index, follow",
+   "h1": "Find the best AI tools,tested and ranked."
+  },
+  {
+   "url": "https://www.aitoolcrux.com/about",
+   "final_url": "https://www.aitoolcrux.com/about/",
+   "status": 200,
+   "sec": 10.5,
+   "title": "About AIToolCrux: How We Test 291 AI Tools (2026)",
+   "title_len": 49,
+   "description": "Meet the team behind 291 hands-on AI tool reviews. See our 6-dimension scoring, real test screenshots, and why 2026 buyers trust our verdicts.",
+   "desc_len": 142,
+   "canonical": "https://www.aitoolcrux.com/about/",
+   "robots": "index, follow",
+   "h1": "About AIToolCrux"
+  },
+  {
+   "url": "https://www.aitoolcrux.com/about/",
+   "error": "ProxyError: HTTPSConnectionPool(host='www.aitoolcrux.com', port=443): Max retries exceeded with url: /about/ (Caused by ProxyError('",
+   "sec": 39.8
+  }
+ ]
+}

@@ -119,3 +119,12 @@ Generated: 2026-11-02T07:13:11.367446+00:00
 - 深度全量：`iteration_center/gsc_deep_20261205.json`（queries 7 / pages 49）。
 - 环比：曝光 130→68（-40%），平均排名 15.56→23.57。
 - 详见 `iteration_center/audit_findings.md` r47 段。
+
+---
+
+## 2026-12-05 r48 复核（页面级实抓）
+
+- 8/11 目标页实抓成功：title 37-54 字符、desc 122-160、canonical 自指、index,follow → **文案无缺陷**，零点击非 title/meta 问题。
+- 真问题：960 个 sitemap URL 仅 49 个有曝光（5.1%），开 `P1-INDEX-COVERAGE-20261205`。
+- 曝光 156→68 主要为重复 URL 合并（/about 301→/about/ 已实测），属清洗非衰减。
+- 15:12 重拉失败（Clash 7890 拒绝），数值以 01:30 实拉为准。

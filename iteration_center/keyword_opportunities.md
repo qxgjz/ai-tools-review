@@ -791,3 +791,29 @@ Total keywords analyzed: 累计 70+（r29 起 SERP 验证口径），本轮 SERP
 | CTR 候选（pos 5-15，CTR<3%） | 23 页 | 已取曝光 top3 开单 |
 
 结论：当前 GSC 侧尚无规模化 easy-win 池，关键词扩张收益低于先修展示层与内容规模。
+
+---
+
+## r48 GSC 驱动挖词（2026-12-05，真实查询）
+
+数据源：GSC 2026-11-04~2026-12-03 全量 queries（7 个）。
+
+| 查询 | 曝光 | 排名 | 处理 |
+|---|---|---|---|
+| agent runtime | 1 | 12 | P1 强化 /category/agent-runtime/（页面本身 pos33） |
+| agent runtime open source | 1 | 54 | **P0** 新文章（SERP 6 篇通用榜单，High） |
+| milbus / milvus ui | 2 | 81 | P1 修 /tools/milvus/，补 Web UI/Attu 段 |
+| elia ai | 1 | 75 | 已有 P1-TOOLS-ELIA-BRAND-20261205，不重复 |
+| tutor gpt | 1 | 68 | **P0** 新文章（AI tutor 榜单，SERP 6 篇，High） + P1 工具页 |
+| ai programing / programing ai | 1 / 1 | 67 / 91 | P1 /category/code 补语义与拼写变体 |
+| （页面）/category/code/ | 2 | 79 | P1 补内容与内链 |
+
+### SERP 验证（3 个，全部 High）
+
+| 词 | 首页构成 | 竞争度 | 切入角度 |
+|---|---|---|---|
+| open source AI agent runtime comparison | thedeepfeed、agenta、langchain、geekflare、betterclaw、truefoundry | High | 全部是"11 个 runtime 列表"，无统一评分 → 用自家 6 维评分横评 |
+| best AI tutor tools 2026 | activerecalling、ai-tutor.ai、the-ai-future、theairankings、thetoollib、OpenAI | High | 按年龄段 + 免费额度 + 家长/学生双视角 |
+| milvus web ui | milvus.io 官方文档、阿里云帮助中心（文档意图） | High | 商业价值低，仅作 P1 工具页补充，不单开文章 |
+
+产出：P0 2 个（均已 SERP 验证 High）、P1 5 个。搜索量全部为**预估**，依据为 GSC 实际曝光 + SERP 首页密度。

@@ -74,3 +74,17 @@
 
 - **GSC/GA4 无法拉取**：Clash 代理 127.0.0.1:7890 未监听（WinError 10061）；oauth2.googleapis.com 直连两次均 ConnectTimeout；桌面锁定（LogonUI 运行 / CU_SESSION_LOCKED）无法 GUI 启停 Clash；MyClashCore 为 mihomo 包装器（`dial unix -f` 崩溃），helper `/start` 拉起后 7890 仍不通。故本轮**无新 GSC 数据**，CTR 优化待办无法按"排名 5-15 且 CTR<3%"标准产出，**不编造**。
 - 竞品抓取改直连：aitoolcrux、futurepedia 成功；topai sitemap 404 → 改抓首页。
+
+---
+
+## r48 复算（2026-12-05 15:15 CST，同批实抓文件）
+
+| 指标 | 数值 |
+|---|---|
+| 本站 sitemap | 960 URL（17 主分类 + 37 子分类 + 533 工具页 + 340 博客） |
+| futurepedia 分类 | 50 |
+| topai.tools 分类 | 17 |
+| 完全缺口 | 3（transcriber / content-creation / interview-preparation） |
+| 薄覆盖（1 篇博客 + 0 工具页） | 10 |
+
+本轮从薄覆盖中取 3 个开单：text-to-speech、translators、video-enhancer（均 P1，data_verified）。完全缺口 3 个已由 r46 开单（CMP-P1-CONTENTCREATION/GAMING/WORKFLOW），不重复。
