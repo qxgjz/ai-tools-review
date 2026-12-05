@@ -4850,3 +4850,50 @@ shadcn/ui 基础组件（Button/Table/Tabs/Card）实现规范，符合 starter 
 ### D. 新发现（写入 state.json）
 - P0 关键词 3 条（SERP 已验证，High 竞争）→ 创作家，走"决策型对比"而非通用榜单。
 - P1 竞品缺口 3 条（content-creation / gaming / workflow）→ 创作家。
+
+
+## r46b（2026-12-05 · 状态修正：GA4 已到位，GSC 仍断供）
+
+> 触发原因：推送时发现远端已有另一窗口提交 `a75efa1 📈 GA4 data 2026-12-05`，含 27 个 `ga4_*.md`（覆盖至 2026-12-03）。原 r46 段"GA4 无法拉取"的判断需修正——**GA4 已由他人落盘，GSC 仍未更新**。
+
+### A. 数据现状修正
+| 数据源 | 状态 | 证据 |
+|---|---|---|
+| GA4 | **已到位** | `gsc-ga4-report/ga4_2026-11-06_2026-12-03.md`，Generated 2026-12-05T01:05Z，Period 2026-11-06~12-03 |
+| GSC | **仍断供** | 无 11-01 之后窗口文件；最新仍是 `2026-10-02_2026-10-31.md` |
+
+### B. GA4 实读结果（2026-11-06 ~ 2026-12-03）
+
+| 指标 | 数值 |
+|---|---|
+| Sessions | 4,808 |
+| Total Users | 4,596 |
+| Engaged Sessions | 303 |
+| Engagement Rate | **6.3%** |
+| Avg Session Duration | **12.0s** |
+| Screen Page Views | 3,685 |
+| Key Events | 0 |
+
+**渠道结构（关键异常）**
+
+| Channel | Sessions | 占比 | Engaged |
+|---|---|---|---|
+| Direct | 4,744 | **98.7%** | 286 |
+| Unassigned | 47 | 1.0% | 0 |
+| Organic Search | **11** | **0.2%** | 8 |
+| AI Assistant | 10 | 0.2% | 3 |
+| Referral | 6 | 0.1% | 6 |
+
+**落地页异常**
+- `(not set)`：1,589 sessions，engaged 仅 1（0.1%）——典型无落地页/机器人请求特征。
+- `/submit`：241 sessions，engaged 148（**61.4%**）——为全站唯一高互动页（提交工具表单的真实用户）。
+- `/api/og`：23 sessions（API 端点被计入会话，说明 GA4 过滤不足）。
+
+### C. 判定与影响（P0 级）
+1. **自然搜索近乎归零**：Organic Search 30 天仅 11 sessions，与 GSC 曝光断崖（10-31 后连续 <5/天）互相印证——SEO 侧未恢复，不是统计延迟问题。
+2. **流量主体是机器流量**：Direct 98.7% + `(not set)` 1,589 次 + 12s 平均时长 + 0 转化，判断为爬虫/监控/预取流量。任何"流量涨跌"结论在清洗前都不可信。
+3. **商业价值近似 0**：0 key events、engaged 303（6.3%），其中真实高意图仅 `/submit` 的 148。
+4. **与 r45 结论一致但更严重**：r45 判断"曝光断崖未恢复"，GA4 现给出对应证据（organic 11 sessions）。
+
+### D. 行动（写入 state.json）
+- 新增 `P0-GA4-CHANNEL-BOT-20261205`：清洗 GA4 机器人/内网流量并核查 Cloudflare UA 分布，确认真实自然流量基线。

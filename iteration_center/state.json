@@ -640,7 +640,7 @@
       "response": "immediate"
     }
   },
-  "last_updated": "2026-12-05T09:21:51",
+  "last_updated": "2026-12-05T09:25:41",
   "completed_tasks": [
     {
       "id": "GEO-PERF-AUDIT-R82-20261102",
@@ -9053,6 +9053,22 @@
       "reopen_reason": "",
       "reopened_at": "",
       "data_verified": true
+    },
+    {
+      "id": "P0-GA4-CHANNEL-BOT-20261205",
+      "priority": "P0",
+      "status": "pending",
+      "assigned_to": [
+        "window4",
+        "分析师"
+      ],
+      "task": "GA4 11-06~12-03 渠道异常核查：Direct 4744/4808(98.7%)、Organic Search 仅 11、AI Assistant 10、Referral 6，`(not set)` 落地 1589 sessions engagement 0.1%、/api/og 被计入 23 次，avg 12.0s、0 key events → 判定机器流量为主。需：① 加 GA4 内网/机器人过滤规则；② 对照 Cloudflare 请求 UA/ASN 分布验证；③ 给出清洗后真实自然流量基线，作为后续 SEO 验收口径",
+      "source": "ga4_channel_audit_20261205",
+      "created_at": "2026-12-05T09:25:41",
+      "completed_at": null,
+      "evidence": "GA4 file: gsc-ga4-report/ga4_2026-11-06_2026-12-03.md (generated 2026-12-05T01:05Z)",
+      "reopen_reason": "",
+      "reopened_at": ""
     }
   ],
   "milestones": [
@@ -9069,7 +9085,7 @@
   "latest_commit": "503f8b5",
   "last_commit": "aa7aa2d",
   "last_update": "2026-12-05T09:21:51",
-  "last_action": "analyst r46: 竞品实抓(960/101/17分类) + 3 P0 SERP验证 + GSC断供blocker记录",
+  "last_action": "analyst r46b: GA4 channel audit (Direct 98.7% / organic 11) + status correction",
   "current_round": 79,
   "last_iteration_date": "2026-11-01",
   "current_strategy": "冷启动阶段：先把SEO排名做起来，目标月UV 1万。不要想变现多元化，先活下来。",
@@ -26312,9 +26328,9 @@
       "summary": "7项全不达标：线上未部署新设计标准，翡翠绿体系仍在。P0-1/P0-2本地已完成待用户确认后部署。"
     }
   ],
-  "last_ga4_pull": "2026-10-24T09:44:28",
-  "last_ga4_sessions": "3581",
-  "last_ga4_engagement_rate": 7.8,
+  "last_ga4_pull": "2026-12-05",
+  "last_ga4_sessions": "4808",
+  "last_ga4_engagement_rate": 6.3,
   "bot_traffic_pct_note": "2026-10-17 architect r28: GA4 engaged 反向口径（100-7.4）；CF 非页面请求占比 70.5%；cf_bot_analysis_2026-10-17.md 含多口径",
   "backlinks_status_2026-10-17": {
     "alive_verified": [
@@ -26413,7 +26429,8 @@
     "attempted_window": "2026-11-01~2026-12-04",
     "new_data": false,
     "attempted_at": "2026-12-05T09:21:51",
-    "latest_snapshot": "gsc-ga4-report/2026-10-02_2026-10-31.md"
+    "latest_snapshot": "gsc-ga4-report/2026-10-02_2026-10-31.md",
+    "ga4_note": "GA4 pulled by another window (commit a75efa1) through 2026-12-03; GSC still stale at 10-31"
   },
   "competitor_gap_20261205": {
     "own_categories": 17,
@@ -26453,5 +26470,28 @@
     "reason": "GSC 数据断供，无法判定 rank 5-15 & CTR<3%",
     "existing_ctr_pending": 13
   },
-  "pending_count_20261205": 506
+  "pending_count_20261205": 507,
+  "ga4_channel_audit_20261205": {
+    "period": "2026-11-06~2026-12-03",
+    "sessions": 4808,
+    "users": 4596,
+    "engaged": 303,
+    "engagement_rate_pct": 6.3,
+    "avg_session_sec": 12.0,
+    "key_events": 0,
+    "direct_pct": 98.7,
+    "organic_search_sessions": 11,
+    "ai_assistant_sessions": 10,
+    "referral_sessions": 6,
+    "not_set_landing_sessions": 1589,
+    "submit_sessions": 241,
+    "submit_engagement_pct": 61.4,
+    "verdict": "machine-traffic-dominant; organic search near zero",
+    "source_file": "gsc-ga4-report/ga4_2026-11-06_2026-12-03.md"
+  },
+  "data_status_20261205": {
+    "ga4": "available_to_2026-12-03",
+    "gsc": "stale_2026-10-31",
+    "gsc_blocker": "proxy 7890 down"
+  }
 }

@@ -101,3 +101,10 @@ Generated: 2026-11-02T07:13:11.367446+00:00
 - 本报告数据仍为 **2026-10-02 ~ 2026-10-31** 窗口（11-02 生成），已连续 33 天无新拉取。
 - 本轮补拉失败原因：出站代理 `127.0.0.1:7890` 未监听（Clash 核心未启动），`oauth2.googleapis.com` 直连 ConnectTimeout；桌面锁定无法 GUI 启停。
 - 未写入任何新数值，避免污染基线。恢复条件：Clash 启动且 7890 监听，或用户解锁桌面后手动启动 Clash Plus。
+
+
+## GA4 已到位（r46b 修正）
+
+- `ga4_2026-11-06_2026-12-03.md`（2026-12-05 生成）：4,808 sessions / 4,596 users / engaged 303（6.3%）/ 12.0s / 0 key events。
+- 渠道：Direct 4,744（98.7%）、Organic Search **11**、AI Assistant 10、Referral 6；`(not set)` 落地 1,589 sessions（engagement 0.1%），`/submit` 241（61.4%）。
+- 结论：自然搜索近乎归零 + 主体为机器流量；GSC 仍停在 10-31。
