@@ -665,7 +665,9 @@
         "flesch": "剔除表格后中位 47.1，<50 占 196/294（67%）——未达标，自动拆句方案因产生残句已否决",
         "ctr_pages": "6 页 title/desc 全部落在 50-60 / 120-155（about/methodology/ranking/chatbots/copilot/astra）",
         "category_template": "app/category 与 app/subcategory generateMetadata 重写：去品牌后缀、去重复 AI/Tools、desc 不再硬切 160；模拟 14 主分类 + 69 子分类 = 83 页全部达标",
-        "tsc": "npx tsc --noEmit exit=0，无输出"
+        "tsc": "npx tsc --noEmit exit=0，无输出",
+        "push_commit": "fbc2485a9ebd005471c9cbc646cf908e2fe0a0a6",
+        "push_verified": true
       }
     }
   ],
@@ -28011,7 +28013,11 @@
       ],
       "category_pages_meta_fixed": 83,
       "flesch_median": 47.1,
-      "flesch_below_50": 196
+      "flesch_below_50": 196,
+      "push_commit": "fbc2485a9ebd005471c9cbc646cf908e2fe0a0a6",
+      "push_method": "GitHub Git Data API (api.github.com via 20.205.243.168/.169, --resolve + retry)",
+      "push_verified": true,
+      "push_note": "github.com 域不可达；API 提交 27 文件，fetch 回读远端 main=fbc2485，本地 reset --mixed 对齐"
     }
   },
   "backlinks_status_20261205b": {
