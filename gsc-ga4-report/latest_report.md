@@ -108,3 +108,14 @@ Generated: 2026-11-02T07:13:11.367446+00:00
 - `ga4_2026-11-06_2026-12-03.md`（2026-12-05 生成）：4,808 sessions / 4,596 users / engaged 303（6.3%）/ 12.0s / 0 key events。
 - 渠道：Direct 4,744（98.7%）、Organic Search **11**、AI Assistant 10、Referral 6；`(not set)` 落地 1,589 sessions（engagement 0.1%），`/submit` 241（61.4%）。
 - 结论：自然搜索近乎归零 + 主体为机器流量；GSC 仍停在 10-31。
+
+
+---
+
+## 2026-12-05 GSC 数据恢复（r47 实测）
+
+- 代理恢复：`127.0.0.1:7890` listening=True，oauth2.googleapis.com 经代理可达。
+- 新报告：`gsc-ga4-report/2026-11-04_2026-12-03.md`（clicks 0 / impressions 68 / CTR 0.00% / pos 23.57）。
+- 深度全量：`iteration_center/gsc_deep_20261205.json`（queries 7 / pages 49）。
+- 环比：曝光 130→68（-40%），平均排名 15.56→23.57。
+- 详见 `iteration_center/audit_findings.md` r47 段。

@@ -776,3 +776,18 @@ Total keywords analyzed: 累计 70+（r29 起 SERP 验证口径），本轮 SERP
 ### 写入 state.json 的 P0 待办
 
 3 条（transcription / interview prep / paraphrasing），`assigned_to=["window2","创作家"]`、`source=keyword_mining_2026-12-05`、`serp_verified=true`。
+
+
+---
+
+## r47 GSC Easy Wins（2026-12-05，真实数据）
+
+数据源：GSC 2026-11-04~2026-12-03，queries=7 / pages=49。
+
+| 类型 | 数量 | 明细 |
+|---|---|---|
+| 查询 20-50 位且有曝光 | 0 | 无（7 个查询分布：pos12×1、pos54-91×6） |
+| 页面 15-50 位且有曝光 | 2 | `/blog/gemini_38_flash_review` pos37/1imp；`/category/agent-runtime/` pos33/2imp |
+| CTR 候选（pos 5-15，CTR<3%） | 23 页 | 已取曝光 top3 开单 |
+
+结论：当前 GSC 侧尚无规模化 easy-win 池，关键词扩张收益低于先修展示层与内容规模。

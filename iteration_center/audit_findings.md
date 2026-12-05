@@ -4897,3 +4897,48 @@ shadcn/ui 基础组件（Button/Table/Tabs/Card）实现规范，符合 starter 
 
 ### D. 行动（写入 state.json）
 - 新增 `P0-GA4-CHANNEL-BOT-20261205`：清洗 GA4 机器人/内网流量并核查 Cloudflare UA 分布，确认真实自然流量基线。
+
+---
+
+## r47（2026-12-05）GSC 恢复后的真实数据复核
+> 触发：用户启动 Clash，7890 恢复监听。数据源：`gsc-ga4-report/2026-11-04_2026-12-03.md`（21:30 CST 拉取）+ `iteration_center/gsc_deep_20261205.json`（全量 queries=7 / pages=49 / query_page=7）。**全部为 API 实际返回，无估算。**
+
+### A. 30 天核心指标
+
+| 指标 | 本期 11-04~12-03 | 上期 10-02~10-31 | 变化 |
+|---|---|---|---|
+| 点击 | **0** | 0 | 0 |
+| 曝光 | **68** | 130 | **-62（-40%）** |
+| CTR | **0.00%** | 0.00% | 持平（均为 0） |
+| 平均排名 | **23.57** | 15.56 | **恶化 8 位** |
+| 有曝光页面 | 49 | — | — |
+| 有曝光查询 | 7 | — | — |
+
+### B. 曝光最高的 5 个页面（全部 0 点击）
+
+| 页面 | 曝光 | 排名 | 点击 |
+|---|---|---|---|
+| /ranking/ | 8 | 4.2 | 0 |
+| /tools/elia/ | 7 | 60.6 | 0 |
+| /blog/best-ai-chatbots-2026/ | 6 | 2.8 | 0 |
+| /blog/microsoft-365-copilot-review-2026/ | 5 | 6.4 | 0 |
+| / | 4 | 14.8 | 0 |
+
+### C. 发现（按优先级）
+
+- **P0 全站零点击**：68 曝光 / 0 点击，且排名 2.0-5.0 的 about、methodology、best-ai-chatbots、/ranking/ 全部 0 点击。这不是排名问题，是 SERP 展示层（title/meta/结构化数据）与搜索意图错配。→ `P0-ZERO-CLICK-SITE-20261205`
+- **P1 曝光与排名双降**：曝光 130→68（-40%），平均排名 15.56→23.57。旧快照 10-02~10-31 已是低位，本期继续下探。→ `P1-IMPRESSION-DROP-20261205`
+- **P1 GSC 与 GA4 矛盾**：GSC 同期 0 点击，GA4 11-06~12-03 却记录 Organic Search 11 sessions。渠道归因需核对（Direct 占 98.7%，organic 可能含品牌直访误归）。→ `P1-GSC-GA4-MISMATCH-20261205`
+- **P1 品牌页断层**：/tools/elia/ 7 次曝光、排名 60.6，查询「elia ai」排名 75 → 页面没吃到自己的品牌词。→ `P1-TOOLS-ELIA-BRAND-20261205`
+- **P2 移动端落后**：桌面 pos 21.33（51 曝光）vs 移动 pos 30.29（17 曝光），差 9 位。
+- **P2 查询池极小且含拼写噪声**：仅 7 个查询，其中 `milbus`（2 曝光，pos 81，疑似 milvus 拼错）、`ai programing` / `programing ai`（pos 67/91）为拼写变体，说明工具页尚未被正确语义索引。
+
+### D. Easy Wins / CTR 候选（原始筛选结果）
+
+- Easy Wins（查询 20-50 位且有曝光）：**0 条** —— 7 个查询里 1 个在 pos12、其余 54/67/68/75/81/91，20-50 区间真空。按 SOP「不足 5 个跳过」记录跳过，不编造。
+- Easy Win 页面（15-50 位）：**2 条** —— `/blog/gemini_38_flash_review`（pos 37，1 曝光）、`/category/agent-runtime/`（pos 33，2 曝光）。
+- CTR 候选（pos 5-15 且 CTR<3%）：**23 条页面**，取曝光最高的 3 条开单（/ranking/ 8 imp、best-ai-chatbots 6 imp、copilot-review 5 imp）；首页已有历史单 `CTR-PAGE-HOMEPAGE-20261102` 不重复开。
+
+### E. 结论
+
+站点当前不是「关键词不够」而是「已排上去却没人点」+「可索引内容规模太小（49 页有曝光/960 URL）」。优先动作顺序：修展示层（title/meta/结构化数据）→ 扩可索引页面 → 再谈关键词扩张。

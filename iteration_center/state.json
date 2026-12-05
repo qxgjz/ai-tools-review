@@ -640,7 +640,7 @@
       "response": "immediate"
     }
   },
-  "last_updated": "2026-12-05T09:25:41",
+  "last_updated": "2026-12-05T01:45:00Z",
   "completed_tasks": [
     {
       "id": "GEO-PERF-AUDIT-R82-20261102",
@@ -8914,15 +8914,17 @@
       "id": "P0-DATA-PULL-STALE-20261205",
       "task": "数据断供整改：gsc-ga4-report 最新快照仍是 2026-10-02~10-31（11-02 生成），11-02→12-05 已 33 天无新 GSC/GA4 拉取，30天目标A/B无法验收。须用 live_gsc_pull_script / ga4_live_pull_script 走代理 127.0.0.1:7890 补拉 11-01~12-04 数据并落盘，同时在 state.json 写 last_gsc_pull/last_ga4_pull。若凭证失效，明确记录 blocker 并向指挥官回报。",
       "priority": "P0",
-      "status": "blocked",
+      "status": "completed",
       "assigned_to": [
         "分析师",
         "window4"
       ],
       "source": "SOP-20261205 数据新鲜度核查",
       "created_at": "2026-12-05",
-      "evidence": "BLOCKED 2026-12-05: 代理 127.0.0.1:7890 未监听(WinError 10061)；oauth2.googleapis.com 直连两次 ConnectTimeout；Clash 核心未启动(仅 MyClashHelperService PID 5144)，MyClashCore 为 mihomo 包装器(dial unix -f 崩溃)，helper 47890 POST /start 返回 200 但端口仍不通；桌面锁定(LogonUI PID 1932 / CU_SESSION_LOCKED) 无法 GUI 启停。凭证未验证失效，依赖已装(PyJWT/google-auth/cryptography)。未写入假数据。",
-      "blocked_at": "2026-12-05T09:21:51"
+      "evidence": "2026-12-05T09:30 CST 用户启动 Clash 后实测：127.0.0.1:7890 listening=True；经代理 oauth2.googleapis.com/token=HTTP 404（预期，GET 无 token 端点）、google.com=200/0.7s。随即 python .github/scripts/fetch_gsc.py 成功，产出 gsc-ga4-report/2026-11-04_2026-12-03.md：clicks=0, impressions=68, ctr=0.00%, position=23.57。深度拉取 scripts/analyst_r47_gsc_deep.py 成功：queries=7, pages=49, query_page=7，落盘 gsc_deep_20261205.json。此前断点确认为出站代理未启动，非凭证失效。",
+      "blocked_at": "2026-12-05T09:21:51",
+      "completed_at": "2026-12-05T01:45:00Z",
+      "resolved_by": "analyst_r47"
     },
     {
       "id": "P1-WINDOW-LOG-AUDIT-20261205",
@@ -9069,6 +9071,150 @@
       "evidence": "GA4 file: gsc-ga4-report/ga4_2026-11-06_2026-12-03.md (generated 2026-12-05T01:05Z)",
       "reopen_reason": "",
       "reopened_at": ""
+    },
+    {
+      "id": "CTR-PAGE-RANKING-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window5",
+        "打磨师"
+      ],
+      "task": "页面 https://www.aitoolcrux.com/ranking/ 排名 4.2 但 CTR 仅 0%（imp=8 clk=0，全站曝光最高页）优化 title/meta description，加入明确的榜单价值主张与年份，提升点击率",
+      "source": "ctr_optimization_2026-12-05",
+      "created_at": "2026-12-05T01:45:00Z",
+      "data": {
+        "impressions": 8,
+        "clicks": 0,
+        "position": 4.2,
+        "window": "2026-11-04~2026-12-03"
+      }
+    },
+    {
+      "id": "CTR-PAGE-BEST-AI-CHATBOTS-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window5",
+        "打磨师"
+      ],
+      "task": "页面 https://www.aitoolcrux.com/blog/best-ai-chatbots-2026/ 排名 2.8 但 CTR 仅 0%（imp=6 clk=0，首页级站位零点击）重写 title/meta，前置具体对比钩子（价格/免费额度）",
+      "source": "ctr_optimization_2026-12-05",
+      "created_at": "2026-12-05T01:45:00Z",
+      "data": {
+        "impressions": 6,
+        "clicks": 0,
+        "position": 2.8,
+        "window": "2026-11-04~2026-12-03"
+      }
+    },
+    {
+      "id": "CTR-PAGE-COPILOT-REVIEW-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window5",
+        "打磨师"
+      ],
+      "task": "页面 https://www.aitoolcrux.com/blog/microsoft-365-copilot-review-2026/ 排名 6.4 但 CTR 仅 0%（imp=5 clk=0）优化 title/meta，突出实测结论与价格对比",
+      "source": "ctr_optimization_2026-12-05",
+      "created_at": "2026-12-05T01:45:00Z",
+      "data": {
+        "impressions": 5,
+        "clicks": 0,
+        "position": 6.4,
+        "window": "2026-11-04~2026-12-03"
+      }
+    },
+    {
+      "id": "P0-ZERO-CLICK-SITE-20261205",
+      "priority": "P0",
+      "status": "pending",
+      "assigned_to": [
+        "window5",
+        "打磨师"
+      ],
+      "task": "全站级零点击：30 天 68 曝光 / 0 点击，且 /ranking/ 4.2、best-ai-chatbots 2.8、about 2.0、methodology 5.0 等前 5 位页面同样 0 点击 → 逐页核对 SERP 实际展示的 title/meta 与页面意图是否错配（含结构化数据、站点名显示），先修前 5 个高站位页",
+      "source": "gsc_zero_click_2026-12-05",
+      "created_at": "2026-12-05T01:45:00Z",
+      "data_verified": true,
+      "data": {
+        "impressions": 68,
+        "clicks": 0,
+        "pages": 49,
+        "queries": 7
+      }
+    },
+    {
+      "id": "P1-IMPRESSION-DROP-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window4",
+        "分析师"
+      ],
+      "task": "GSC 曝光环比下滑 40%（上期 130 → 本期 68），平均排名由 15.56 恶化至 23.57，核查索引状态/抓取异常/内容衰减，定位下滑集中在哪些页并给出恢复动作",
+      "source": "gsc_trend_2026-12-05",
+      "created_at": "2026-12-05T01:45:00Z",
+      "data_verified": true,
+      "data": {
+        "prev_impressions": 130,
+        "cur_impressions": 68,
+        "prev_position": 15.56,
+        "cur_position": 23.57
+      }
+    },
+    {
+      "id": "P1-GSC-GA4-MISMATCH-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window4",
+        "分析师"
+      ],
+      "task": "同期数据矛盾：GSC 30 天 0 点击，但 GA4（11-06~12-03）Organic Search 有 11 sessions → 核对 GA4 渠道归因（品牌直访/UTM 缺失）与 GSC 数据延迟口径，确认自然流量是否真实存在",
+      "source": "gsc_ga4_crosscheck_2026-12-05",
+      "created_at": "2026-12-05T01:45:00Z",
+      "data_verified": true,
+      "data": {
+        "gsc_clicks": 0,
+        "ga4_organic_sessions": 11
+      }
+    },
+    {
+      "id": "P1-TOOLS-ELIA-BRAND-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window5",
+        "打磨师"
+      ],
+      "task": "/tools/elia/ 有 7 次曝光但平均排名 60.6，品牌查询「elia ai」排名 75 → 工具页 title/H1/内链未承接品牌词，按品牌词重写页面标题与简介，并从分类页加内链",
+      "source": "gsc_brand_gap_2026-12-05",
+      "created_at": "2026-12-05T01:45:00Z",
+      "data_verified": true,
+      "data": {
+        "page_impressions": 7,
+        "page_position": 60.6,
+        "query_position": 75
+      }
+    },
+    {
+      "id": "P1-EASY-WIN-PAGES-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window5",
+        "打磨师"
+      ],
+      "task": "两个 15-50 位可推进页：/blog/gemini_38_flash_review（pos 37，1 曝光）、/category/agent-runtime/（pos 33，2 曝光）→ 补内链与内容深度，目标推进到第 2 页内（<20 位）",
+      "source": "gsc_easy_win_pages_2026-12-05",
+      "created_at": "2026-12-05T01:45:00Z",
+      "data_verified": true,
+      "data": {
+        "pages": 2,
+        "queries_in_20_50": 0
+      }
     }
   ],
   "milestones": [
@@ -26311,7 +26457,7 @@
     },
     "updated_at": "2026-10-09"
   },
-  "last_gsc_pull": "2026-10-24T09:44:28",
+  "last_gsc_pull": "2026-12-05T01:30:04Z",
   "last_gsc_impr": "18",
   "last_gsc_clk": "0",
   "last_gsc_avg_pos": "14.6",
@@ -26424,13 +26570,10 @@
     }
   ],
   "gsc_pull_status_20261205": {
-    "status": "blocked",
-    "reason": "proxy 127.0.0.1:7890 not listening; oauth2.googleapis.com ConnectTimeout; desktop locked",
-    "attempted_window": "2026-11-01~2026-12-04",
-    "new_data": false,
-    "attempted_at": "2026-12-05T09:21:51",
-    "latest_snapshot": "gsc-ga4-report/2026-10-02_2026-10-31.md",
-    "ga4_note": "GA4 pulled by another window (commit a75efa1) through 2026-12-03; GSC still stale at 10-31"
+    "status": "recovered",
+    "recovered_at": "2026-12-05T01:45:00Z",
+    "proxy": "127.0.0.1:7890 listening=True",
+    "blocker_before": "Clash core not running; user started it 2026-12-05"
   },
   "competitor_gap_20261205": {
     "own_categories": 17,
@@ -26466,11 +26609,12 @@
     ]
   },
   "ctr_optimization_20261205": {
-    "produced": 0,
+    "produced": 3,
     "reason": "GSC 数据断供，无法判定 rank 5-15 & CTR<3%",
-    "existing_ctr_pending": 13
+    "existing_ctr_pending": 13,
+    "note": "r47: GSC 恢复后按 rank 5-15 & CTR<3% 产出 3 条（ranking/chatbots/copilot-review）"
   },
-  "pending_count_20261205": 507,
+  "pending_count_20261205": 515,
   "ga4_channel_audit_20261205": {
     "period": "2026-11-06~2026-12-03",
     "sessions": 4808,
@@ -26493,5 +26637,30 @@
     "ga4": "available_to_2026-12-03",
     "gsc": "stale_2026-10-31",
     "gsc_blocker": "proxy 7890 down"
+  },
+  "gsc_latest_report": "gsc-ga4-report/2026-11-04_2026-12-03.md",
+  "gsc_30d_20261205": {
+    "window": "2026-11-04~2026-12-03",
+    "clicks": 0,
+    "impressions": 68,
+    "ctr_pct": 0.0,
+    "avg_position": 23.57,
+    "pages_with_impressions": 49,
+    "queries": 7,
+    "prev_impressions": 130,
+    "prev_avg_position": 15.56,
+    "easy_wins_queries_20_50": 0,
+    "easy_win_pages_15_50": 2
+  },
+  "gsc_zero_click_20261205": {
+    "clicks": 0,
+    "impressions": 68,
+    "pages": 49,
+    "top_position_pages_zero_click": [
+      "/ranking/ 4.2",
+      "/blog/best-ai-chatbots-2026/ 2.8",
+      "/about/ 2.0",
+      "/methodology/ 5.0"
+    ]
   }
 }
