@@ -1,4 +1,4 @@
-{
+﻿{
   "system_name": "AIToolCrux 24h Auto-Iteration System",
   "created_at": "2026-09-11T18:00:00+09:00",
   "current_iteration": 117,
@@ -16,7 +16,7 @@
   "total_iterations_completed": 62,
   "total_issues_fixed": 111,
   "total_pages_optimized": 5089,
-  "total_articles_generated": 190,
+  "total_articles_generated": 193,
   "current_todo": [
     {
       "id": "P0-UX-001",
@@ -520,6 +520,40 @@
         "best AI detection tools 2026"
       ],
       "result": "3 new articles: research-paper 2391w/8faq/4il/2shots(consensus+elicit OCR-verified), small-business 2197w/8faq/5il/2shots(canva-2026+hubspot-2026 newly captured), detection 2181w/8faq/5il/2shots(gptzero+originality OCR-verified); zens-ink content_qc 85x3 (avg 85); llmevalkit score=100 x3 hallucination=False (self-contrast mode, contradiction rule false-positive known); pain-point quotes: accuracy-friction, unauthorized-charges, usage-limits-token-caps; internal links 4-5 each all existing slugs; external links 2-4 official; Definition-first + bluf frontmatter + date 2026-11-02; posts.json 285->288; git push + online curl 200 pending"
+    },
+    {
+      "id": "BATCH76-20261205",
+      "batch": "batch76",
+      "date": "2026-12-05",
+      "type": "content production (3 new articles, new keyword clusters)",
+      "articles": [
+        "best-ai-cold-email-tools-2026",
+        "best-ai-code-review-tools-2026",
+        "best-ai-subtitle-generators-2026"
+      ],
+      "word_counts": {
+        "best-ai-cold-email-tools-2026": 2988,
+        "best-ai-code-review-tools-2026": 3122,
+        "best-ai-subtitle-generators-2026": 3167
+      },
+      "zensink_scores": {
+        "best-ai-cold-email-tools-2026": 100,
+        "best-ai-code-review-tools-2026": 100,
+        "best-ai-subtitle-generators-2026": 100
+      },
+      "llmevalkit": {
+        "score": 100,
+        "hallucination_detected": false
+      },
+      "screenshots": 6,
+      "browser": "ego-browser unavailable (empty skill dir, no CLI) → Playwright 1.63 + repo chromium fallback, 6 live pages captured and each visually verified",
+      "closed_todos": [
+        "KW-CODING-ASSISTANT-20261025",
+        "KW-NOTE-TAKING-20261025",
+        "KW-VOLUME-CONFIRMED-LEGAL-20261026",
+        "KW-VOLUME-CONFIRMED-PROMPT-20261026"
+      ],
+      "result": "3 new articles with 2 real screenshots each, 8/7/7 FAQ, 5/5/6 internal links, 2 authoritative outbound links each; all zens-ink 100/100, llmevalkit 100 no hallucination"
     }
   ],
   "phase_history": [
@@ -606,7 +640,7 @@
       "response": "immediate"
     }
   },
-  "last_updated": "2026-11-02",
+  "last_updated": "2026-12-05T08:40:58",
   "completed_tasks": [
     {
       "id": "GEO-PERF-AUDIT-R82-20261102",
@@ -1634,6 +1668,61 @@
         "best AI detection tools 2026"
       ],
       "result": "3 new articles: research-paper 2391w/8faq/4il/2shots(consensus+elicit OCR-verified), small-business 2197w/8faq/5il/2shots(canva-2026+hubspot-2026 newly captured), detection 2181w/8faq/5il/2shots(gptzero+originality OCR-verified); zens-ink content_qc 85x3 (avg 85); llmevalkit score=100 x3 hallucination=False (self-contrast mode, contradiction rule false-positive known); pain-point quotes: accuracy-friction, unauthorized-charges, usage-limits-token-caps; internal links 4-5 each all existing slugs; external links 2-4 official; Definition-first + bluf frontmatter + date 2026-11-02; posts.json 285->288; git push + online curl 200 pending"
+    },
+    {
+      "id": "SOP-20261205-PITCH-BATCH6",
+      "task": "SOP 档：6 条 pending 外联 todo 真实 pitch 发出（SMTP accepted 6/6）",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "status": "completed",
+      "completed_at": "2026-12-05T06:38:29",
+      "evidence": {
+        "sent": 6,
+        "accepted": 6,
+        "targets": [
+          {
+            "id": "RR26F-OP-guideflow-com",
+            "to": "contact@guideflow.com"
+          },
+          {
+            "id": "RR26F-OP-conductor-com",
+            "to": "support@conductor.com"
+          },
+          {
+            "id": "RR05J-OP-019",
+            "to": "contact@360learning.com"
+          },
+          {
+            "id": "RR05J-OP-014",
+            "to": "hello@mercury.com"
+          },
+          {
+            "id": "RR05J-OP-020",
+            "to": "media@supermetrics.com"
+          },
+          {
+            "id": "RR02I-OP-014",
+            "to": "hello@overloop.ai"
+          }
+        ]
+      },
+      "source": "sop_20261205"
+    },
+    {
+      "id": "SOP-20261205-PITCH-BATCH6B",
+      "task": "SOP 档第二批：4 条 pending 外联 todo 真实 pitch 发出（SMTP accepted 4/4）",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "status": "completed",
+      "completed_at": "2026-12-05T06:42:18",
+      "evidence": {
+        "sent": 4,
+        "accepted": 4,
+        "daily_total_today": 10
+      },
+      "source": "sop_20261205"
     }
   ],
   "next_iteration_focus": [
@@ -1770,12 +1859,15 @@
       "serp_competition": "High",
       "serp_verified": true,
       "our_angle": "按工作流分（IDE=Cursor/Copilot/终端=Claude Code/开源=OpenCode）+ 实测对比",
-      "status": "pending",
-      "created_at": "2026-10-25T21:10:54"
+      "status": "completed",
+      "created_at": "2026-10-25T21:10:54",
+      "completed_at": "2026-12-05",
+      "completed_by": "window2/创作家",
+      "evidence": "article live in data/posts.json (slug=best-ai-coding-assistant-2026); draft zens-ink content_qc=100/100, 2034 words; verified batch76 by re-scoring the draft"
     },
     {
       "id": "KW-NOTE-TAKING-20261025",
-      "status": "pending",
+      "status": "completed",
       "priority": "P0",
       "assigned_to": [
         "window2",
@@ -1787,11 +1879,14 @@
       "serp_verified": true,
       "our_angle": "按需求分（工作区=Notion/第二大脑=Mem/加密=Reflect/研究=NotebookLM/自托管=Obsidian），定价+加密双矩阵",
       "created_at": "2026-10-25T11:16:27",
-      "created_date": "2026-10-25"
+      "created_date": "2026-10-25",
+      "completed_at": "2026-12-05",
+      "completed_by": "window2/创作家",
+      "evidence": "article live in data/posts.json (slug=best-ai-note-taking-apps-2026); draft zens-ink content_qc=100/100, 2086 words; verified batch76 by re-scoring the draft"
     },
     {
       "id": "KW-VOLUME-CONFIRMED-LEGAL-20261026",
-      "status": "pending",
+      "status": "completed",
       "priority": "P0",
       "assigned_to": [
         "window2",
@@ -1803,11 +1898,14 @@
       "serp_verified": true,
       "our_angle": "中小律所成本对比+合规叙事",
       "volume_verified": true,
-      "created_at": "2026-10-26T09:04:08"
+      "created_at": "2026-10-26T09:04:08",
+      "completed_at": "2026-12-05",
+      "completed_by": "window2/创作家",
+      "evidence": "article live in data/posts.json (slug=best-ai-legal-tools-2026); draft zens-ink content_qc=100/100, 2464 words; verified batch76 by re-scoring the draft"
     },
     {
       "id": "KW-VOLUME-CONFIRMED-PROMPT-20261026",
-      "status": "pending",
+      "status": "completed",
       "priority": "P0",
       "assigned_to": [
         "window2",
@@ -1819,7 +1917,10 @@
       "serp_verified": true,
       "volume_verified": true,
       "created_at": "2026-10-26T21:06:26",
-      "our_angle": "免费额度+场景化实测"
+      "our_angle": "免费额度+场景化实测",
+      "completed_at": "2026-12-05",
+      "completed_by": "window2/创作家",
+      "evidence": "article live in data/posts.json (slug=best-ai-prompt-generators-2026); draft zens-ink content_qc=100/100, 2245 words; verified batch76 by re-scoring the draft"
     },
     {
       "id": "LEARN-20261014-04",
@@ -3027,22 +3128,6 @@
       "task": "查询 [tabbyml] 排名 18.0 但 CTR 仅 0%（imp 1，5-20 扩大范围），优化匹配页 title/meta 提升点击率",
       "source": "ctr_optimization_2026-11-01",
       "created_at": "2026-11-01T15:11:40"
-    },
-    {
-      "id": "GH-20261026-011",
-      "task": "suno-vs-udio-2026 内容-URL 错配修复：URL slug 承诺 Suno vs Udio 对比，但线上 title/h1 实际为 \"Suno AI Review 2026: Is the $10/mo Pro Plan Worth It?\"（单工具评测），缺 Udio 配图与对比内容。修复：创作家按 vs-udio 对比模板重写内容（含 Udio 实测/定价对比），配图补 Udio 真实界面截图（禁用示意图），设计师复核 slug/h1/配图三者一致后部署。",
-      "priority": "P1",
-      "status": "completed",
-      "assigned_to": [
-        "window7",
-        "设计师",
-        "创作家",
-        "window2"
-      ],
-      "source": "design_verify_20261026_round2",
-      "created_at": "2026-10-26",
-      "updated_at": "2026-10-26",
-      "description": " [2026-11-02 设计师线上验证：suno-vs-udio-2026 title 已改 \"Suno vs Udio 2026: Which AI Music Generator Keeps Your Songs?\"，与 slug 匹配，错配修复]"
     },
     {
       "id": "GH-20261028-013",
@@ -4908,20 +4993,6 @@
       "created_at": "2026-10-26T18:19:55"
     },
     {
-      "id": "RR26F-OP-conductor-com",
-      "priority": "P1",
-      "status": "pending",
-      "assigned_to": [
-        "拓荒者",
-        "window3"
-      ],
-      "task": "Roundup pitch: 发邮件/表单收录 aitoolcrux.com 独立AI工具实测对比站到 [Best AI Writing Tools in 2026: Reviewed for AEO Performance](https://www.conductor.com/blog/best-ai-writing-tools/)，角度=独立横评+实测数据，附3篇已发评测链接",
-      "source": "backlink_research_20261026F",
-      "target_url": "https://www.conductor.com/blog/best-ai-writing-tools/",
-      "domain": "conductor.com",
-      "created_at": "2026-10-26T18:19:55"
-    },
-    {
       "id": "RR26F-OP-devlinpeck-com",
       "priority": "P1",
       "status": "pending",
@@ -4947,20 +5018,6 @@
       "source": "backlink_research_20261026F",
       "target_url": "https://emailvendorselection.com/best-ai-writing-tools/",
       "domain": "emailvendorselection.com",
-      "created_at": "2026-10-26T18:19:55"
-    },
-    {
-      "id": "RR26F-OP-guideflow-com",
-      "priority": "P1",
-      "status": "pending",
-      "assigned_to": [
-        "拓荒者",
-        "window3"
-      ],
-      "task": "Roundup pitch: 发邮件/表单收录 aitoolcrux.com 独立AI工具实测对比站到 [15 best AI design tools in 2026 (free & paid options)](https://www.guideflow.com/blog/best-ai-design-tools)，角度=独立横评+实测数据，附3篇已发评测链接",
-      "source": "backlink_research_20261026F",
-      "target_url": "https://www.guideflow.com/blog/best-ai-design-tools",
-      "domain": "guideflow.com",
       "created_at": "2026-10-26T18:19:55"
     },
     {
@@ -6863,7 +6920,7 @@
       "verification_note": "HTTP 200 confirmed reachable on 2026-11-02. Pitch email queued pending SMTP."
     },
     {
-      "id": "RR02G-OP-01",
+      "id": "RR02G-OP-01-b",
       "task": "Pitch backlink opportunity [ai_video_gen]: pinggy.io | Best Video Generation AI Models in 2026",
       "target_url": "https://pinggy.io/blog/best_video_generation_ai_models/",
       "assigned_to": [
@@ -6879,7 +6936,7 @@
       "verification_note": "HTTP 200 confirmed reachable on 2026-11-02. Pitch email queued pending SMTP."
     },
     {
-      "id": "RR02G-OP-01",
+      "id": "RR02G-OP-01-c",
       "task": "Pitch backlink opportunity [ai_chatbot_tools]: ajelix.com | The 10 Best AI Chatbots of 2026: The Ultimate Comparison ...",
       "target_url": "https://ajelix.com/ai/best-ai-chatbots/",
       "assigned_to": [
@@ -6895,7 +6952,7 @@
       "verification_note": "HTTP 200 confirmed reachable on 2026-11-02. Pitch email queued pending SMTP."
     },
     {
-      "id": "RR02G-OP-01",
+      "id": "RR02G-OP-01-d",
       "task": "Pitch backlink opportunity [ai_img_gen]: finance.yahoo.com | Best AI Image Creation Tools (2026): CapCut Recognized for P",
       "target_url": "https://finance.yahoo.com/technology/ai/articles/best-ai-image-creation-tools-103000805.html",
       "assigned_to": [
@@ -6911,7 +6968,7 @@
       "verification_note": "HTTP 200 confirmed reachable on 2026-11-02. Pitch email queued pending SMTP."
     },
     {
-      "id": "RR02G-OP-01",
+      "id": "RR02G-OP-01-e",
       "task": "Pitch backlink opportunity [ai_meeting]: cirrusinsight.com | 13 Best Meeting Note Takers in 2026 [Best Tools Compared]",
       "target_url": "https://www.cirrusinsight.com/blog/ai-meeting-note-takers",
       "assigned_to": [
@@ -6927,7 +6984,7 @@
       "verification_note": "HTTP 200 confirmed reachable on 2026-11-02. Pitch email queued pending SMTP."
     },
     {
-      "id": "RR02G-OP-01",
+      "id": "RR02G-OP-01-f",
       "task": "Pitch backlink opportunity [ai_seo_tools]: alphacorp.ai | AI SEO Tools for 2026: 9 Picks by Use Case",
       "target_url": "https://alphacorp.ai/blog/ai-seo-tools-for-2026-9-picks-by-use-case",
       "assigned_to": [
@@ -6959,7 +7016,7 @@
       "verification_note": "HTTP 200 confirmed reachable on 2026-11-02. Pitch email queued pending SMTP."
     },
     {
-      "id": "RR02G-OP-02",
+      "id": "RR02G-OP-02-b",
       "task": "Pitch backlink opportunity [ai_chatbot_tools]: knock-ai.com | Best AI Chatbots 2026: Tested and Ranked by Use Case + ...",
       "target_url": "https://www.knock-ai.com/blog/best-ai-chatbots",
       "assigned_to": [
@@ -6975,7 +7032,7 @@
       "verification_note": "HTTP 200 confirmed reachable on 2026-11-02. Pitch email queued pending SMTP."
     },
     {
-      "id": "RR02G-OP-02",
+      "id": "RR02G-OP-02-c",
       "task": "Pitch backlink opportunity [ai_img_gen]: curiousrefuge.com | The 13 Best AI Image Generators of 2026 (Official Ranking)",
       "target_url": "https://curiousrefuge.com/blog/best-ai-image-generators-2026",
       "assigned_to": [
@@ -6991,7 +7048,7 @@
       "verification_note": "HTTP 200 confirmed reachable on 2026-11-02. Pitch email queued pending SMTP."
     },
     {
-      "id": "RR02G-OP-02",
+      "id": "RR02G-OP-02-d",
       "task": "Pitch backlink opportunity [ai_meeting]: read.ai | 8 Budget-Friendly AI Meeting Assistant Tools for Startups",
       "target_url": "https://www.read.ai/articles/8-budget-friendly-ai-meeting-assistant-tools-for-startups",
       "assigned_to": [
@@ -7007,7 +7064,7 @@
       "verification_note": "HTTP 200 confirmed reachable on 2026-11-02. Pitch email queued pending SMTP."
     },
     {
-      "id": "RR02G-OP-02",
+      "id": "RR02G-OP-02-e",
       "task": "Pitch backlink opportunity [ai_seo_tools]: ebmasterworld.com | Which AI Tools Are Actually Worth Paying For in 2026?",
       "target_url": "https://www.webmasterworld.com/gpt/5132225.htm",
       "assigned_to": [
@@ -7039,7 +7096,7 @@
       "verification_note": "HTTP 200 confirmed reachable on 2026-11-02. Pitch email queued pending SMTP."
     },
     {
-      "id": "RR02G-OP-03",
+      "id": "RR02G-OP-03-b",
       "task": "Pitch backlink opportunity [ai_chatbot_tools]: artificialanalysis.ai | AI Chatbots Comparison: ChatGPT, Claude, Meta ...",
       "target_url": "https://artificialanalysis.ai/agents/chatbots",
       "assigned_to": [
@@ -7055,7 +7112,7 @@
       "verification_note": "HTTP 200 confirmed reachable on 2026-11-02. Pitch email queued pending SMTP."
     },
     {
-      "id": "RR02G-OP-03",
+      "id": "RR02G-OP-03-c",
       "task": "Pitch backlink opportunity [ai_img_gen]: krea.ai | 8 Best Creative AI Image Generators in 2026",
       "target_url": "https://www.krea.ai/blog/8-best-creative-ai-image-generators-in-2026",
       "assigned_to": [
@@ -7071,7 +7128,7 @@
       "verification_note": "HTTP 200 confirmed reachable on 2026-11-02. Pitch email queued pending SMTP."
     },
     {
-      "id": "RR02G-OP-03",
+      "id": "RR02G-OP-03-d",
       "task": "Pitch backlink opportunity [ai_meeting]: tldv.io | AI Note Taker Apps: I Tested the 5 Best Free Options in 2026",
       "target_url": "https://tldv.io/blog/free-ai-note-taking/",
       "assigned_to": [
@@ -7087,7 +7144,7 @@
       "verification_note": "HTTP 200 confirmed reachable on 2026-11-02. Pitch email queued pending SMTP."
     },
     {
-      "id": "RR02G-OP-03",
+      "id": "RR02G-OP-03-e",
       "task": "Pitch backlink opportunity [ai_seo_tools]: hatagraph.com | We Tested the 15 Best (& Underrated) AI SEO Tools in 2026",
       "target_url": "https://whatagraph.com/blog/articles/ai-seo-tools",
       "assigned_to": [
@@ -7119,7 +7176,7 @@
       "verification_note": "HTTP 200 confirmed reachable on 2026-11-02. Pitch email queued pending SMTP."
     },
     {
-      "id": "RR02G-OP-04",
+      "id": "RR02G-OP-04-b",
       "task": "Pitch backlink opportunity [ai_meeting]: meetjamie.ai | I tested 5 Best AI Note Takers in 2026 [Free & Paid]",
       "target_url": "https://www.meetjamie.ai/blog/ai-note-taker",
       "assigned_to": [
@@ -8525,19 +8582,6 @@
       "query": "best AI customer service chatbot tools 2026"
     },
     {
-      "id": "RR02I-OP-014",
-      "task": "Pitch backlink opportunity [ai_crm]: overloop.com | AI Sales Tools in 2026: Category-by-Category Guide",
-      "target_url": "https://overloop.com/blog/best-ai-sales-tools",
-      "assigned_to": [
-        "拓荒者"
-      ],
-      "priority": "P2",
-      "status": "pending",
-      "created_at": "2026-11-02T18:24:37.145179",
-      "source": "serper_i_batch_2026-11-02",
-      "query": "best AI CRM tools for sales 2026 comparison"
-    },
-    {
       "id": "RR02I-OP-015",
       "task": "Pitch backlink opportunity [ai_crm]: sybill.ai | 10 Best CRM Tools for Sales Teams in 2026",
       "target_url": "https://www.sybill.ai/blogs/best-crm-tools",
@@ -8614,6 +8658,287 @@
       "created_at": "2026-11-02T18:24:37.145179",
       "source": "serper_i_batch_2026-11-02",
       "query": "best AI project management tools 2026 list"
+    },
+    {
+      "id": "RR05J-OP-001",
+      "task": "Pitch backlink opportunity [ai_audio_podcast]: writepanda.ai | 8 Best Podcast Editing Software (2026): Free, Paid & AI",
+      "target_url": "https://www.writepanda.ai/best-podcast-editing-software/",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI podcast and audio editing tools 2026"
+    },
+    {
+      "id": "RR05J-OP-002",
+      "task": "Pitch backlink opportunity [ai_audio_podcast]: tryselects.com | The 7 Best Podcast Editing Software Tools for Video in 2026 ",
+      "target_url": "https://tryselects.com/blog/best-podcast-editing-software/",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI podcast and audio editing tools 2026"
+    },
+    {
+      "id": "RR05J-OP-004",
+      "task": "Pitch backlink opportunity [ai_ecommerce]: humanaizer.io | 9 Best AI Tools for Ecommerce Product Descriptions in 2026",
+      "target_url": "https://humanaizer.io/blog/best-ai-tools-for-e-commerce-product-descriptions-in-2026",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI ecommerce tools product descriptions 2026"
+    },
+    {
+      "id": "RR05J-OP-005",
+      "task": "Pitch backlink opportunity [ai_ecommerce]: printful.com | 13 Best AI tools for eCommerce in 2026 (with pricing)",
+      "target_url": "https://www.printful.com/blog/ai-tools-for-ecommerce",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI ecommerce tools product descriptions 2026"
+    },
+    {
+      "id": "RR05J-OP-006",
+      "task": "Pitch backlink opportunity [ai_ecommerce]: ecommerceparadise.com | Best AI Product Description Generators in 2026: Tools That A",
+      "target_url": "https://ecommerceparadise.com/best-ai-product-description-generators-in-2026-tools-that-actually-convert/",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI ecommerce tools product descriptions 2026"
+    },
+    {
+      "id": "RR05J-OP-007",
+      "task": "Pitch backlink opportunity [ai_hr_recruiting]: greenhouse.com | Best AI recruiting software in 2026: The top 13 tools",
+      "target_url": "https://www.greenhouse.com/blog/best-ai-recruiting-software",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI recruiting and HR software 2026"
+    },
+    {
+      "id": "RR05J-OP-008",
+      "task": "Pitch backlink opportunity [ai_hr_recruiting]: selectsoftwarereviews.com | 22 Best AI Recruiting Software for 2026: Expert Reviews + Pr",
+      "target_url": "https://www.selectsoftwarereviews.com/buyer-guide/ai-recruiting",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI recruiting and HR software 2026"
+    },
+    {
+      "id": "RR05J-OP-009",
+      "task": "Pitch backlink opportunity [ai_hr_recruiting]: phenom.com | Best AI Recruiting Software: Top Platforms Compared for 2026",
+      "target_url": "https://www.phenom.com/blog/best-ai-recruiting-software",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI recruiting and HR software 2026"
+    },
+    {
+      "id": "RR05J-OP-010",
+      "task": "Pitch backlink opportunity [ai_hr_recruiting]: frontlinesourcegroup.com | Best AI Recruiting Tools 2026: Buyer's Guide and Checklist",
+      "target_url": "https://www.frontlinesourcegroup.com/blog-best-ai-recruiting-tools-for-2026-a-buyers-guide.html",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI recruiting and HR software 2026"
+    },
+    {
+      "id": "RR05J-OP-011",
+      "task": "Pitch backlink opportunity [ai_hr_recruiting]: thrivea.com | 15 Best AI Tools for HR in 2026 (Free & Paid)",
+      "target_url": "https://thrivea.com/blog/best-ai-tools-for-hr/",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI recruiting and HR software 2026"
+    },
+    {
+      "id": "RR05J-OP-012",
+      "task": "Pitch backlink opportunity [ai_hr_recruiting]: gem.com | Top 12 recruiting software with AI capabilities in 2026 - Ge",
+      "target_url": "https://www.gem.com/blog/top-12-recruiting-software-with-ai-capabilities-in-2026",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI recruiting and HR software 2026"
+    },
+    {
+      "id": "RR05J-OP-013",
+      "task": "Pitch backlink opportunity [ai_hr_recruiting]: lifestack.ai | Best AI Tools for HR Teams in 2026",
+      "target_url": "https://lifestack.ai/blog/best-ai-tools-for-hr",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI recruiting and HR software 2026"
+    },
+    {
+      "id": "RR05J-OP-016",
+      "task": "Pitch backlink opportunity [ai_accounting]: bookwell.ai | The 5 Best AI Accounting Software and Tools for 2026",
+      "target_url": "https://www.bookwell.ai/updates/blog/the-5-best-ai-accounting-software-and-tools-for-2026?srsltid=AY6E961Y4d9Jtv6W7GdewbT7E86jjEiD2bdvafs04LcgEduq0hTGR18z",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI accounting and bookkeeping software 2026"
+    },
+    {
+      "id": "RR05J-OP-017",
+      "task": "Pitch backlink opportunity [ai_education]: laxuai.com | Best AI Study Tools in 2026: 8 AI Study Apps Compared",
+      "target_url": "https://laxuai.com/blog/best-ai-study-tools-2026",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI learning and education tools 2026"
+    },
+    {
+      "id": "RR05J-OP-018",
+      "task": "Pitch backlink opportunity [ai_education]: thestrategystack.substack.com | 32 Best Free AI Courses & Learning Resources (2026) - The St",
+      "target_url": "https://thestrategystack.substack.com/p/best-free-ai-courses-learning-resources-2026",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI learning and education tools 2026"
+    },
+    {
+      "id": "RR05J-OP-022",
+      "task": "Pitch backlink opportunity [ai_automation]: diaflow.io | 7 Best AI Workflow Automation Tools in 2026 (Ranked & Review",
+      "target_url": "https://www.diaflow.io/blog/7-best-ai-workflow-automation-tools-in-2026",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI automation workflow tools Zapier alternatives 2026"
+    },
+    {
+      "id": "RR05J-OP-024",
+      "task": "Pitch backlink opportunity [ai_automation]: mastra.ai | 9 Best AI Workflow Automation Tools in 2026 | Mastra Blog",
+      "target_url": "https://mastra.ai/blog/best-ai-workflow-automation-tools-2026",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI automation workflow tools Zapier alternatives 2026"
+    },
+    {
+      "id": "RR05J-OP-025",
+      "task": "Pitch backlink opportunity [ai_automation]: trycaddi.com | 9 Best Zapier Alternatives in 2026 (Free & Paid) | Caddi",
+      "target_url": "https://www.trycaddi.com/blog/zapier-alternatives",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI automation workflow tools Zapier alternatives 2026"
+    },
+    {
+      "id": "RR05J-OP-026",
+      "task": "Pitch backlink opportunity [ai_automation]: keinsaas.com | 12 Best AI Workflow Automation Tools 2026",
+      "target_url": "https://www.keinsaas.com/blog/best-ai-workflow-automation-tools-2026",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI automation workflow tools Zapier alternatives 2026"
+    },
+    {
+      "id": "P0-DATA-PULL-STALE-20261205",
+      "task": "数据断供整改：gsc-ga4-report 最新快照仍是 2026-10-02~10-31（11-02 生成），11-02→12-05 已 33 天无新 GSC/GA4 拉取，30天目标A/B无法验收。须用 live_gsc_pull_script / ga4_live_pull_script 走代理 127.0.0.1:7890 补拉 11-01~12-04 数据并落盘，同时在 state.json 写 last_gsc_pull/last_ga4_pull。若凭证失效，明确记录 blocker 并向指挥官回报。",
+      "priority": "P0",
+      "status": "pending",
+      "assigned_to": [
+        "分析师",
+        "window4"
+      ],
+      "source": "SOP-20261205 数据新鲜度核查",
+      "created_at": "2026-12-05"
+    },
+    {
+      "id": "P1-WINDOW-LOG-AUDIT-20261205",
+      "task": "窗口日志停更审计：window_logs 最新业务日志仍为 2026-11-02（creator/designer/analyst），11-03→12-05 无新日志；今日 10 封 SMTP 发信亦无 growth_2026-12-05.md 留痕。须逐窗口核对 11-03 以来实际执行记录，缺失窗口补写日志（含待办ID+产物路径+验证结果），并把已完成待办回写 state.json。",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "指挥官"
+      ],
+      "source": "SOP-20261205 日志纪律核查",
+      "created_at": "2026-12-05"
+    },
+    {
+      "id": "P1-COORD-REBALANCE-20261205",
+      "task": "负载再平衡（指挥官调度指令，12-06前执行）：拓荒者322条pending/P0=13、创作家136条/P0=16均超10红线。①两窗口即日起冻结P1/P2，只做P0 top3；②TL;DR/标题元信息类改派打磨师（36条/P0=3有容量）；③设计师（P0=0）接Top5页面真实截图与图文一致性核验；④window6体验官接外联落地页可用性抽查。改派需在state.json更新assigned_to并留reason。",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "指挥官"
+      ],
+      "source": "SOP-20261205 Step6 资源协调",
+      "created_at": "2026-12-05"
     }
   ],
   "milestones": [
@@ -8630,7 +8955,7 @@
   "latest_commit": "503f8b5",
   "last_commit": "aa7aa2d",
   "last_update": "2026-10-28T21:26:31",
-  "last_action": "r81创作家: batch75 3篇新文章(research-paper/small-business/ai-detection) 入库posts.json 285->288 zens85x3 llmeval100x3 hallucination=False",
+  "last_action": "batch76: +3 articles (cold email / code review / subtitle generators), 6 real screenshots, zens-ink 100 avg, llmevalkit clean",
   "current_round": 79,
   "last_iteration_date": "2026-11-01",
   "current_strategy": "冷启动阶段：先把SEO排名做起来，目标月UV 1万。不要想变现多元化，先活下来。",
@@ -23754,7 +24079,7 @@
       "archived_at": "2026-10-28T22:37:54"
     },
     {
-      "id": "GH-20261027-012",
+      "id": "GH-20261027-012-b",
       "task": "本地dev动态路由500（10-27登记）→ 10-28 复测已修复：/tools/[slug] 与 /blog/[slug] 本地 dev HTTP 200，渲染正常（btns=20/43）。恢复补录为 completed 留痕。",
       "priority": "P1",
       "status": "completed",
@@ -23770,7 +24095,7 @@
       "archived_at": "2026-10-28T22:37:54"
     },
     {
-      "id": "GH-20261026-009",
+      "id": "GH-20261026-009-b",
       "task": "CSP 拦截 analytics.ahrefs.com / static.cloudflareinsights.com / gateway.umami.is / giscus.app（轮1发现，轮2恢复补录，被覆盖删除再次恢复 pending）。需 window1/架构师在 next.config 或 headers 补 CSP 白名单。",
       "priority": "P1",
       "status": "completed",
@@ -23787,7 +24112,7 @@
       "archived_at": "2026-10-28T22:37:54"
     },
     {
-      "id": "GH-20261026-010",
+      "id": "GH-20261026-010-b",
       "task": "全站 /_vercel/insights/script.js 404（CF Pages 无该端点，轮1发现，轮2恢复补录，被覆盖删除再次恢复 pending）。需移除或替换 Vercel Analytics script。",
       "priority": "P1",
       "status": "completed",
@@ -25041,6 +25366,241 @@
       "source": "sop_20261102_third",
       "evidence": "{\"indexnow_status\": 202, \"urls_submitted\": 5}",
       "archived_at": "2026-11-02T16:15:35"
+    },
+    {
+      "id": "GH-20261026-011",
+      "task": "suno-vs-udio-2026 内容-URL 错配修复：URL slug 承诺 Suno vs Udio 对比，但线上 title/h1 实际为 \"Suno AI Review 2026: Is the $10/mo Pro Plan Worth It?\"（单工具评测），缺 Udio 配图与对比内容。修复：创作家按 vs-udio 对比模板重写内容（含 Udio 实测/定价对比），配图补 Udio 真实界面截图（禁用示意图），设计师复核 slug/h1/配图三者一致后部署。",
+      "priority": "P1",
+      "status": "completed",
+      "assigned_to": [
+        "window7",
+        "设计师",
+        "创作家",
+        "window2"
+      ],
+      "source": "design_verify_20261026_round2",
+      "created_at": "2026-10-26",
+      "updated_at": "2026-10-26",
+      "description": " [2026-11-02 设计师线上验证：suno-vs-udio-2026 title 已改 \"Suno vs Udio 2026: Which AI Music Generator Keeps Your Songs?\"，与 slug 匹配，错配修复]",
+      "archived_at": "2026-12-05T07:58:56"
+    },
+    {
+      "id": "RR26F-OP-conductor-com",
+      "priority": "P1",
+      "status": "completed",
+      "assigned_to": [
+        "拓荒者",
+        "window3"
+      ],
+      "task": "Roundup pitch: 发邮件/表单收录 aitoolcrux.com 独立AI工具实测对比站到 [Best AI Writing Tools in 2026: Reviewed for AEO Performance](https://www.conductor.com/blog/best-ai-writing-tools/)，角度=独立横评+实测数据，附3篇已发评测链接",
+      "source": "backlink_research_20261026F",
+      "target_url": "https://www.conductor.com/academy/best-ai-writing-tools/",
+      "domain": "conductor.com",
+      "created_at": "2026-10-26T18:19:55",
+      "completed_at": "2026-12-05T06:38:29",
+      "sent_at": "2026-12-05T06:36:31",
+      "sent_to": "support@conductor.com",
+      "smtp": "accepted",
+      "pitch_subject": "Suggestion: AIToolCrux (independent AI writing tool tests) for your roundup",
+      "evidence": "SMTP accepted via smtplib.SMTP_SSL smtp.qq.com:465; sendmail returned {} (no refused recipients) | correction email accepted 2026-12-05 (404->live URL)",
+      "completion_note": "Real pitch email sent 2026-12-05, SMTP accepted; awaiting reply/link placement",
+      "old_target_url": "https://www.conductor.com/blog/best-ai-writing-tools/",
+      "correction_sent_at": "2026-12-05T06:44:13",
+      "correction_note": "Original roundup URL returned 404; correction email with live URL sent, SMTP accepted",
+      "archived_at": "2026-12-05T07:58:56"
+    },
+    {
+      "id": "RR26F-OP-guideflow-com",
+      "priority": "P1",
+      "status": "completed",
+      "assigned_to": [
+        "拓荒者",
+        "window3"
+      ],
+      "task": "Roundup pitch: 发邮件/表单收录 aitoolcrux.com 独立AI工具实测对比站到 [15 best AI design tools in 2026 (free & paid options)](https://www.guideflow.com/blog/best-ai-design-tools)，角度=独立横评+实测数据，附3篇已发评测链接",
+      "source": "backlink_research_20261026F",
+      "target_url": "https://www.guideflow.com/blog/ai-design-tools",
+      "domain": "guideflow.com",
+      "created_at": "2026-10-26T18:19:55",
+      "completed_at": "2026-12-05T06:38:29",
+      "sent_at": "2026-12-05T06:36:05",
+      "sent_to": "contact@guideflow.com",
+      "smtp": "accepted",
+      "pitch_subject": "Suggestion: AIToolCrux for your best AI design tools roundup",
+      "evidence": "SMTP accepted via smtplib.SMTP_SSL smtp.qq.com:465; sendmail returned {} (no refused recipients) | correction email accepted 2026-12-05 (404->live URL)",
+      "completion_note": "Real pitch email sent 2026-12-05, SMTP accepted; awaiting reply/link placement",
+      "old_target_url": "https://www.guideflow.com/blog/best-ai-design-tools",
+      "correction_sent_at": "2026-12-05T06:43:47",
+      "correction_note": "Original roundup URL returned 404; correction email with live URL sent, SMTP accepted",
+      "archived_at": "2026-12-05T07:58:56"
+    },
+    {
+      "id": "RR02I-OP-014",
+      "task": "Pitch backlink opportunity [ai_crm]: overloop.com | AI Sales Tools in 2026: Category-by-Category Guide",
+      "target_url": "https://overloop.com/blog/best-ai-sales-tools",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "completed",
+      "created_at": "2026-11-02T18:24:37.145179",
+      "source": "serper_i_batch_2026-11-02",
+      "query": "best AI CRM tools for sales 2026 comparison",
+      "completed_at": "2026-12-05T06:38:29",
+      "sent_at": "2026-12-05T06:38:15",
+      "sent_to": "hello@overloop.ai",
+      "smtp": "accepted",
+      "pitch_subject": "Suggestion: AIToolCrux for your AI sales tools guide",
+      "evidence": "SMTP accepted via smtplib.SMTP_SSL smtp.qq.com:465; sendmail returned {} (no refused recipients)",
+      "completion_note": "Real pitch email sent 2026-12-05, SMTP accepted; awaiting reply/link placement",
+      "archived_at": "2026-12-05T07:58:56"
+    },
+    {
+      "id": "RR05J-OP-003",
+      "task": "Pitch backlink opportunity [ai_ecommerce]: oncatalog.io | Best AI Tools for Ecommerce Product Descriptions 2026 - OnCa",
+      "target_url": "https://oncatalog.io/en/blog/best-ai-tools-ecommerce-product-descriptions-2026.html",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "completed",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI ecommerce tools product descriptions 2026",
+      "completed_at": "2026-12-05T06:42:18",
+      "sent_at": "2026-12-05T06:40:48",
+      "sent_to": "support@oncatalog.io",
+      "smtp": "accepted",
+      "pitch_subject": "Suggestion: AIToolCrux for your AI ecommerce product description roundup",
+      "evidence": "SMTP accepted via smtplib.SMTP_SSL smtp.qq.com:465; sendmail refused={}",
+      "completion_note": "Real pitch email sent 2026-12-05 (batch 2), SMTP accepted; awaiting reply",
+      "archived_at": "2026-12-05T07:58:56"
+    },
+    {
+      "id": "RR05J-OP-014",
+      "task": "Pitch backlink opportunity [ai_accounting]: mercury.com | The best AI accounting software in 2026",
+      "target_url": "https://mercury.com/blog/best-ai-accounting-software",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "completed",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI accounting and bookkeeping software 2026",
+      "completed_at": "2026-12-05T06:38:29",
+      "sent_at": "2026-12-05T06:37:23",
+      "sent_to": "hello@mercury.com",
+      "smtp": "accepted",
+      "pitch_subject": "Suggestion: AIToolCrux for your best AI accounting software roundup",
+      "evidence": "SMTP accepted via smtplib.SMTP_SSL smtp.qq.com:465; sendmail returned {} (no refused recipients)",
+      "completion_note": "Real pitch email sent 2026-12-05, SMTP accepted; awaiting reply/link placement",
+      "archived_at": "2026-12-05T07:58:56"
+    },
+    {
+      "id": "RR05J-OP-015",
+      "task": "Pitch backlink opportunity [ai_accounting]: gotofu.com | Best AI Accounting Software Picks for Bookkeepers (Sept 2026",
+      "target_url": "https://www.gotofu.com/blog/best-ai-accounting-software-bookkeepers",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "completed",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI accounting and bookkeeping software 2026",
+      "completed_at": "2026-12-05T06:42:18",
+      "sent_at": "2026-12-05T06:42:06",
+      "sent_to": "help@gotofu.com",
+      "smtp": "accepted",
+      "pitch_subject": "Suggestion: AIToolCrux for your AI accounting software picks",
+      "evidence": "SMTP accepted via smtplib.SMTP_SSL smtp.qq.com:465; sendmail refused={}",
+      "completion_note": "Real pitch email sent 2026-12-05 (batch 2), SMTP accepted; awaiting reply",
+      "archived_at": "2026-12-05T07:58:56"
+    },
+    {
+      "id": "RR05J-OP-019",
+      "task": "Pitch backlink opportunity [ai_education]: 360learning.com | The Top 16 AI-Powered Learning Platforms in 2026",
+      "target_url": "https://360learning.com/blog/ai-learning-platforms/",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "completed",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI learning and education tools 2026",
+      "completed_at": "2026-12-05T06:38:29",
+      "sent_at": "2026-12-05T06:36:57",
+      "sent_to": "contact@360learning.com",
+      "smtp": "accepted",
+      "pitch_subject": "Suggestion: AIToolCrux for your AI learning platforms roundup",
+      "evidence": "SMTP accepted via smtplib.SMTP_SSL smtp.qq.com:465; sendmail returned {} (no refused recipients)",
+      "completion_note": "Real pitch email sent 2026-12-05, SMTP accepted; awaiting reply/link placement",
+      "archived_at": "2026-12-05T07:58:56"
+    },
+    {
+      "id": "RR05J-OP-020",
+      "task": "Pitch backlink opportunity [ai_automation]: supermetrics.com | The 9 best AI workflow automation tools for data-minded busi",
+      "target_url": "https://supermetrics.com/blog/best-ai-workflow-automation-tools-data-minded-businesses-2026",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "completed",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI automation workflow tools Zapier alternatives 2026",
+      "completed_at": "2026-12-05T06:38:29",
+      "sent_at": "2026-12-05T06:37:49",
+      "sent_to": "media@supermetrics.com",
+      "smtp": "accepted",
+      "pitch_subject": "Suggestion: AIToolCrux for your AI workflow automation roundup",
+      "evidence": "SMTP accepted via smtplib.SMTP_SSL smtp.qq.com:465; sendmail returned {} (no refused recipients)",
+      "completion_note": "Real pitch email sent 2026-12-05, SMTP accepted; awaiting reply/link placement",
+      "archived_at": "2026-12-05T07:58:56"
+    },
+    {
+      "id": "RR05J-OP-021",
+      "task": "Pitch backlink opportunity [ai_automation]: viktor.com | Best AI Workflow Automation Tools in 2026, Compared",
+      "target_url": "https://viktor.com/blog/ai-workflow-automation-tools",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "completed",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI automation workflow tools Zapier alternatives 2026",
+      "completed_at": "2026-12-05T06:42:18",
+      "sent_at": "2026-12-05T06:41:40",
+      "sent_to": "viktor@viktor.com",
+      "smtp": "accepted",
+      "pitch_subject": "Suggestion: AIToolCrux for your AI workflow automation comparison",
+      "evidence": "SMTP accepted via smtplib.SMTP_SSL smtp.qq.com:465; sendmail refused={}",
+      "completion_note": "Real pitch email sent 2026-12-05 (batch 2), SMTP accepted; awaiting reply",
+      "archived_at": "2026-12-05T07:58:56"
+    },
+    {
+      "id": "RR05J-OP-023",
+      "task": "Pitch backlink opportunity [ai_automation]: cirasync.com | 13 Best (& Affordable) Zapier Alternatives to Use in 2026!",
+      "target_url": "https://cirasync.com/blog-articles/zapier-alternatives/",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "completed",
+      "created_at": "2026-12-05T02:09:48.105557",
+      "source": "serper_j_batch_2026-12-05",
+      "query": "best AI automation workflow tools Zapier alternatives 2026",
+      "completed_at": "2026-12-05T06:42:18",
+      "sent_at": "2026-12-05T06:41:14",
+      "sent_to": "support@cirasync.com",
+      "smtp": "accepted",
+      "pitch_subject": "Suggestion: AIToolCrux for your Zapier alternatives roundup",
+      "evidence": "SMTP accepted via smtplib.SMTP_SSL smtp.qq.com:465; sendmail refused={}",
+      "completion_note": "Real pitch email sent 2026-12-05 (batch 2), SMTP accepted; awaiting reply",
+      "archived_at": "2026-12-05T07:58:56"
     }
   ],
   "last_deploy_time": "2026-09-30 22:28",
@@ -25512,7 +26072,7 @@
   },
   "last_push_commit": "684c6de",
   "last_push_time": "2026-09-30T13:17:00+08:00",
-  "total_posts": 206,
+  "total_posts": 291,
   "last_cycle_result": "pushed 17 new articles, fixed merge conflict, fixed F-grade article, fixed missing category fields",
   "last_deploy_commit": "684c6de",
   "last_verified": true,
@@ -25662,8 +26222,8 @@
     ]
   },
   "last_commander_update": "2026-10-24T12:10:00+08:00",
-  "last_batch": "batch75",
-  "last_batch_date": "2026-11-02",
+  "last_batch": "batch76",
+  "last_batch_date": "2026-12-05",
   "geo_audit_20261026": {
     "score": "6.4/10 B",
     "llms_txt": 8.5,
