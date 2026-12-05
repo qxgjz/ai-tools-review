@@ -26,3 +26,13 @@
 | SERP 验证 | 3 个（open source agent runtime / AI tutor / milvus UI），全 High |
 | 产出 | P0 2 + P1 5 |
 | 失败步骤 | 15:12 GSC 重拉失败（7890 拒绝），不影响已有数据 |
+
+## r49（2026-12-05 21:30 CST） 关键词轮次
+
+- 挖词 **8** 个：P0 3 / P1 5（P2 0）。
+- SERP 实搜验证 **3** 个 P0：remove.bg alternative 2026（High）、ai headshot generator linkedin（High）、ai room design free（High）。
+- 依据：GSC 7 查询（agent runtime 12、open source 54、ai programing 67、elia ai 75、milbus 81、programing ai 91、tutor gpt 68）+ sitemap 967 URL 实抓 + futurepedia 同日快照 51 分类。
+- Easy Wins：agent runtime open source（pos54）已开单；ai programing（pos67）转 P1 拼写变体。
+- 失败记录：21:10 futurepedia 重抓超时、topai 403、zens_ink competitor_gap 对 futurepedia sitemap 返回 0 页（已知死路）；未编造搜索量。
+- 写入 state：P0 3 条（serp_verified=true）+ P1 5 条。
+

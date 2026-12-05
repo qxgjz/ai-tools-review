@@ -1,0 +1,205 @@
+{
+ "generated_at": "2026-12-05T21:30:00+08:00",
+ "gsc": {
+  "window": {
+   "start": "2026-11-04",
+   "end": "2026-12-03"
+  },
+  "clicks": 0,
+  "impressions": 88,
+  "pages_with_impressions": 49,
+  "queries": 7,
+  "sitemap_urls": 967,
+  "coverage_pct": 5.07,
+  "last7_impressions": 15,
+  "zero_impression_days": 7,
+  "days": 29
+ },
+ "ga4": {
+  "summary": {
+   "Sessions": "4808",
+   "Total Users": "4596",
+   "Engaged Sessions": "303",
+   "Engagement Rate": "6.3%",
+   "Avg Session Duration": "12.0s",
+   "Screen Page Views": "3685",
+   "Key Events": "0"
+  },
+  "channels": [
+   [
+    "Direct",
+    "4744",
+    "286",
+    "0"
+   ],
+   [
+    "Unassigned",
+    "47",
+    "0",
+    "0"
+   ],
+   [
+    "Organic Search",
+    "11",
+    "8",
+    "0"
+   ],
+   [
+    "AI Assistant",
+    "10",
+    "3",
+    "0"
+   ],
+   [
+    "Referral",
+    "6",
+    "6",
+    "0"
+   ]
+  ],
+  "countries": [
+   [
+    "Singapore",
+    "3021",
+    "14",
+    "0.5%"
+   ],
+   [
+    "United States",
+    "1267",
+    "198",
+    "15.6%"
+   ],
+   [
+    "China",
+    "206",
+    "42",
+    "20.4%"
+   ],
+   [
+    "Iran",
+    "44",
+    "4",
+    "9.1%"
+   ],
+   [
+    "Brazil",
+    "29",
+    "2",
+    "6.9%"
+   ],
+   [
+    "Colombia",
+    "19",
+    "0",
+    "0.0%"
+   ]
+  ],
+  "devices": [
+   [
+    "desktop",
+    "4104",
+    "243",
+    "5.9%"
+   ],
+   [
+    "mobile",
+    "684",
+    "60",
+    "8.8%"
+   ]
+  ],
+  "top_source_medium_landing": [
+   [
+    "(direct) / (none)",
+    "(not set)",
+    "1543",
+    "0",
+    "0"
+   ],
+   [
+    "(direct) / (none)",
+    "/",
+    "273",
+    "46",
+    "0"
+   ],
+   [
+    "(direct) / (none)",
+    "/submit",
+    "238",
+    "145",
+    "0"
+   ],
+   [
+    "(direct) / (none)",
+    "/tools/midjourney",
+    "185",
+    "10",
+    "0"
+   ],
+   [
+    "(direct) / (none)",
+    "/compare",
+    "168",
+    "8",
+    "0"
+   ],
+   [
+    "(direct) / (none)",
+    "/blog/perplexity-review-2026",
+    "156",
+    "6",
+    "0"
+   ],
+   [
+    "(direct) / (none)",
+    "/blog/perplexity-ai-review-2026",
+    "81",
+    "0",
+    "0"
+   ],
+   [
+    "(not set)",
+    "(not set)",
+    "39",
+    "0",
+    "0"
+   ]
+  ],
+  "last7_sessions": 898,
+  "last7_engaged": 79
+ },
+ "sections": {
+  "compare": {
+   "urls": 11,
+   "with_impressions": 0,
+   "rate_pct": 0.0
+  },
+  "blog": {
+   "urls": 348,
+   "with_impressions": 21,
+   "rate_pct": 6.0
+  },
+  "alternatives": {
+   "urls": 9,
+   "with_impressions": 0,
+   "rate_pct": 0.0
+  },
+  "tools": {
+   "urls": 533,
+   "with_impressions": 18,
+   "rate_pct": 3.4
+  },
+  "category": {
+   "urls": 17,
+   "with_impressions": 2,
+   "rate_pct": 11.8
+  },
+  "subcategory": {
+   "urls": 37,
+   "with_impressions": 0,
+   "rate_pct": 0.0
+  }
+ }
+}

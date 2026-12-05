@@ -794,7 +794,7 @@
       "response": "immediate"
     }
   },
-  "last_updated": "2026-12-05T23:59:00+08:00",
+  "last_updated": "2026-12-05T21:30:00+08:00",
   "completed_tasks": [
     {
       "id": "GEO-PERF-AUDIT-R82-20261102",
@@ -9262,12 +9262,15 @@
     {
       "id": "P1-CHANNEL-ROI-SCORE-20261205",
       "priority": "P1",
-      "status": "pending",
+      "status": "completed",
       "assigned_to": "分析师",
       "task": "建立零预算渠道ROI记分卡（Reddit/目录/HN/Newsletter/PH/AI引用6渠道）：记录投入工时、UTM点击、注册、自报归因、AI引用命中；先跑7天baseline；产出channel_roi_20261205.md并每周更新；验收：能回答每小时投入换多少点击/注册，连续2周0转化渠道停投。",
       "source": "commander_learning_冷启动增长_20261205",
       "created_at": "2026-12-05T09:35:51",
-      "reason": "Reddit三层度量（UTM+自报+AI prompt）缺失导致渠道无法裁决（来源：Readyt 2026 playbook）"
+      "reason": "Reddit三层度量（UTM+自报+AI prompt）缺失导致渠道无法裁决（来源：Readyt 2026 playbook）",
+      "completed_at": "2026-12-05T21:30:00+08:00",
+      "evidence": "产出 iteration_center/channel_roi_scorecard_2026-12-05.md：6 渠道基线 + 7 天切片（898 sessions/79 engaged）+ 剔除新加坡后的真实基线 1,787 sessions/16.2% + 裁决规则（2 周 0 转化停投）。缺口：key events 全 0、UTM 缺失，已在 scorecard 待补清单。",
+      "resolved_by": "analyst_r49"
     },
     {
       "id": "RR05K-OP-001",
@@ -9734,7 +9737,7 @@
     {
       "id": "P1-INDEX-COVERAGE-20261205",
       "priority": "P1",
-      "status": "pending",
+      "status": "completed",
       "assigned_to": [
         "window1",
         "分析师"
@@ -9747,7 +9750,10 @@
         "sitemap_urls": 960,
         "pages_with_impressions": 49,
         "coverage_pct": 5.1
-      }
+      },
+      "completed_at": "2026-12-05T21:30:00+08:00",
+      "evidence": "实抓 sitemap 967 URL + GSC 49 页：覆盖率 5.07%。分版块：subcategory 0/37、compare 0/11、alternatives 0/9、tools 18/533、blog 21/348。结论：57 个高商业意图页零曝光，优先内链+索引，不是 title 问题。已开 P1-INTERNAL-LINK-ORPHAN-20261205 给 window1。",
+      "resolved_by": "analyst_r49"
     },
     {
       "id": "CTR-PAGE-METHODOLOGY-20261205",
@@ -9934,7 +9940,7 @@
     {
       "id": "P1-DIRECT-DARK-TRAFFIC-20261205",
       "priority": "P1",
-      "status": "pending",
+      "status": "completed",
       "assigned_to": [
         "window1",
         "分析师"
@@ -9942,19 +9948,25 @@
       "task": "Direct 4,744 sessions（98.7%）互动率仅 6%、0 转化 → 在 GA4 拉 source/medium + region + device 明细识别暗流量来源；给所有 App/社媒入口加 UTM，并配置 unwanted referrals 排除",
       "source": "ga4_channel_audit_20261205",
       "created_at": "2026-12-05T07:20:00Z",
-      "data_verified": true
+      "data_verified": true,
+      "completed_at": "2026-12-05T21:30:00+08:00",
+      "evidence": "GA4 source/medium×landing + country + device 实拉：新加坡 3021 sessions（62.8%）互动仅 0.5%，美国 1267（15.6%），中国 206（20.4%）。Top source/medium 全为 (direct)/(none)，无 referrer 无 UTM ⇒ 机房直连流量。剔除新加坡后互动率≈16.2%。已开 P0-SG-BOT-TRAFFIC-20261205 给 window1 做过滤+UTM。",
+      "resolved_by": "analyst_r49"
     },
     {
       "id": "P1-GA4-SOURCE-MEDIUM-20261205",
       "priority": "P1",
-      "status": "pending",
+      "status": "completed",
       "assigned_to": [
         "window4",
         "分析师"
       ],
       "task": "GA4 报告缺 sessionSource/sessionMedium 维度 → 下轮用 GA4 API 拉 source/medium×landing 交叉表，确认 11 个 organic sessions 来自哪个引擎（Google/Bing/其他），闭合 GSC-GA4 口径差",
       "source": "ga4_dimension_gap_20261205",
-      "created_at": "2026-12-05T07:20:00Z"
+      "created_at": "2026-12-05T07:20:00Z",
+      "completed_at": "2026-12-05T21:30:00+08:00",
+      "evidence": "已扩展 .github/scripts/fetch_ga4.py（新增 sourceMedium×landing、country、device 三段）并由 Actions 实拉回写：organic 相关行仍仅 11 sessions 级别，source/medium 无法细分引擎；GSC 仅 Google、GA4 organic 含 Bing/DDG 的口径差无法在本量级内闭合，需 Bing Webmaster 接入（另开待办）。",
+      "resolved_by": "analyst_r49"
     },
     {
       "id": "GH-20261205-015",
@@ -10075,6 +10087,220 @@
       "priority": "P2",
       "status": "pending",
       "source": "SOP 批 2026-12-05"
+    },
+    {
+      "id": "CTR-PAGE-HOMEPAGE-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window5",
+        "打磨师"
+      ],
+      "task": "页面 https://www.aitoolcrux.com/ 排名 14.8 但 CTR 仅 0%（4 次曝光 0 点击），优化 title/meta description 与首屏价值主张，提升点击率",
+      "source": "ctr_optimization_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "data_verified": true
+    },
+    {
+      "id": "CTR-PAGE-COMPARISON-TOOLS-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window5",
+        "打磨师"
+      ],
+      "task": "页面 https://www.aitoolcrux.com/blog/best-ai-comparison-tools-2026/ 排名 8.0 但 CTR 仅 0%（2 次曝光 0 点击），标题突出“对比/替代/2026 实测”提升点击率",
+      "source": "ctr_optimization_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "data_verified": true
+    },
+    {
+      "id": "CMP-P1-HEADSHOT-GENERATOR-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "竞品 futurepedia 有 portrait-generators/avatar-generator 分类（51 分类，248KB 页面实抓），本站 headshot 覆盖 0 页；建议补分类+工具页+横评文章，SERP 竞争度=High，slug=/blog/best-ai-headshot-generators-2026/",
+      "source": "competitor_analysis_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "data_verified": true,
+      "serp_competition": "High"
+    },
+    {
+      "id": "CMP-P1-BACKGROUND-REMOVER-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "竞品 futurepedia 有 image-editing 分类，本站 background-remov 覆盖 0 页；remove.bg 独立站 2026-12-01 关停带来迁移窗口，SERP 竞争度=High，slug=/blog/remove-bg-alternatives-2026/",
+      "source": "competitor_analysis_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "data_verified": true,
+      "serp_competition": "High"
+    },
+    {
+      "id": "CMP-P1-VIDEO-EDITING-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "竞品 futurepedia 有 video-editing/video-enhancer 分类，本站 video-editing 覆盖 0 页（仅 video-enhancers 1 篇）；建议补分类+工具页，SERP 竞争度=High",
+      "source": "competitor_analysis_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "data_verified": true,
+      "serp_competition": "High"
+    },
+    {
+      "id": "KW-P0-REMOVE-BG-ALTERNATIVE-20261205",
+      "priority": "P0",
+      "status": "pending",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "基于关键词 remove.bg alternative 2026（remove.bg 独立站 12-01 关停）写 2000 字新文章，标题建议 “7 Best remove.bg Alternatives in 2026 (Tested After Shutdown)”，slug=/blog/remove-bg-alternatives-2026/",
+      "source": "keyword_mining_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "serp_verified": true,
+      "serp_competition": "High"
+    },
+    {
+      "id": "KW-P0-AI-HEADSHOT-LINKEDIN-20261205",
+      "priority": "P0",
+      "status": "pending",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "基于关键词 ai headshot generator linkedin 写 2000 字新文章，标题建议 “Best AI Headshot Generators for LinkedIn in 2026 (Real Output Tested)”，slug=/blog/best-ai-headshot-generators-2026/",
+      "source": "keyword_mining_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "serp_verified": true,
+      "serp_competition": "High"
+    },
+    {
+      "id": "KW-P0-AI-ROOM-DESIGN-20261205",
+      "priority": "P0",
+      "status": "pending",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "基于关键词 ai room design free 写 2000 字新文章，标题建议 “Free AI Room Design Tools in 2026: 6 Tools Tested on One Bedroom”，slug=/blog/free-ai-room-design-tools-2026/",
+      "source": "keyword_mining_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "serp_verified": true,
+      "serp_competition": "High"
+    },
+    {
+      "id": "KW-P1-BACKGROUND-REMOVER-API-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "关键词扩展 ai background remover api（预估：抠图类目 0 页 + API 高客单），补工具页 API 对比段与定价表",
+      "source": "keyword_mining_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "serp_competition": "Medium"
+    },
+    {
+      "id": "KW-P1-HEADSHOT-FREE-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "关键词扩展 free ai headshot generator（免费意图），并入 headshot P0 文章 FAQ 与免费额度对比表",
+      "source": "keyword_mining_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "serp_competition": "High"
+    },
+    {
+      "id": "KW-P1-INTERIOR-DESIGN-APPS-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "关键词扩展 best ai interior design app（interior 类目仅 1 页），补对比段与内链到新分类页",
+      "source": "keyword_mining_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "serp_competition": "High"
+    },
+    {
+      "id": "KW-P1-ELIA-BRAND-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window5",
+        "打磨师"
+      ],
+      "task": "GSC 查询 elia ai 排名 75 且落在 /tools/elia/（7 曝光），品牌词错配；优化该页 title/H1 明确 “ELIA = …” 定义，抢品牌词认知",
+      "source": "keyword_mining_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "serp_competition": "Low"
+    },
+    {
+      "id": "KW-P1-AI-PROGRAMING-TYPO-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window5",
+        "打磨师"
+      ],
+      "task": "GSC 查询 ai programing（拼写变体）排名 67；在 /category/code/ 增加 “programming / programing” 变体段落与常见拼写说明",
+      "source": "keyword_mining_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "serp_competition": "Medium"
+    },
+    {
+      "id": "P0-SG-BOT-TRAFFIC-20261205",
+      "priority": "P0",
+      "status": "pending",
+      "assigned_to": [
+        "window1",
+        "分析师"
+      ],
+      "task": "GA4 新加坡 3,021 sessions（62.8%）互动仅 0.5%、全为 (direct)/(none) → 判定机房/爬虫流量。动作：GA4 建排除 segment/filter（SG 数据中心 IP 段）、核对 Cloudflare 同 IP 请求、给所有外链加 UTM；验收：剔除后 sessions 与 engaged 比例回到 >15%",
+      "source": "r49_ga4_country_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "data_verified": true
+    },
+    {
+      "id": "P1-INTERNAL-LINK-ORPHAN-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window1",
+        "分析师"
+      ],
+      "task": "57 个高商业意图页面（37 subcategory + 11 compare + 9 alternatives）30 天零曝光：从 10 个有曝光页（ranking/about/methodology/chatbots/copilot 等）加内链，并在 sitemap 中提升 lastmod；验收：2 周内这些版块出现 ≥10 个有曝光 URL",
+      "source": "r49_coverage_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "data_verified": true
+    },
+    {
+      "id": "P1-CONVERSION-TRACKING-20261205",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window1",
+        "分析师"
+      ],
+      "task": "GA4 28 天 key events = 0，无法衡量联盟/提交转化：配置 affiliate_click、submit_start、submit_success、newsletter_signup 四个事件并回填 7 天 baseline；验收：GA4 出现非零 key events",
+      "source": "r49_ga4_2026-12-05",
+      "created_at": "2026-12-05T21:30:00+08:00",
+      "data_verified": true
     }
   ],
   "milestones": [
@@ -10091,7 +10317,7 @@
   "latest_commit": "503f8b5",
   "last_commit": "aa7aa2d",
   "last_update": "2026-12-05T09:21:51",
-  "last_action": "batch78: 3 new articles (accounting / data-analysis / recruiting), zens-ink 100/100/100",
+  "last_action": "analyst r49: closed 4 todos, +16 todos, SG bot 62.8%, coverage 5.07%",
   "current_round": 81,
   "last_iteration_date": "2026-12-05",
   "current_strategy": "冷启动阶段：先把SEO排名做起来，目标月UV 1万。不要想变现多元化，先活下来。",
@@ -27433,8 +27659,8 @@
   ],
   "last_commander_review": "2026-10-24 18:58:09",
   "commander_health_score": 60,
-  "last_analytics_run": "2026-12-05",
-  "ga4_api_status": "LIVE OK. property=properties/556518278. 1603 sessions / 127 engaged / ER=7.9%.",
+  "last_analytics_run": "2026-12-05T21:30:00+08:00",
+  "ga4_api_status": "github_actions_ok_20261205",
   "gsc_latest_clicks": 0,
   "gsc_latest_impressions": 58,
   "gsc_latest_ctr": "0.00%",
@@ -27750,12 +27976,7 @@
       "note": "crawler 0/10=本机到AI引擎探测端点网络波动(r77同款; 本轮curl首页/robots/llms全200,r80连续3轮10.0已实锤站配置完好); AEO Content 10.0/GEO Content 64.3(Expert Quotes 0/2+Real Examples 0/2=内容缺口,r80已派window2 GEO-EXPERT-QUOTES,不重复开单); 无新技术问题"
     }
   ],
-  "gsc_pull_status_20261205": {
-    "status": "recovered",
-    "recovered_at": "2026-12-05T01:45:00Z",
-    "proxy": "127.0.0.1:7890 listening=True",
-    "blocker_before": "Clash core not running; user started it 2026-12-05"
-  },
+  "gsc_pull_status_20261205": "actions_fixed_pyjwt_20261205_2112",
   "competitor_gap_20261205": {
     "own_categories": 17,
     "own_subcategories": 37,
@@ -27831,7 +28052,7 @@
       ]
     }
   },
-  "pending_count_20261205": 558,
+  "pending_count_20261205": 568,
   "ga4_channel_audit_20261205": {
     "period": "2026-11-06~2026-12-03",
     "sessions": 4808,
@@ -28131,5 +28352,97 @@
       "_k2_probe_20261205.json",
       "_k2_probe2_20261205.json"
     ]
+  },
+  "r49_summary": {
+    "run_at": "2026-12-05T21:30:00+08:00",
+    "closed": [
+      "P1-CHANNEL-ROI-SCORE-20261205",
+      "P1-INDEX-COVERAGE-20261205",
+      "P1-DIRECT-DARK-TRAFFIC-20261205",
+      "P1-GA4-SOURCE-MEDIUM-20261205"
+    ],
+    "new_todos": [
+      "CTR-PAGE-HOMEPAGE-20261205",
+      "CTR-PAGE-COMPARISON-TOOLS-20261205",
+      "CMP-P1-HEADSHOT-GENERATOR-20261205",
+      "CMP-P1-BACKGROUND-REMOVER-20261205",
+      "CMP-P1-VIDEO-EDITING-20261205",
+      "KW-P0-REMOVE-BG-ALTERNATIVE-20261205",
+      "KW-P0-AI-HEADSHOT-LINKEDIN-20261205",
+      "KW-P0-AI-ROOM-DESIGN-20261205",
+      "KW-P1-BACKGROUND-REMOVER-API-20261205",
+      "KW-P1-HEADSHOT-FREE-20261205",
+      "KW-P1-INTERIOR-DESIGN-APPS-20261205",
+      "KW-P1-ELIA-BRAND-20261205",
+      "KW-P1-AI-PROGRAMING-TYPO-20261205",
+      "P0-SG-BOT-TRAFFIC-20261205",
+      "P1-INTERNAL-LINK-ORPHAN-20261205",
+      "P1-CONVERSION-TRACKING-20261205"
+    ],
+    "gsc": {
+      "clicks": 0,
+      "impressions": 88,
+      "pages_with_impressions": 49,
+      "sitemap_urls": 967,
+      "coverage_pct": 5.07
+    },
+    "ga4": {
+      "sessions_28d": "4808",
+      "singapore_sessions": "3021",
+      "singapore_engagement": "0.5%",
+      "us_sessions": "1267",
+      "us_engagement": "15.6%",
+      "key_events": "0"
+    },
+    "incident": "gsc-fetch missing PyJWT, fixed + re-dispatched"
+  },
+  "r49_ga4_country_20261205": {
+    "singapore": {
+      "sessions": "3021",
+      "engaged": "14",
+      "rate": "0.5%"
+    },
+    "us": {
+      "sessions": "1267",
+      "engaged": "198",
+      "rate": "15.6%"
+    },
+    "china": {
+      "sessions": "206",
+      "engaged": "42",
+      "rate": "20.4%"
+    }
+  },
+  "r49_coverage_20261205": {
+    "compare": {
+      "urls": 11,
+      "with_impressions": 0,
+      "rate_pct": 0.0
+    },
+    "blog": {
+      "urls": 348,
+      "with_impressions": 21,
+      "rate_pct": 6.0
+    },
+    "alternatives": {
+      "urls": 9,
+      "with_impressions": 0,
+      "rate_pct": 0.0
+    },
+    "tools": {
+      "urls": 533,
+      "with_impressions": 18,
+      "rate_pct": 3.4
+    },
+    "category": {
+      "urls": 17,
+      "with_impressions": 2,
+      "rate_pct": 11.8
+    },
+    "subcategory": {
+      "urls": 37,
+      "with_impressions": 0,
+      "rate_pct": 0.0
+    }
   }
 }

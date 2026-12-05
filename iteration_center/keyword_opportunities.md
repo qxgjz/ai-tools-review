@@ -817,3 +817,32 @@ Total keywords analyzed: 累计 70+（r29 起 SERP 验证口径），本轮 SERP
 | milvus web ui | milvus.io 官方文档、阿里云帮助中心（文档意图） | High | 商业价值低，仅作 P1 工具页补充，不单开文章 |
 
 产出：P0 2 个（均已 SERP 验证 High）、P1 5 个。搜索量全部为**预估**，依据为 GSC 实际曝光 + SERP 首页密度。
+
+## r49（2026-12-05 21:30 CST） GSC + 竞品驱动挖词（r49）
+
+数据：GSC 7 查询 / 49 页；自家 sitemap 967 URL；竞品同日快照 51 分类。
+
+### P0（3 个，均已 SERP 实搜验证）
+
+| 关键词 | 依据 | 竞争度 | 建议标题 | slug |
+|---|---|---|---|---|
+| remove.bg alternative 2026 | remove.bg 独立站 2026-12-01 关停（toolradar 实测页），迁移需求确定 | High | “7 Best remove.bg Alternatives in 2026 (Tested After Shutdown)” | `/blog/remove-bg-alternatives-2026/` |
+| ai headshot generator linkedin | 本站 headshot 覆盖 0；竞品 6 篇 2026-11 榜单 | High | “Best AI Headshot Generators for LinkedIn in 2026 (Real Output Tested)” | `/blog/best-ai-headshot-generators-2026/` |
+| ai room design free | 本站 interior 覆盖仅 1 页；竞品 6 篇 | High | “Free AI Room Design Tools in 2026: 6 Tools Tested on One Bedroom” | `/blog/free-ai-room-design-tools-2026/` |
+
+### P1（5 个）
+
+| 关键词 | 依据 | 建议动作 |
+|---|---|---|
+| ai background remover api | 抠图类目 0 页，API 意图客单价高 | 工具页 + API 对比段 |
+| free ai headshot generator | headshot 长尾，免费意图 | 并入 P0 文章 FAQ |
+| best ai interior design app | interior 类目薄 | 分类页 + 内链 |
+| elia ai | GSC 已有曝光（pos 75），品牌词错配 | 优化 `/tools/elia/` 标题与首屏定义 |
+| ai programing（拼写变体） | GSC pos 67，用户拼写错误 | `/category/code/` 增加 “programing” 变体段落 |
+
+### Easy Wins（排名 20-50、有曝光）
+
+- `agent runtime open source`（pos 54）已由 r48 开 P0 文章单。
+- `ai programing`（pos 67）→ 归入 P1 拼写变体优化。
+- 其余查询排名 68-91，暂不投入。
+

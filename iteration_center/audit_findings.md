@@ -5003,3 +5003,66 @@ P1 × 1 索引覆盖、P1 × 2 CTR、P1 × 3 竞品类目、P0 × 2 关键词（
 ### G. 环境风险
 
 15:12 重拉 GSC 失败：`127.0.0.1:7890` WinError 10061（Clash 再次断开）。本轮数值以 01:30 实拉为准，未改写。
+
+## r49（2026-12-05 21:30 CST）：GA4 维度补齐 + 索引覆盖二次诊断
+
+数据来源：GSC 01:30 实拉（`gsc_deep_20261205.json`，窗口 2026-11-04~2026-12-03）；GA4 21:12 由 GitHub Actions（美国节点）实拉并回写 `ga4_2026-11-06_2026-12-03.md`；本站 sitemap 21:05 直连实抓 **967 URL**。
+
+### A. P0 新发现：GA4 62.8% 会话来自新加坡机房流量
+
+| 国家 | Sessions | Engaged | 互动率 |
+|---|---|---|---|
+| Singapore | 3021 | 14 | 0.5% |
+| United States | 1267 | 198 | 15.6% |
+| China | 206 | 42 | 20.4% |
+
+- 总计 4808 sessions / 303 engaged（6.3%）。剔除新加坡后：约 1,787 sessions、289 engaged ≈ **16.2%**，是账面值的 2.6 倍。
+- 设备：desktop 4104（5.9%）、mobile 684（8.8%）。
+- Source/Medium 前 8 行全部是 `(direct) / (none)`，说明这批流量既无 referrer 也无 UTM——典型机房直连/爬虫/代理池特征。
+- 结论：**站点真实受众 ≈ 美国 1,267 + 中国 206 的量级，账面 4,808 是虚数**。所有基于 sessions 的转化率、CVR 判断都必须先排除新加坡。
+
+### B. 索引覆盖：967 URL 仅 49 页有曝光（5.07%）
+
+| 版块 | URL 数 | 有曝光 | 覆盖率 |
+|---|---|---|---|
+| tools | 533 | 18 | 3.4% |
+| blog | 348 | 21 | 6.0% |
+| subcategory | 37 | 0 | 0.0% |
+| category | 17 | 2 | 11.8% |
+| compare | 11 | 0 | 0.0% |
+| alternatives | 9 | 0 | 0.0% |
+
+- **57 个最高商业意图页面（37 子分类 + 11 compare + 9 alternatives）30 天零曝光**，这是比 title/meta 更前置的问题：页面没进索引或没被判定相关。
+- 近 7 天曝光合计仅 15 次，29 天里 7 天为 0。曝光基数不足以支撑任何 CTR 实验结论。
+- 高曝光页仍集中在 `/ranking/`（8 imp, pos 4.2）、`/tools/elia/`（7 imp, pos 60.6）、`/blog/best-ai-chatbots-2026/`（6 imp, pos 2.8）。
+
+### C. 渠道 ROI baseline（7 天）
+
+| 渠道 | Sessions(7d) | Engaged(7d) | Key Events | 备注 |
+|---|---|---|---|---|
+| (direct)/(none) | 898 | 79 | 0 | 含新加坡机房，需过滤后重算 |
+| Organic Search | 少量（28d 11） | 8 | 0 | Google 为主，量级可忽略 |
+| Referral | 6 (28d) | 6 | 0 | 目录站/工具站推荐 |
+| AI Assistant | 10 (28d) | 3 | 0 | ChatGPT/Perplexity 引用 |
+| Social / HN | 0 可见 | 0 | 0 | UTM 缺失，无法归因 |
+
+### D. CTR 机会（排名 5-15、CTR 0%）
+
+| 页面 | 曝光 | 平均排名 | 现状 |
+|---|---|---|---|
+| `/` | 4 | 14.8 | 有曝光无点击 |
+| `/blog/best-ai-comparison-tools-2026/` | 2 | 8.0 | 对比意图强，标题未突出“对比/替代” |
+| `/blog/microsoft-365-copilot-review-2026/` | 5 | 6.4 | 已被 r48 开单，勿重复 |
+
+### E. 竞品缺口（本轮实抓受限，使用同日 15:10 快照 + 21:05 自家 sitemap）
+
+- futurepedia `/ai-tools`：**51 分类 / 248,296 B**（15:10 抓取成功）；本轮 21:10 重抓超时、topai 403，已记录失败，不伪造新数据。
+- 映射后真实缺口：`portrait-generators`（头像/职业照）、`image-editing`（抠图/背景移除）、`video-editing`。本站对应 slug 命中数：headshot **0**、background-remov **0**、video-editing **0**。
+
+### F. 运维事故：GSC 每日拉取静默失败
+
+- 21:08 触发 `gsc-fetch.yml`：步骤显示 success，但报告 `Generated` 仍是 01:30，无新提交。
+- 下载 job 日志定位：`ModuleNotFoundError: No module named 'jwt'`，工作流只装了 `google-api-python-client google-auth`，缺 **PyJWT**，被 `|| echo warning` 吞掉。
+- 已修（`9cfb467` 之后的提交）：`pip install ... PyJWT`，本轮触发验证中。
+- 同类隐患：`continue-on-error` + `|| true` 会把取数失败伪装成成功；建议给 fetch 脚本加退出码检查与失败告警。
+

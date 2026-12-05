@@ -88,3 +88,29 @@
 | 薄覆盖（1 篇博客 + 0 工具页） | 10 |
 
 本轮从薄覆盖中取 3 个开单：text-to-speech、translators、video-enhancer（均 P1，data_verified）。完全缺口 3 个已由 r46 开单（CMP-P1-CONTENTCREATION/GAMING/WORKFLOW），不重复。
+
+## r49（2026-12-05 21:30 CST）：竞品缺口复算（受限于抓取失败，仅用同日快照）
+
+| 维度 | 数据 |
+|---|---|
+| 自家 sitemap | 967 URL（tools 533 / blog 348 / subcategory 37 / category 17 / compare 11 / alternatives 9） |
+| futurepedia | 51 分类，248,296 B（15:10 实抓快照） |
+| topai | 本轮 403（未取得新数据） |
+| futurepedia 本轮重抓 | 超时失败（21:10） |
+
+### 内容缺口（按商业意图排序）
+
+| 缺口 | 竞品对应分类 | 本站覆盖 | 建议动作 | SERP 竞争度 |
+|---|---|---|---|---|
+| AI 职业头像/Headshot | portrait-generators / avatar-generator | 0 页 | 新分类 + 工具页 + 横评文章 | High |
+| 背景移除/抠图 | image-editing | 0 页（仅 image-editing 相关文章） | 新分类 + 工具页 | High |
+| 视频剪辑 | video-editing / video-enhancer | 0 页 | 新分类 + 工具页 | High |
+
+### SERP 验证（3 词，实搜）
+
+| 关键词 | 前 10 结果特征 | 竞争度 | 切入角度 |
+|---|---|---|---|
+| best ai headshot generator 2026 | pose.ai / proshoot / kenerateai / aibirdview / aitoolsbakery 等 6 篇榜单，多为 2026-11 更新 | High | 按“LinkedIn 场景 + 免费额度 + 相似度实测”横评，附真实出图对比 |
+| best ai background remover 2026 | lister.ai / templix / toolradar / letsenhance / toolchase / toolworthy 6 篇；**remove.bg 独立站 2026-12-01 关停** | High | 抢“remove.bg 替代/关停迁移”时效词，做迁移指南 + 批量/API 对比 |
+| best ai interior design tools 2026 | archivinci / meltflex / fenestra / genroom / decorb / decorcopilot 6 篇 | High | 按“上传自家房间照前后对比 + 免费次数”实测，避开纯榜单 |
+
