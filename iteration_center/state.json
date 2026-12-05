@@ -27474,7 +27474,7 @@
       "PR merge blocked if audit fails"
     ]
   },
-  "last_push_commit": "684c6de",
+  "last_push_commit": "f66c5f7312a95e224f050a26d25bf1162f663f4c",
   "last_push_time": "2026-09-30T13:17:00+08:00",
   "total_posts": 294,
   "last_cycle_result": "pushed 17 new articles, fixed merge conflict, fixed F-grade article, fixed missing category fields",
@@ -28020,7 +28020,8 @@
       "push_note": "github.com 域不可达；API 提交 27 文件，fetch 回读远端 main=fbc2485，本地 reset --mixed 对齐",
       "readingtime_fixed": 40,
       "readingtime_residual_mismatch": 0,
-      "final_verify": "origin/main 回读：posts=294, template_sig=0, content_lt3000=0, state round=81, 7/7 待办 completed, about/methodology title-desc 达标"
+      "final_verify": "origin/main 回读：posts=294, template_sig=0, content_lt3000=0, state round=81, 7/7 待办 completed, about/methodology title-desc 达标",
+      "final_commit": "f66c5f7312a95e224f050a26d25bf1162f663f4c"
     }
   },
   "backlinks_status_20261205b": {

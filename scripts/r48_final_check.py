@@ -22,7 +22,7 @@ IDS = ['P0-CONTENT-TEMPLATE-EXPANSION-20261205', 'CTR-PAGE-ABOUT-20261027', 'CTR
        'CTR-PAGE-RANKING-20261205', 'CTR-PAGE-BEST-AI-CHATBOTS-20261205', 'CTR-PAGE-COPILOT-REVIEW-20261205',
        'CTR-PAGE-OPENAI-ASTRA-20261205']
 by_id = {}
-for key in ('current_todo', 'completed_todo', 'archived_todos'):
+for key in ('current_todo', 'completed_todo', 'archived_todos', 'next_iteration_focus'):
     for t in st.get(key, []):
         if isinstance(t, dict) and t.get('id') in IDS:
             by_id[t['id']] = t
@@ -56,7 +56,7 @@ for f in ['app/about/page.tsx', 'app/methodology/page.tsx']:
     d = re.search(r"description:\s*'([^']+)'", src)
     print('%s title=%s(%d) desc=%d' % (f, t.group(1) if t else '?', len(t.group(1)) if t else 0, len(d.group(1)) if d else 0))
 
-ok = (head == remote and st.get('current_round') == 81 and len(closed) >= 7 and len(posts) >= 294
-      and len(hit) == 0 and '## 12.' in log)
+ok = (head == remote and st.get('current_round') == 81 and len(closed) == len(IDS) and len(posts) >= 294
+      and len(hit) == 0 and len(wc_bad) == 0 and '## 12.' in log and '## 13.' in log)
 print('FINAL_CHECK=%s' % ('PASS' if ok else 'FAIL'))
 sys.exit(0 if ok else 1)
