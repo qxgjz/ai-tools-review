@@ -26,14 +26,41 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const sub = subcats[params.slug];
   if (!sub) return { title: 'Not Found' };
   const parentLabel = CATEGORY_NAMES[sub.parent] || sub.parent;
-  // 仅同名子分类（如 vector-databases vs vector-db）加父类防重复 title；其余保持简洁（≤60 字符）
+  // 仅同名子分类（如 vector-databases vs vector-db）加父类防重复 title
   const isDuplicateName = Object.values(subcats).filter((s) => s.name === sub.name).length > 1;
-  const title = isDuplicateName
-    ? `${sub.name} - ${parentLabel} AI Tools | AIToolCrux`
-    : `${sub.name} AI Tools | AIToolCrux`;
+  // R48: 去掉 name 里重复的 "AI " 前缀（原模板会生成 "AI Voice Generators AI Tools"）
+  const bare = sub.name.replace(/^AI\s+/i, '');
+  const lead = isDuplicateName ? `${bare} (${parentLabel.replace(/^AI\s+/i, '')})` : bare;
+  const n = sub.toolCount ?? 0;
+  // 名称已含 Tools 时不再叠加，避免 "Email Tools Tools"
+  const noun = /tools?$/i.test(bare) ? '' : ' Tools';
+  const titleCandidates =
+    n > 0
+      ? [
+          `Best ${lead}${noun} 2026: Top ${n} Rated, Hands-On Tested`,
+          `Best ${lead}${noun} 2026: Top ${n} Rated & Tested`,
+          `${lead}${noun} 2026: ${n} Tested & Ranked`,
+          `Best ${lead}${noun} 2026: Ranked & Tested`,
+          `Best ${lead}${noun} 2026: Hands-On Reviews`,
+        ]
+      : [
+          `Best ${lead}${noun} 2026: Ranked, Priced, Hands-On Tested`,
+          `Best ${lead}${noun} 2026: Ranked, Priced & Tested`,
+          `Best ${lead}${noun} 2026: Hands-On Reviews`,
+          `${lead}${noun} 2026: Buying Guide & Comparisons`,
+          `Best ${lead}${noun} 2026`,
+        ];
+  const titleInRange = titleCandidates.find((t) => t.length >= 50 && t.length <= 60);
+  const title =
+    titleInRange ||
+    [...titleCandidates].sort((a, b) => Math.abs(a.length - 55) - Math.abs(b.length - 55))[0];
+  // R48: desc 120-155，不硬切
+  let description = `Compare ${bare.toLowerCase()} tools for 2026: 6-criteria scores, real hands-on tests, pricing, pros and cons, plus clear verdicts.`;
+  if (description.length < 120) description += ' Updated with new test data.';
+  if (description.length > 155) description = description.slice(0, 152).trimEnd();
   return {
     title,
-    description: `Discover the best ${sub.name.toLowerCase()} AI tools of 2026. We test and review ${sub.toolCount}+ tools with real hands-on experience, pricing, and pros/cons.`,
+    description,
     alternates: {
       canonical: `https://www.aitoolcrux.com/subcategory/${params.slug}`,
     },

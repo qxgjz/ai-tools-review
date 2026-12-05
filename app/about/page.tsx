@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { Shield, Award, Users, Mail, Github, ExternalLink, CheckCircle2, Star } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'About AIToolCrux: How We Test 291 AI Tools (2026)',
+  title: 'About AIToolCrux: How We Test 291 AI Tools in 2026',
   description:
     'Meet the team behind 291 hands-on AI tool reviews. See our 6-dimension scoring, real test screenshots, and why 2026 buyers trust our verdicts.',
   alternates: {

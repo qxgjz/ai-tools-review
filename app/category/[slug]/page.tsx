@@ -525,12 +525,31 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     .join(', ');
 
   const categoryName = category.name.replace(/^AI\s+/, '').replace(/^AI/, '');
-  const title = `Best ${categoryName} AI Tools: Top ${toolCount} Rated | AIToolCrux`;
-  const description = `Discover the best ${categoryName} AI tools in 2026. Expert reviews with 6-dimension ratings, pricing comparison, pros and cons. Top picks: ${topTools}. Find the perfect ${categoryName} tool for your needs.`;
+  // R48: 去品牌后缀 + 收敛到 50-60 字符，按分类名长度自适应后缀
+  const titleBase = `Best ${categoryName} AI Tools 2026: Top ${toolCount} Rated`;
+  const titleCandidates = [
+    `${titleBase}, Hands-On Tested`,
+    `${titleBase} & Tested`,
+    titleBase,
+    `Best ${categoryName} AI Tools 2026: ${toolCount} Ranked & Tested`,
+    `Best ${categoryName} AI Tools 2026: Comparative Reviews`,
+  ];
+  const titleInRange = titleCandidates.find((t) => t.length >= 50 && t.length <= 60);
+  const title =
+    titleInRange ||
+    [...titleCandidates].sort((a, b) => Math.abs(a.length - 55) - Math.abs(b.length - 55))[0];
+  // R48: desc 不再硬切 160，优先 155 内的完整句
+  const descBase = `Best ${categoryName} AI tools in 2026, tested hands-on across 6 criteria. Compare pricing, free tiers and verdicts.`;
+  const descWithPicks = `${descBase} Top picks: ${topTools}.`;
+  let description: string;
+  if (descWithPicks.length <= 155) description = descWithPicks;
+  else if (descBase.length >= 120) description = descBase;
+  else description = `${descBase} Updated monthly.`;
+  if (description.length > 155) description = description.slice(0, 152).trimEnd();
 
   return {
     title: title,
-    description: description.slice(0, 160),
+    description: description,
     keywords: [
       `best ${categoryName} AI tools`,
       `${categoryName} AI tools 2026`,
@@ -545,7 +564,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     },
     openGraph: {
       title: title,
-      description: description.slice(0, 160),
+      description: description,
       url: `https://www.aitoolcrux.com/category/${params.slug}`,
       type: 'website',
       siteName: 'AIToolCrux',
@@ -561,7 +580,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     twitter: {
       card: 'summary_large_image',
       title: title,
-      description: description.slice(0, 160),
+      description: description,
     },
   };
 }

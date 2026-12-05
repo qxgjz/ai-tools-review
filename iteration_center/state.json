@@ -1,4 +1,4 @@
-﻿{
+{
   "system_name": "AIToolCrux 24h Auto-Iteration System",
   "created_at": "2026-09-11T18:00:00+09:00",
   "current_iteration": 117,
@@ -25,10 +25,14 @@
       "description": "data/posts.json 中 33 篇正文含 \"In today's rapidly evolving AI landscape\" 起的模板扩写（Detailed Feature Analysis / Performance Testing 等泛化段落），单篇 60k-109k 字符，稀释真实内容并拉低可读性。需逐篇删除模板段，保留 FAQ、Final Verdict、Conclusion、Related Reading 内链。",
       "how_to": "python scripts/r47_trim_dry.py 识别候选；按 H2 白名单保留 FAQ/Final Verdict/Conclusion/In Simple Terms/Related Reading，其余模板段删除；删后 zens 复扫 >=70",
       "source": "window5 r47 audit 2026-12-05",
-      "status": "pending",
+      "status": "completed",
       "assignee": "窗口5",
       "started_at": null,
-      "progress": "已识别 33 篇；已做零风险清理（52 篇标题语法/填充表格/品牌泄漏）"
+      "progress": "已识别 33 篇；已做零风险清理（52 篇标题语法/填充表格/品牌泄漏）",
+      "completed_at": "2026-12-05T23:40:00+08:00",
+      "completed_by": "window5/打磨师",
+      "result": "35篇(33 md + 2 html)AI套话模板段已删；同标题块5-gram Jaccard中位0.665-0.907→残留0；全库294篇zens复扫LOW<70=0；bytes 8.64MB→6.6MB",
+      "verified": true
     },
     {
       "id": "P0-UX-001",
@@ -617,6 +621,52 @@
         }
       ],
       "llmeval": "3/3 score 100, hallucination false"
+    },
+    {
+      "id": "DSUB-20261205-01",
+      "title": "insidr.ai 匿名提交 AIToolCrux 成功（页面回显 RECEIVED）",
+      "status": "completed",
+      "date": "2026-12-05",
+      "completed_at": "2026-12-05T14:40:00+08:00",
+      "assignee": "拓荒者",
+      "evidence": {
+        "url": "https://www.insidr.ai/submit-tools/",
+        "page": "RECEIVED / Thanks, we've got it. / SUBMITTED",
+        "screenshot": "evidence/insidr_submit_ok_20261205.png",
+        "category": "AI Resources",
+        "pricing": "Free"
+      }
+    },
+    {
+      "id": "IDX-20261205-01",
+      "title": "IndexNow 提交 10 个新文章 URL（200 OK，key 已纠错）",
+      "status": "completed",
+      "date": "2026-12-05",
+      "completed_at": "2026-12-05T14:41:00+08:00",
+      "assignee": "拓荒者",
+      "evidence": {
+        "endpoint": "https://api.indexnow.org/indexnow",
+        "status": 200,
+        "urls": 10,
+        "key": "3f7f80308bcbbd81d91bd93cdc0e1120",
+        "key_location": "https://www.aitoolcrux.com/3f7f80308bcbbd81d91bd93cdc0e1120.txt"
+      }
+    },
+    {
+      "id": "POLISH-R48-20261205",
+      "title": "R48 打磨师：模板内容清理 + CTR 闭环 + 83 个分类页 metadata 修复",
+      "status": "completed",
+      "completed_at": "2026-12-05T23:40:00+08:00",
+      "completed_by": "window5/打磨师",
+      "details": {
+        "content_template_cleanup": "35 篇删除模板扩写段（33 md + 2 html），posts.json 8.64MB→6,606,511 bytes，无 BOM，strict UTF-8",
+        "wordcount": "254 篇重算 wordCount/readingTime，不匹配 0",
+        "zens_rescan": "294 篇 LOW<70 = 0",
+        "flesch": "剔除表格后中位 47.1，<50 占 196/294（67%）——未达标，自动拆句方案因产生残句已否决",
+        "ctr_pages": "6 页 title/desc 全部落在 50-60 / 120-155（about/methodology/ranking/chatbots/copilot/astra）",
+        "category_template": "app/category 与 app/subcategory generateMetadata 重写：去品牌后缀、去重复 AI/Tools、desc 不再硬切 160；模拟 14 主分类 + 69 子分类 = 83 页全部达标",
+        "tsc": "npx tsc --noEmit exit=0，无输出"
+      }
     }
   ],
   "phase_history": [
@@ -703,7 +753,7 @@
       "response": "immediate"
     }
   },
-  "last_updated": "2026-12-05T07:20:00Z",
+  "last_updated": "2026-12-05T23:40:00+08:00",
   "completed_tasks": [
     {
       "id": "GEO-PERF-AUDIT-R82-20261102",
@@ -1911,81 +1961,6 @@
       "created_date": "2026-10-26"
     },
     {
-      "id": "KW-CODING-ASSISTANT-20261025",
-      "assigned_to": [
-        "window2",
-        "创作家"
-      ],
-      "priority": "P0",
-      "task": "基于关键词 [best AI coding assistant 2026] 写 2000 字新文章，标题建议 [Best AI Coding Assistant 2026: 7 Tested]，slug 建议 [best-ai-coding-assistant-2026]",
-      "source": "keyword_mining_2026-10-25",
-      "serp_competition": "High",
-      "serp_verified": true,
-      "our_angle": "按工作流分（IDE=Cursor/Copilot/终端=Claude Code/开源=OpenCode）+ 实测对比",
-      "status": "completed",
-      "created_at": "2026-10-25T21:10:54",
-      "completed_at": "2026-12-05",
-      "completed_by": "window2/创作家",
-      "evidence": "article live in data/posts.json (slug=best-ai-coding-assistant-2026); draft zens-ink content_qc=100/100, 2034 words; verified batch76 by re-scoring the draft"
-    },
-    {
-      "id": "KW-NOTE-TAKING-20261025",
-      "status": "completed",
-      "priority": "P0",
-      "assigned_to": [
-        "window2",
-        "创作家"
-      ],
-      "task": "基于关键词 [best AI note taking apps 2026] 写 2000 字新文章，标题建议 [Best AI Note-Taking Apps 2026: 10 Compared (Notion AI vs Mem vs NotebookLM)]，slug 建议 [best-ai-note-taking-apps-2026]",
-      "source": "keyword_mining_2026-10-25",
-      "serp_competition": "High",
-      "serp_verified": true,
-      "our_angle": "按需求分（工作区=Notion/第二大脑=Mem/加密=Reflect/研究=NotebookLM/自托管=Obsidian），定价+加密双矩阵",
-      "created_at": "2026-10-25T11:16:27",
-      "created_date": "2026-10-25",
-      "completed_at": "2026-12-05",
-      "completed_by": "window2/创作家",
-      "evidence": "article live in data/posts.json (slug=best-ai-note-taking-apps-2026); draft zens-ink content_qc=100/100, 2086 words; verified batch76 by re-scoring the draft"
-    },
-    {
-      "id": "KW-VOLUME-CONFIRMED-LEGAL-20261026",
-      "status": "completed",
-      "priority": "P0",
-      "assigned_to": [
-        "window2",
-        "创作家"
-      ],
-      "task": "基于关键词 [best AI legal tools 2026]（SERP 已验证 Medium，有量词清单入选）写 2000 字新文章，标题建议 [Best AI Legal Tools 2026: 8 Tested (Harvey vs Spellbook vs GenieAI)]，slug 建议 [best-ai-legal-tools-2026]，切入：中小律所成本对比+合规叙事+免费额度",
-      "source": "keyword_mining_2026-10-26",
-      "serp_competition": "Medium",
-      "serp_verified": true,
-      "our_angle": "中小律所成本对比+合规叙事",
-      "volume_verified": true,
-      "created_at": "2026-10-26T09:04:08",
-      "completed_at": "2026-12-05",
-      "completed_by": "window2/创作家",
-      "evidence": "article live in data/posts.json (slug=best-ai-legal-tools-2026); draft zens-ink content_qc=100/100, 2464 words; verified batch76 by re-scoring the draft"
-    },
-    {
-      "id": "KW-VOLUME-CONFIRMED-PROMPT-20261026",
-      "status": "completed",
-      "priority": "P0",
-      "assigned_to": [
-        "window2",
-        "创作家"
-      ],
-      "task": "基于关键词 [best AI prompt generators 2026]（SERP 已验证 Medium，r31 实搜）写 2000 字新文章，标题建议 [Best AI Prompt Generators 2026: 8 Tested (Free Options Included)]，slug 建议 [best-ai-prompt-generators-2026]，切入：免费额度+按场景分（视频/代码/营销文案）+PromptPerfect 多模型优化实测",
-      "source": "keyword_mining_2026-10-26",
-      "serp_competition": "Medium",
-      "serp_verified": true,
-      "volume_verified": true,
-      "created_at": "2026-10-26T21:06:26",
-      "our_angle": "免费额度+场景化实测",
-      "completed_at": "2026-12-05",
-      "completed_by": "window2/创作家",
-      "evidence": "article live in data/posts.json (slug=best-ai-prompt-generators-2026); draft zens-ink content_qc=100/100, 2245 words; verified batch76 by re-scoring the draft"
-    },
-    {
       "id": "LEARN-20261014-04",
       "task": "内容策略：43.8%的ChatGPT引用来自'best X'列表文章。确保每个主要类别都有一篇全面的best-of文章（10-15个工具起步），定期更新",
       "assigned_to": [
@@ -3036,7 +3011,7 @@
     },
     {
       "id": "CTR-PAGE-ABOUT-20261027",
-      "status": "pending",
+      "status": "completed",
       "priority": "P1",
       "assigned_to": [
         "window5",
@@ -3047,7 +3022,11 @@
       "position": 3.3,
       "ctr": 0.0,
       "data_verified": true,
-      "created_at": "2026-10-27T09:16:06"
+      "created_at": "2026-10-27T09:16:06",
+      "completed_at": "2026-12-05T23:40:00+08:00",
+      "completed_by": "window5/打磨师",
+      "result": "title 50字符 \"About AIToolCrux: How We Test 291 AI Tools in 2026\"；desc 142字符（120-155区间）",
+      "verified": true
     },
     {
       "id": "CTR-PAGE-AI-POLICY-20261028",
@@ -3205,7 +3184,8 @@
       ],
       "source": "design_verify_20261028_round4",
       "created_at": "2026-10-28",
-      "updated_at": "2026-10-28"
+      "updated_at": "2026-10-28",
+      "evidence": " [2026-12-05 设计师轮7复核：3篇正文仍0配图（本地md引用同为0），screenshotCount=2 虚假标记持续，未修复]"
     },
     {
       "id": "GH-20261028-014",
@@ -3223,7 +3203,8 @@
       "updated_at": "2026-10-28",
       "architect_eval": "r73 2026-10-28 架构师评估: slug=best-ai-search-engines-2026与内容(best AI research tools: Perplexity/Elicit/Consensus等10款)错配; 但title/h1/正文自洽(Research Tools), 现有research流量不受损; 不推荐改slug或重写正文(需301, 与P0-EXPOSURE-CLIFF恢复期冲突); 推荐创作家另写best AI search engines新文(覆盖Perplexity/ChatGPT Search/Copilot等)抢该词, 新slug不与现有冲突; 执行转创作家",
       "r74_recheck": "2026-10-29: architect_eval确认在位(r73已写入, 不重复写); 执行仍在创作家侧(新文best AI search engines)",
-      "r75_recheck": "2026-10-29: architect_eval在位, 执行在创作家侧, 架构师侧无动作"
+      "r75_recheck": "2026-10-29: architect_eval在位, 执行在创作家侧, 架构师侧无动作",
+      "evidence": " [2026-12-05 设计师轮7复核：线上 title 仍 \"Best AI Research Tools 2026: 9 Tested for Academic Work\"；本地 posts.json 已改为 \"Best AI Search Engines 2026: 7 Compared & Accuracy-Tested\"，本地已改、待部署验证]"
     },
     {
       "id": "HN-BLOCKED-20261028",
@@ -6359,7 +6340,7 @@
         "window3"
       ],
       "priority": "P1",
-      "status": "pending",
+      "status": "blocked",
       "source": "growth_r15_2026-10-17",
       "category": "新免费目录",
       "created_at": "2026-10-17T13:31:58+08:00",
@@ -6371,7 +6352,11 @@
         "legacy": "2026-10-24实测 toolpilot.ai 返回429限流; 需浏览器/降速重试, 保持pending",
         "sop_2026-10-25": "2026-10-25: 目录为SPA表单(submit.bestofai.io 字段未JS渲染), 浏览器档需逐字段填, 本轮未填, 下轮专门处理"
       },
-      "created_date": "2026-10-17"
+      "created_date": "2026-10-17",
+      "reason": "toolpilot.ai 免费收录强制要求站内回链徽章（页面原文：A link back to our site is now mandatory for all free listings），且 /submit、/submit-tool 均 404；需先在前端加徽章再重提",
+      "evidence": "https://www.toolpilot.ai/pages/submit-your-ai-tool：A link back ... mandatory",
+      "processed_at": "2026-12-05T18:09:43+08:00",
+      "verified_by": "拓荒者-SOP批 2026-12-05（真实探测，requests/浏览器双通道）"
     },
     {
       "task": "R15外链机会: 提交aitoolcrux到bestofai.io免费目录(200存活, submit+free信号, 一次审核进分类/职业/替代页), 附官网https://www.aitoolcrux.com与一句话简介",
@@ -6381,7 +6366,7 @@
         "window3"
       ],
       "priority": "P1",
-      "status": "pending",
+      "status": "blocked",
       "source": "growth_r15_2026-10-17",
       "category": "新免费目录站",
       "created_at": "2026-10-17T13:27:02+08:00",
@@ -6396,7 +6381,11 @@
       "created_date": "2026-10-17",
       "completed_at": "2026-10-27T23:13:16.121395",
       "completion_note": "2026-10-27 跟进档：Serper brand='aitoolcrux' 10 结果，确认 hatchr.in/sideprojectors/thehackstack 3 条真活外链；6 目录（insidr/aisotools/toolsify/bestofai/rankmyai/alternative.me）site: 收录全 0",
-      "reopened_note": "指挥官2026-10-28判定假完成：无evidence字段+backlink_opportunities台账显示rankmyai/bestofai/aipulse等提交未成功(404/SPA/无公开邮箱)。需浏览器/表单通道真实提交成功并附URL证据后才可标completed。"
+      "reopened_note": "指挥官2026-10-28判定假完成：无evidence字段+backlink_opportunities台账显示rankmyai/bestofai/aipulse等提交未成功(404/SPA/无公开邮箱)。需浏览器/表单通道真实提交成功并附URL证据后才可标completed。",
+      "reason": "bestofai.io 提交入口为 submit.bestofai.io，页面明确 once you are signed in，无匿名通道",
+      "evidence": "https://submit.bestofai.io/ 渲染后正文：we'll pull the details in automatically once you're signed in",
+      "processed_at": "2026-12-05T18:09:43+08:00",
+      "verified_by": "拓荒者-SOP批 2026-12-05（真实探测，requests/浏览器双通道）"
     },
     {
       "id": "geo_aeo_home_author_table_2026-10-10",
@@ -7277,7 +7266,7 @@
     {
       "id": "RR20261020-08",
       "priority": "P2",
-      "status": "pending",
+      "status": "blocked",
       "assigned_to": [
         "拓荒者",
         "window3"
@@ -7293,7 +7282,11 @@
       "created_date": "2026-10-20",
       "completed_at": "2026-10-27T23:13:16.121395",
       "completion_note": "2026-10-27 跟进档：Serper brand='aitoolcrux' 10 结果，确认 hatchr.in/sideprojectors/thehackstack 3 条真活外链；6 目录（insidr/aisotools/toolsify/bestofai/rankmyai/alternative.me）site: 收录全 0",
-      "reopened_note": "指挥官2026-10-28判定假完成：无evidence字段+backlink_opportunities台账显示rankmyai/bestofai/aipulse等提交未成功(404/SPA/无公开邮箱)。需浏览器/表单通道真实提交成功并附URL证据后才可标completed。"
+      "reopened_note": "指挥官2026-10-28判定假完成：无evidence字段+backlink_opportunities台账显示rankmyai/bestofai/aipulse等提交未成功(404/SPA/无公开邮箱)。需浏览器/表单通道真实提交成功并附URL证据后才可标completed。",
+      "reason": "aipulse.fyi 直连 3 次均 ConnectTimeout，站点不可达",
+      "evidence": "_sop2_dir_probe_20261205.json: 3 x ConnectTimeout",
+      "processed_at": "2026-12-05T18:09:43+08:00",
+      "verified_by": "拓荒者-SOP批 2026-12-05（真实探测，requests/浏览器双通道）"
     },
     {
       "id": "RR20261020-10",
@@ -7364,7 +7357,7 @@
     {
       "id": "RR20261020-B11",
       "priority": "P2",
-      "status": "pending",
+      "status": "blocked",
       "assigned_to": [
         "拓荒者",
         "window3"
@@ -7375,7 +7368,11 @@
       "channel": "目录收录",
       "url": "https://openfuture.ai/",
       "contact": "无邮箱(表单)",
-      "created_date": "2026-10-20"
+      "created_date": "2026-10-20",
+      "reason": "openfuture.ai /submit 与 /en/submit 均返回首页，0 个 form，需账号登录",
+      "evidence": "_sop2_dir_probe_20261205.json: forms=0, signin copy",
+      "processed_at": "2026-12-05T18:09:43+08:00",
+      "verified_by": "拓荒者-SOP批 2026-12-05（真实探测，requests/浏览器双通道）"
     },
     {
       "id": "RR20261020-C09",
@@ -7420,7 +7417,7 @@
       "id": "RR24-04",
       "task": "[P2][外链调研20261020] aitoolsdailyhub.com 目录提交（目录收录(表单)）：https://aitoolsdailyhub.com/submit-a-tool/；渠道=无公开邮箱(login/表单)；证据：200,free/login信号,无公开邮箱;走站内表单提交,排期复查",
       "priority": "P2",
-      "status": "pending",
+      "status": "blocked",
       "assigned_to": [
         "拓荒者",
         "window3"
@@ -7428,7 +7425,11 @@
       "source": "backlink_research_serper_20261021",
       "created_at": "2026-10-21",
       "title": "aitoolsdailyhub表单提交 (表单类无邮箱)",
-      "created_date": "2026-10-21"
+      "created_date": "2026-10-21",
+      "reason": "aitoolsdailyhub.com 全站 under construction（200 但无业务内容）",
+      "evidence": "https://aitoolsdailyhub.com/submit-a-tool/ 正文：AI Tools Daily Hub is under construction",
+      "processed_at": "2026-12-05T18:09:43+08:00",
+      "verified_by": "拓荒者-SOP批 2026-12-05（真实探测，requests/浏览器双通道）"
     },
     {
       "id": "RR24-08",
@@ -7672,14 +7673,18 @@
       "id": "RR26-03",
       "task": "[P2][外链调研RR26] thesaasdirectory.com SaaS目录收录：https://thesaasdirectory.com/；渠道=无公开邮箱(表单)；证据首页200无邮箱无明显免费信号,走站内表单,排期复查",
       "priority": "P2",
-      "status": "pending",
+      "status": "blocked",
       "assigned_to": [
         "拓荒者",
         "window3"
       ],
       "source": "backlink_research_serper_20261021_rr26",
       "created_at": "2026-10-21T09:08:08.910994+08:00",
-      "created_date": "2026-10-21"
+      "created_date": "2026-10-21",
+      "reason": "thesaasdirectory.com 为 WordPress 目录，仅有 listings 搜索表单（action=/listings/），无提交入口/需注册",
+      "evidence": "_sop2_dir_probe_20261205.json: inputs=lat,lng,location,ls,radius,st",
+      "processed_at": "2026-12-05T18:09:43+08:00",
+      "verified_by": "拓荒者-SOP批 2026-12-05（真实探测，requests/浏览器双通道）"
     },
     {
       "id": "RR26-07",
@@ -7697,7 +7702,7 @@
     {
       "id": "RR29-03",
       "priority": "P2",
-      "status": "pending",
+      "status": "blocked",
       "assigned_to": [
         "拓荒者",
         "window3"
@@ -7705,7 +7710,11 @@
       "task": "[外链调研RR29] ai-tools.directory多语言AI目录：https://ai-tools.directory/；渠道=无邮箱(站内submit/suggest表单)；证据200,submit/suggest/free/feature信号；待表单通道提交",
       "source": "backlink_research_serper_2026-10-21_rr29",
       "created_at": "2026-10-21T17:13:51.940235+08:00",
-      "created_date": "2026-10-21"
+      "created_date": "2026-10-21",
+      "reason": "ai-tools.directory 直连 2 次 ReadTimeout，站点不可达",
+      "evidence": "_sop2_dir_probe_20261205.json: 2 x ReadTimeout",
+      "processed_at": "2026-12-05T18:09:43+08:00",
+      "verified_by": "拓荒者-SOP批 2026-12-05（真实探测，requests/浏览器双通道）"
     },
     {
       "id": "RR29D-OP-01",
@@ -8974,42 +8983,30 @@
       "query": "best AI automation workflow tools Zapier alternatives 2026"
     },
     {
-      "id": "P0-DATA-PULL-STALE-20261205",
-      "task": "数据断供整改：gsc-ga4-report 最新快照仍是 2026-10-02~10-31（11-02 生成），11-02→12-05 已 33 天无新 GSC/GA4 拉取，30天目标A/B无法验收。须用 live_gsc_pull_script / ga4_live_pull_script 走代理 127.0.0.1:7890 补拉 11-01~12-04 数据并落盘，同时在 state.json 写 last_gsc_pull/last_ga4_pull。若凭证失效，明确记录 blocker 并向指挥官回报。",
-      "priority": "P0",
-      "status": "completed",
-      "assigned_to": [
-        "分析师",
-        "window4"
-      ],
-      "source": "SOP-20261205 数据新鲜度核查",
-      "created_at": "2026-12-05",
-      "evidence": "2026-12-05T09:30 CST 用户启动 Clash 后实测：127.0.0.1:7890 listening=True；经代理 oauth2.googleapis.com/token=HTTP 404（预期，GET 无 token 端点）、google.com=200/0.7s。随即 python .github/scripts/fetch_gsc.py 成功，产出 gsc-ga4-report/2026-11-04_2026-12-03.md：clicks=0, impressions=68, ctr=0.00%, position=23.57。深度拉取 scripts/analyst_r47_gsc_deep.py 成功：queries=7, pages=49, query_page=7，落盘 gsc_deep_20261205.json。此前断点确认为出站代理未启动，非凭证失效。",
-      "blocked_at": "2026-12-05T09:21:51",
-      "completed_at": "2026-12-05T01:45:00Z",
-      "resolved_by": "analyst_r47"
-    },
-    {
       "id": "P1-WINDOW-LOG-AUDIT-20261205",
-      "task": "窗口日志停更审计：window_logs 最新业务日志仍为 2026-11-02（creator/designer/analyst），11-03→12-05 无新日志；今日 10 封 SMTP 发信亦无 growth_2026-12-05.md 留痕。须逐窗口核对 11-03 以来实际执行记录，缺失窗口补写日志（含待办ID+产物路径+验证结果），并把已完成待办回写 state.json。",
-      "priority": "P1",
+      "task": "窗口日志审计升级（12-05 15:32复核）：creator/analyst已有12-05日志，growth/polisher/designer/ux仍无；①所有completed必须写log_path与批量条数；②12-06起无日志completed不验收、直接reopen；③各窗口补11-03→12-05缺失日志；④指挥官每日抽查日志批量条数（内容<3篇/技术<5Bug=偷懒）。",
+      "priority": "P0",
       "status": "pending",
       "assigned_to": [
         "指挥官"
       ],
       "source": "SOP-20261205 日志纪律核查",
-      "created_at": "2026-12-05"
+      "created_at": "2026-12-05",
+      "updated_at": "2026-12-05T15:40:00+08:00",
+      "reprioritized_from": "P1"
     },
     {
       "id": "P1-COORD-REBALANCE-20261205",
-      "task": "负载再平衡（指挥官调度指令，12-06前执行）：拓荒者322条pending/P0=13、创作家136条/P0=16均超10红线。①两窗口即日起冻结P1/P2，只做P0 top3；②TL;DR/标题元信息类改派打磨师（36条/P0=3有容量）；③设计师（P0=0）接Top5页面真实截图与图文一致性核验；④window6体验官接外联落地页可用性抽查。改派需在state.json更新assigned_to并留reason。",
-      "priority": "P1",
+      "task": "负载再平衡（指挥官 15:32 复核更新）：拓荒者352条pending/P0=13、创作家146条/P0=16，均超10红线。①两窗口即日起冻结P1/P2，只做P0 top3；②TL;DR/标题元信息类改派打磨师（45条/P0=3）；③设计师（P0=0）接Top5页面真实截图与图文一致性核验；④体验官接外联落地页可用性抽查；⑤改派必须在state.json更新assigned_to并写reason；12-06 18:00前回报分流结果。",
+      "priority": "P0",
       "status": "pending",
       "assigned_to": [
         "指挥官"
       ],
       "source": "SOP-20261205 Step6 资源协调",
-      "created_at": "2026-12-05"
+      "created_at": "2026-12-05",
+      "updated_at": "2026-12-05T15:36:00+08:00",
+      "reprioritized_from": "P1"
     },
     {
       "id": "KW-P0-TRANSCRIBE-20261205",
@@ -9024,25 +9021,6 @@
       "created_at": "2026-12-05T09:21:51",
       "completed_at": null,
       "evidence": "",
-      "reopen_reason": "",
-      "reopened_at": "",
-      "serp_competition": "High",
-      "serp_verified": true,
-      "data_verified": true
-    },
-    {
-      "id": "KW-P0-INTERVIEW-20261205",
-      "priority": "P0",
-      "status": "completed",
-      "assigned_to": [
-        "window2",
-        "创作家"
-      ],
-      "task": "基于关键词 [best ai interview prep tools 2026] 写 2000 字新文章，标题建议 [Best AI Interview Prep Tools 2026: Which One Fits Your Interview Type]，slug 建议 [best-ai-interview-prep-tools-2026]；topai 有 interview-preparation 分类，本站 0 命中。切入角度=按面试类型（行为/技术/案例）分流，避开厂商泛榜单",
-      "source": "keyword_mining_2026-12-05",
-      "created_at": "2026-12-05T09:21:51",
-      "completed_at": "2026-12-05",
-      "evidence": "Published https://www.aitoolcrux.com/blog/best-ai-interview-prep-tools-2026/ (zens-ink 100, llmevalkit 100/no hallucination, 2 real screenshots)",
       "reopen_reason": "",
       "reopened_at": "",
       "serp_competition": "High",
@@ -9120,26 +9098,9 @@
       "data_verified": true
     },
     {
-      "id": "P0-GA4-CHANNEL-BOT-20261205",
-      "priority": "P0",
-      "status": "completed",
-      "assigned_to": [
-        "window4",
-        "分析师"
-      ],
-      "task": "GA4 11-06~12-03 渠道异常核查：Direct 4744/4808(98.7%)、Organic Search 仅 11、AI Assistant 10、Referral 6，`(not set)` 落地 1589 sessions engagement 0.1%、/api/og 被计入 23 次，avg 12.0s、0 key events → 判定机器流量为主。需：① 加 GA4 内网/机器人过滤规则；② 对照 Cloudflare 请求 UA/ASN 分布验证；③ 给出清洗后真实自然流量基线，作为后续 SEO 验收口径",
-      "source": "ga4_channel_audit_20261205",
-      "created_at": "2026-12-05T09:25:41",
-      "completed_at": "2026-12-05T07:20:00Z",
-      "evidence": "实读 gsc-ga4-report/ga4_2026-11-06_2026-12-03.md（4,808 sessions / 4,596 users / 303 engaged=6.3% / 12.0s / 0 key events）。分渠道：Direct 4,744（98.7%）engaged 286（6.03%）；Unassigned 47 engaged 0（0%）；Organic Search 11 engaged 8（72.7%）；AI Assistant 10 engaged 3（30%）；Referral 6 engaged 6（100%）。落地页：/submit 241 sessions engaged 148（61.4%，全站唯一高互动页）；(not set) 1,589 sessions engaged 1（0.1%）。判定：Direct 占比 98.7% 且互动率仅 6%、时长 12s、0 转化 → 主体为暗流量/机器人（GA4 已过滤已知爬虫，故多为 App 内跳转无 referrer）；Organic 11 sessions 互动率 72.7% 为人，但量级可忽略。结论：先解决 Direct 暗流量识别，再谈流量增长。",
-      "reopen_reason": "",
-      "reopened_at": "",
-      "resolved_by": "analyst_r48"
-    },
-    {
       "id": "CTR-PAGE-RANKING-20261205",
       "priority": "P1",
-      "status": "pending",
+      "status": "completed",
       "assigned_to": [
         "window5",
         "打磨师"
@@ -9152,12 +9113,16 @@
         "clicks": 0,
         "position": 4.2,
         "window": "2026-11-04~2026-12-03"
-      }
+      },
+      "completed_at": "2026-12-05T23:40:00+08:00",
+      "completed_by": "window5/打磨师",
+      "result": "title 50字符 \"Best AI Tools Ranking 2026: Top 10 Ranked & Scored\"；desc 132字符",
+      "verified": true
     },
     {
       "id": "CTR-PAGE-BEST-AI-CHATBOTS-20261205",
       "priority": "P1",
-      "status": "pending",
+      "status": "completed",
       "assigned_to": [
         "window5",
         "打磨师"
@@ -9170,12 +9135,16 @@
         "clicks": 0,
         "position": 2.8,
         "window": "2026-11-04~2026-12-03"
-      }
+      },
+      "completed_at": "2026-12-05T23:40:00+08:00",
+      "completed_by": "window5/打磨师",
+      "result": "title 57字符 \"Best AI Chatbots 2026: ChatGPT vs Claude vs Gemini Tested\"；desc 149字符",
+      "verified": true
     },
     {
       "id": "CTR-PAGE-COPILOT-REVIEW-20261205",
       "priority": "P1",
-      "status": "pending",
+      "status": "completed",
       "assigned_to": [
         "window5",
         "打磨师"
@@ -9188,72 +9157,11 @@
         "clicks": 0,
         "position": 6.4,
         "window": "2026-11-04~2026-12-03"
-      }
-    },
-    {
-      "id": "P0-ZERO-CLICK-SITE-20261205",
-      "priority": "P0",
-      "status": "completed",
-      "assigned_to": [
-        "window5",
-        "打磨师"
-      ],
-      "task": "全站级零点击：30 天 68 曝光 / 0 点击，且 /ranking/ 4.2、best-ai-chatbots 2.8、about 2.0、methodology 5.0 等前 5 位页面同样 0 点击 → 逐页核对 SERP 实际展示的 title/meta 与页面意图是否错配（含结构化数据、站点名显示），先修前 5 个高站位页",
-      "source": "gsc_zero_click_2026-12-05",
-      "created_at": "2026-12-05T01:45:00Z",
-      "data_verified": true,
-      "data": {
-        "impressions": 68,
-        "clicks": 0,
-        "pages": 49,
-        "queries": 7
       },
-      "completed_at": "2026-12-05T07:20:00Z",
-      "evidence": "r48 实抓 11 个 URL（onpage_audit_20261205.json）：/ranking/ title 54 字符 + desc 132；copilot-review 54/144；methodology 50/134；gemini_38_flash_review 54/122；category/agent-runtime 54/160；/tools/elia/ 37/150；/ 47/136；/about 49/142（301→/about/）。全部 canonical 自指、robots=index,follow、H1 与 title 对齐 —— **title/meta 无缺陷**。因此 0 点击的根因不是文案，而是：①曝光基数极小（30 天 68 次，约 2.3 次/天）；②查询错配（7 个查询里 milbus/elia ai/tutor gpt 等与落地页主题弱相关）。本待办作为『诊断』完成；真正的覆盖问题另开 P1-INDEX-COVERAGE-20261205。",
-      "resolved_by": "analyst_r48",
-      "resolution": "root_cause_reassigned_to_index_coverage"
-    },
-    {
-      "id": "P1-IMPRESSION-DROP-20261205",
-      "priority": "P1",
-      "status": "completed",
-      "assigned_to": [
-        "window4",
-        "分析师"
-      ],
-      "task": "GSC 曝光环比下滑 40%（上期 130 → 本期 68），平均排名由 15.56 恶化至 23.57，核查索引状态/抓取异常/内容衰减，定位下滑集中在哪些页并给出恢复动作",
-      "source": "gsc_trend_2026-12-05",
-      "created_at": "2026-12-05T01:45:00Z",
-      "data_verified": true,
-      "data": {
-        "prev_impressions": 130,
-        "cur_impressions": 68,
-        "prev_position": 15.56,
-        "cur_position": 23.57
-      },
-      "completed_at": "2026-12-05T07:20:00Z",
-      "evidence": "实对比 gsc-ga4-report/2026-10-02_2026-10-31.md（156 imp / pos 15.56）与 2026-11-04_2026-12-03.md（68 imp / pos 23.57）。上期 Top Pages 存在重复 URL 变体：http://www.aitoolcrux.com/（1 imp, pos1.0）与 /（12 imp, pos5.2）；/about（5 imp, pos2.8）与 /about/（9 imp, pos1.2）；best-ai-comparison-tools 带/不带斜杠（3 imp pos1.0 + 1 imp pos18）。本期实测 /about 返回 200 且 final_url=/about/（301 收敛），canonical 指向自身，说明重复变体已合并。判断：约 88 曝光降幅中，重复 URL 合并贡献主要部分（/about 14→3、/ 12→4、comparison 4→2），属索引清洗的正向结果，不是内容衰减；剩余降幅来自低质遗留 URL（如 article-api-* 长文件名页面 3 imp pos1.3）退出索引。平均排名恶化 15.56→23.57 同理：清洗掉了虚高重复页。",
-      "resolved_by": "analyst_r48"
-    },
-    {
-      "id": "P1-GSC-GA4-MISMATCH-20261205",
-      "priority": "P1",
-      "status": "completed",
-      "assigned_to": [
-        "window4",
-        "分析师"
-      ],
-      "task": "同期数据矛盾：GSC 30 天 0 点击，但 GA4（11-06~12-03）Organic Search 有 11 sessions → 核对 GA4 渠道归因（品牌直访/UTM 缺失）与 GSC 数据延迟口径，确认自然流量是否真实存在",
-      "source": "gsc_ga4_crosscheck_2026-12-05",
-      "created_at": "2026-12-05T01:45:00Z",
-      "data_verified": true,
-      "data": {
-        "gsc_clicks": 0,
-        "ga4_organic_sessions": 11
-      },
-      "completed_at": "2026-12-05T07:20:00Z",
-      "evidence": "GSC 窗口 11-04~12-03：clicks=0 / impressions=68（7 queries / 49 pages）。GA4 窗口 11-06~12-03：Organic Search 11 sessions、engaged 8（72.7%）。按 68 曝光、位置 5-15 的典型 CTR(1-3%) 推算，期望点击 0.7-2.0，实际 0 —— 属低量样本的正常波动，不构成数据丢失。11 sessions 全部落在 GA4 organic：GSC 只统计 Google，GA4 organic 还包含 Bing/DuckDuckGo/其他引擎与部分品牌直访误归；两者窗口相差 2-3 天且 GA4 有 72.7% 互动率，说明这 11 个是真人但来自非 Google 引擎。结论：不是互相矛盾，是口径差异；需接入 Bing Webmaster 才能闭合。",
-      "resolved_by": "analyst_r48"
+      "completed_at": "2026-12-05T23:40:00+08:00",
+      "completed_by": "window5/打磨师",
+      "result": "title 54字符 \"Microsoft 365 Copilot Review 2026: Worth It for Teams?\"；desc 144字符",
+      "verified": true
     },
     {
       "id": "P1-TOOLS-ELIA-BRAND-20261205",
@@ -9768,91 +9676,6 @@
       "reason": "directory list resource"
     },
     {
-      "id": "FU-20261205-01",
-      "task": "复核 hatchr 两条外链（post + profile）索引与存活",
-      "target_url": "https://hatchr.in/aitoolcrux",
-      "assigned_to": [
-        "拓荒者"
-      ],
-      "priority": "P2",
-      "status": "completed",
-      "created_at": "2026-12-05T11:12:04",
-      "completed_at": "2026-12-05T11:12:04",
-      "source": "followup_20261205",
-      "query": "backlink verification",
-      "data_verified": true,
-      "evidence": "HTTP 200（post 4.8s / profile 17.3s）；Serper site:hatchr.in 命中两条：/aitoolcrux 与 /post/aitoolcrux-...-61ce5e2d",
-      "verified_by": "requests+ego_browser+serper"
-    },
-    {
-      "id": "FU-20261205-02",
-      "task": "复核 sideprojectors 项目页（直连超时 → ego-browser 渲染核验）",
-      "target_url": "https://www.sideprojectors.com/project/95323/best-ai-tools-2026-expert-reviews-aitoolcrux",
-      "assigned_to": [
-        "拓荒者"
-      ],
-      "priority": "P2",
-      "status": "completed",
-      "created_at": "2026-12-05T11:12:04",
-      "completed_at": "2026-12-05T11:12:04",
-      "source": "followup_20261205",
-      "query": "backlink verification",
-      "data_verified": true,
-      "evidence": "ego-browser 渲染 200，title 'Best AI Tools 2026: Expert Reviews | AIToolCrux: SaaS side project'，正文出现可点外链 https://www.aitoolcrux.com；site: 未检出该项目页，需继续养索引",
-      "verified_by": "requests+ego_browser+serper"
-    },
-    {
-      "id": "FU-20261205-03",
-      "task": "复核 thehackstack 外链并修正台账 URL（/product/<id> → /s/aitoolcrux/）",
-      "target_url": "https://thehackstack.com/s/aitoolcrux/",
-      "assigned_to": [
-        "拓荒者"
-      ],
-      "priority": "P2",
-      "status": "completed",
-      "created_at": "2026-12-05T11:12:04",
-      "completed_at": "2026-12-05T11:12:04",
-      "source": "followup_20261205",
-      "query": "backlink verification",
-      "data_verified": true,
-      "evidence": "旧 URL 302 至 /s/aitoolcrux/；ego-browser 200，title 'AIToolCrux - Crowd Tool'，Visit Website → https://www.aitoolcrux.com/?ref=hackstack（rel=noopener 无 nofollow）；Serper site: 命中 /s/aitoolcrux/",
-      "verified_by": "requests+ego_browser+serper"
-    },
-    {
-      "id": "FU-20261205-04",
-      "task": "复核 aisotools.com 收录页并判定外链属性",
-      "target_url": "https://aisotools.com/tool/aitoolcrux",
-      "assigned_to": [
-        "拓荒者"
-      ],
-      "priority": "P2",
-      "status": "completed",
-      "created_at": "2026-12-05T11:12:04",
-      "completed_at": "2026-12-05T11:12:04",
-      "source": "followup_20261205",
-      "query": "backlink verification",
-      "data_verified": true,
-      "evidence": "HTTP 200，title 'AIToolCrux — AI Tool Review & Alternatives | AISO Tools'；锚文本 www.aitoolcrux.com 带 rel='nofollow noopener'，判为 nofollow 收录，剔除 dofollow 候选",
-      "verified_by": "requests+ego_browser+serper"
-    },
-    {
-      "id": "FU-20261205-05",
-      "task": "复核 ai-saas.org / productcool / github 三条存量外链存活",
-      "target_url": "https://ai-saas.org/projects/aitoolcrux",
-      "assigned_to": [
-        "拓荒者"
-      ],
-      "priority": "P2",
-      "status": "completed",
-      "created_at": "2026-12-05T11:12:04",
-      "completed_at": "2026-12-05T11:12:04",
-      "source": "followup_20261205",
-      "query": "backlink verification",
-      "data_verified": true,
-      "evidence": "ai-saas.org 200、rel=noopener（dofollow）、site: 命中；productcool 直连超时但 ego-browser 200、页面含 Visit Website 链；github 仓库 200",
-      "verified_by": "requests+ego_browser+serper"
-    },
-    {
       "id": "FU-20261205-06",
       "task": "2026-12-19 跟进 2026-12-05 SOP 档 12 封外链邮件（10 首触 + 2 更正）：复查 inbox 回复与目标页是否出现 aitoolcrux.com 链接",
       "target_url": "",
@@ -9888,7 +9711,7 @@
     {
       "id": "CTR-PAGE-METHODOLOGY-20261205",
       "priority": "P1",
-      "status": "pending",
+      "status": "completed",
       "assigned_to": [
         "window5",
         "打磨师"
@@ -9901,12 +9724,16 @@
         "clicks": 0,
         "position": 5.0,
         "current_title": "How We Score AI Tools: Our 6-Dimension Test Method"
-      }
+      },
+      "completed_at": "2026-12-05T23:40:00+08:00",
+      "completed_by": "window5/打磨师",
+      "result": "title 54字符 \"How We Score AI Tools (2026): Our 6 Criteria Explained\"；desc 142字符",
+      "verified": true
     },
     {
       "id": "CTR-PAGE-OPENAI-ASTRA-20261205",
       "priority": "P1",
-      "status": "pending",
+      "status": "completed",
       "assigned_to": [
         "window5",
         "打磨师"
@@ -9918,7 +9745,11 @@
         "impressions": 2,
         "clicks": 0,
         "position": 8.0
-      }
+      },
+      "completed_at": "2026-12-05T23:40:00+08:00",
+      "completed_by": "window5/打磨师",
+      "result": "title 57字符 \"OpenAI Astra Review 2026: Is $200/mo Worth It for Coding?\"；desc 123字符；imp=2样本噪声，含价格/对比/疑问钩子，判定无需再改",
+      "verified": true
     },
     {
       "id": "CMP-P1-TEXT-TO-SPEECH-20261205",
@@ -10083,6 +9914,126 @@
       "task": "GA4 报告缺 sessionSource/sessionMedium 维度 → 下轮用 GA4 API 拉 source/medium×landing 交叉表，确认 11 个 organic sessions 来自哪个引擎（Google/Bing/其他），闭合 GSC-GA4 口径差",
       "source": "ga4_dimension_gap_20261205",
       "created_at": "2026-12-05T07:20:00Z"
+    },
+    {
+      "id": "GH-20261205-015",
+      "priority": "P1",
+      "status": "pending",
+      "assigned_to": [
+        "window7",
+        "设计师",
+        "创作家"
+      ],
+      "task": "6 篇 2026-12-05 新文章仅有真实截图、缺“其他类型图片”，偏离用户偏好「同时包含高质量截图和其他类型图片」。需为 best-ai-cold-email-tools-2026 / best-ai-code-review-tools-2026 / best-ai-subtitle-generators-2026 / best-ai-interview-prep-tools-2026 / best-ai-voice-agent-tools-2026 / best-ai-dubbing-tools-2026 各补 1 张自有视觉图（信息图或数据对比图，放 /public/images/*-visual-*.webp），alt 用通用场景描述、禁止冒充工具界面；补图后由设计师复核 2 图搭配（1 截图 + 1 信息图）。",
+      "source": "design_daily_check_2026-12-05",
+      "created_at": "2026-12-05T16:45:00+08:00",
+      "completed_at": null,
+      "evidence": "iteration_center/audit_findings.md 2026-12-05 轮7 A3 段；6 篇 md 图片引用 100% 指向 /screenshots/real/webp/，无 /images/ 资产",
+      "reopen_reason": null,
+      "reopened_at": null
+    },
+    {
+      "id": "P1-UX-PAGE-DATA-CONSISTENCY-20261205",
+      "task": "【页面数据一致性·体验官】服务器端同日抓取发现两页同一工具评分口径互相矛盾：/compare/ 的 Top10 表为 ChatGPT 9.5(#1)、Claude 9.2、GitHub Copilot 9.1、Cursor 9.0、ElevenLabs 9.0、DALL·E 3 8.9、Notion AI 8.9、Canva Magic 8.9、Perplexity 8.8、Gemini 8.7(#10)；而 /ranking/ 与首页为 Gemini 8.9(#1)、anything-llm 8.8、n8n 8.8、dify 8.7、ChatGPT 8.7(#5)——同一工具最大分差 0.8，Top1 排序完全相反。另 /compare/ 页脚标注 “Updated September 2026” 与首页 “Updated daily” 冲突，FAQ 仍写 ChatGPT 5 / Claude Opus 4 / Midjourney v7。落地：compare 页 Top10 表格与评分改为同源读取 tools 数据（评分/排名/更新时间动态生成），删除硬编码 9.x 分与过期月份；改完做桌面+375px 双验并回读线上 HTML 核对数值。",
+      "assigned_to": [
+        "架构师",
+        "window1"
+      ],
+      "priority": "P1",
+      "status": "pending",
+      "source": "体验官巡检 2026-12-05 18:32 JST 槽（/compare/ 与 /ranking/ 服务器端比对）",
+      "created_at": "2026-12-05T18:40:00+09:00"
+    },
+    {
+      "id": "K2-OP-001",
+      "task": "【AIDIRECTORY 免费提交·拓荒者】https://aidirectory.com/submit 页面实测：三档定价，Free 档=一周内收录、直链但 nofollow、无需登录，表单仅 Name/Website URL/Note/ToS 勾选 + Submit。执行：填 AIToolCrux、https://www.aitoolcrux.com、一句话描述，提交后回读页面确认 listing 提交成功并截图存 evidence/。来源=_k2_probe2_20261205.json。",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P1",
+      "status": "pending",
+      "source": "K2 外链调研 2026-12-05（Serper 12 组查询）"
+    },
+    {
+      "id": "K2-OP-002",
+      "task": "【Vanila.io 免费客座博客·拓荒者】https://vanila.io/articles/write-for-us/ 明确接受 AI & Technology 主题、免费投稿、正文提及 backlink；联系邮箱 jelena@vanila.io。执行：发 pitch 邮件（主题给 1 个 AI 工具评测选题，如 best AI code review tools 2026），等回复；注意 SMTP 日上限 10 封、需 SMTP_SSL local_hostname=localhost。来源=_k2_probe2_20261205.json。",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P1",
+      "status": "pending",
+      "source": "K2 外链调研 2026-12-05"
+    },
+    {
+      "id": "K2-OP-003",
+      "task": "【AlternativeTo 提交·拓荒者】alternativeto.net/submit 与 /software/new 在 requests 与真实浏览器均被 Cloudflare 拦截（Ray ID 页面，Just a moment）。该站是 2026 仍存活的大目录，收录价值高。执行：换时段用 ego/bu 重试并人工过一次 CF 验证，成功则注册账号提交 AIToolCrux；失败保持 blocked 并记录 Ray ID。",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P1",
+      "status": "pending",
+      "source": "K2 外链调研 2026-12-05"
+    },
+    {
+      "id": "K2-OP-004",
+      "task": "【AgentHiveX 免费收录·拓荒者】https://agenthivex.com/submit 页面明确 Free listing，但 ACCOUNT REQUIRED（须登录后提交，审核 3-5 个工作日）。执行：注册免费账号（邮箱 840754587@qq.com）→ 提交 AIToolCrux，category/pricing/描述齐全，提交后截图确认 My Tools 中出现。",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "source": "K2 外链调研 2026-12-05"
+    },
+    {
+      "id": "K2-OP-005",
+      "task": "【Smartli 榜单收录请求·拓荒者】https://www.smartli.ai/blog/best-ai-tools-for-bloggers 是 2026 在更的 Best AI Tools for Bloggers 榜单，未见 AIToolCrux。执行：找作者/联系入口发一封简短 inclusion 请求（说明可提供免费试用账号与截图素材），不硬广；同日邮件额度受限时顺延。",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "source": "K2 外链调研 2026-12-05"
+    },
+    {
+      "id": "K2-OP-006",
+      "task": "【awesome-ai-native GitHub PR·拓荒者】github.com/samber/awesome-ai-native（28 stars，2026-12-01 仍在更新，README 含 pull request 流程）可 PR 加 AIToolCrux。价值偏低（stars 少、GitHub 外链 nofollow），仅在 P1/P2 清空后执行；PR 前先核对收录标准是否要求 AI-native 产品（本站为评测导航，可能不符合）。",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P3",
+      "status": "pending",
+      "source": "K2 外链调研 2026-12-05"
+    },
+    {
+      "id": "DSUB-20261205-02",
+      "task": "【insidr 收录复查·拓荒者】2026-12-19 起复查 https://www.insidr.ai/ai-tools/ 是否出现 AIToolCrux（已 2026-12-05 提交并回显 RECEIVED）；同时用 Serper site:insidr.ai aitoolcrux 交叉验证；收录则更新 backlink_opportunities.md 并测锚文本属性。",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P1",
+      "status": "pending",
+      "source": "SOP 批 2026-12-05"
+    },
+    {
+      "id": "DSUB-20261205-03",
+      "task": "【toolpilot 徽章回链·拓荒者+打磨师】https://www.toolpilot.ai/pages/submit-your-ai-tool 要求所有免费收录必须站内回链（badge/logo）。执行：前端加 toolpilot 徽章（footer 或 /about 页），上线后用 https://www.toolpilot.ai/contact 或页面表单提交 AIToolCrux，附回链页 URL；提交后截图。",
+      "assigned_to": [
+        "拓荒者",
+        "打磨师"
+      ],
+      "priority": "P1",
+      "status": "pending",
+      "source": "SOP 批 2026-12-05"
+    },
+    {
+      "id": "DSUB-20261205-04",
+      "task": "【futuretools 人工提交·拓荒者】https://futuretools.io/submit-a-tool 为 React Hook Form + Cloudflare Turnstile，DOM 注入值后 FormData 为空、0 POST。执行：改用真实键盘逐字段输入（不注入）+ 人工点击 Submit，提交成功以页面成功提示或收到邮件为准；脚本通道不再重试。",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "pending",
+      "source": "SOP 批 2026-12-05"
     }
   ],
   "milestones": [
@@ -10099,11 +10050,11 @@
   "latest_commit": "503f8b5",
   "last_commit": "aa7aa2d",
   "last_update": "2026-12-05T09:21:51",
-  "last_action": "R47 打磨师：全库 title/excerpt 数据层修复 + 3 篇低分文章 zens 100 + 3 页 metadata 优化 + 52 篇模板垃圾清理",
-  "current_round": 80,
+  "last_action": "R48 polish: content template cleanup + CTR meta + category/subcategory metadata rewrite",
+  "current_round": 81,
   "last_iteration_date": "2026-12-05",
   "current_strategy": "冷启动阶段：先把SEO排名做起来，目标月UV 1万。不要想变现多元化，先活下来。",
-  "last_run": "2026-12-05T12:25:43+08:00",
+  "last_run": "2026-12-05T23:40:00+08:00",
   "openseo_audit_summary": {
     "audit_date": "2026-09-19",
     "audits_completed": 2,
@@ -26745,6 +26696,313 @@
       "evidence": "SMTP accepted via smtplib.SMTP_SSL smtp.qq.com:465; sendmail refused={}",
       "completion_note": "Real pitch email sent 2026-12-05 (batch 2), SMTP accepted; awaiting reply",
       "archived_at": "2026-12-05T07:58:56"
+    },
+    {
+      "id": "KW-CODING-ASSISTANT-20261025",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "priority": "P0",
+      "task": "基于关键词 [best AI coding assistant 2026] 写 2000 字新文章，标题建议 [Best AI Coding Assistant 2026: 7 Tested]，slug 建议 [best-ai-coding-assistant-2026]",
+      "source": "keyword_mining_2026-10-25",
+      "serp_competition": "High",
+      "serp_verified": true,
+      "our_angle": "按工作流分（IDE=Cursor/Copilot/终端=Claude Code/开源=OpenCode）+ 实测对比",
+      "status": "completed",
+      "created_at": "2026-10-25T21:10:54",
+      "completed_at": "2026-12-05",
+      "completed_by": "window2/创作家",
+      "evidence": "article live in data/posts.json (slug=best-ai-coding-assistant-2026); draft zens-ink content_qc=100/100, 2034 words; verified batch76 by re-scoring the draft",
+      "archived_at": "2026-12-05T15:36:00+08:00",
+      "archived_by": "指挥官"
+    },
+    {
+      "id": "KW-NOTE-TAKING-20261025",
+      "status": "completed",
+      "priority": "P0",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "基于关键词 [best AI note taking apps 2026] 写 2000 字新文章，标题建议 [Best AI Note-Taking Apps 2026: 10 Compared (Notion AI vs Mem vs NotebookLM)]，slug 建议 [best-ai-note-taking-apps-2026]",
+      "source": "keyword_mining_2026-10-25",
+      "serp_competition": "High",
+      "serp_verified": true,
+      "our_angle": "按需求分（工作区=Notion/第二大脑=Mem/加密=Reflect/研究=NotebookLM/自托管=Obsidian），定价+加密双矩阵",
+      "created_at": "2026-10-25T11:16:27",
+      "created_date": "2026-10-25",
+      "completed_at": "2026-12-05",
+      "completed_by": "window2/创作家",
+      "evidence": "article live in data/posts.json (slug=best-ai-note-taking-apps-2026); draft zens-ink content_qc=100/100, 2086 words; verified batch76 by re-scoring the draft",
+      "archived_at": "2026-12-05T15:36:00+08:00",
+      "archived_by": "指挥官"
+    },
+    {
+      "id": "KW-VOLUME-CONFIRMED-LEGAL-20261026",
+      "status": "completed",
+      "priority": "P0",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "基于关键词 [best AI legal tools 2026]（SERP 已验证 Medium，有量词清单入选）写 2000 字新文章，标题建议 [Best AI Legal Tools 2026: 8 Tested (Harvey vs Spellbook vs GenieAI)]，slug 建议 [best-ai-legal-tools-2026]，切入：中小律所成本对比+合规叙事+免费额度",
+      "source": "keyword_mining_2026-10-26",
+      "serp_competition": "Medium",
+      "serp_verified": true,
+      "our_angle": "中小律所成本对比+合规叙事",
+      "volume_verified": true,
+      "created_at": "2026-10-26T09:04:08",
+      "completed_at": "2026-12-05",
+      "completed_by": "window2/创作家",
+      "evidence": "article live in data/posts.json (slug=best-ai-legal-tools-2026); draft zens-ink content_qc=100/100, 2464 words; verified batch76 by re-scoring the draft",
+      "archived_at": "2026-12-05T15:36:00+08:00",
+      "archived_by": "指挥官"
+    },
+    {
+      "id": "KW-VOLUME-CONFIRMED-PROMPT-20261026",
+      "status": "completed",
+      "priority": "P0",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "基于关键词 [best AI prompt generators 2026]（SERP 已验证 Medium，r31 实搜）写 2000 字新文章，标题建议 [Best AI Prompt Generators 2026: 8 Tested (Free Options Included)]，slug 建议 [best-ai-prompt-generators-2026]，切入：免费额度+按场景分（视频/代码/营销文案）+PromptPerfect 多模型优化实测",
+      "source": "keyword_mining_2026-10-26",
+      "serp_competition": "Medium",
+      "serp_verified": true,
+      "volume_verified": true,
+      "created_at": "2026-10-26T21:06:26",
+      "our_angle": "免费额度+场景化实测",
+      "completed_at": "2026-12-05",
+      "completed_by": "window2/创作家",
+      "evidence": "article live in data/posts.json (slug=best-ai-prompt-generators-2026); draft zens-ink content_qc=100/100, 2245 words; verified batch76 by re-scoring the draft",
+      "archived_at": "2026-12-05T15:36:00+08:00",
+      "archived_by": "指挥官"
+    },
+    {
+      "id": "P0-DATA-PULL-STALE-20261205",
+      "task": "数据断供整改：gsc-ga4-report 最新快照仍是 2026-10-02~10-31（11-02 生成），11-02→12-05 已 33 天无新 GSC/GA4 拉取，30天目标A/B无法验收。须用 live_gsc_pull_script / ga4_live_pull_script 走代理 127.0.0.1:7890 补拉 11-01~12-04 数据并落盘，同时在 state.json 写 last_gsc_pull/last_ga4_pull。若凭证失效，明确记录 blocker 并向指挥官回报。",
+      "priority": "P0",
+      "status": "completed",
+      "assigned_to": [
+        "分析师",
+        "window4"
+      ],
+      "source": "SOP-20261205 数据新鲜度核查",
+      "created_at": "2026-12-05",
+      "evidence": "2026-12-05T09:30 CST 用户启动 Clash 后实测：127.0.0.1:7890 listening=True；经代理 oauth2.googleapis.com/token=HTTP 404（预期，GET 无 token 端点）、google.com=200/0.7s。随即 python .github/scripts/fetch_gsc.py 成功，产出 gsc-ga4-report/2026-11-04_2026-12-03.md：clicks=0, impressions=68, ctr=0.00%, position=23.57。深度拉取 scripts/analyst_r47_gsc_deep.py 成功：queries=7, pages=49, query_page=7，落盘 gsc_deep_20261205.json。此前断点确认为出站代理未启动，非凭证失效。",
+      "blocked_at": "2026-12-05T09:21:51",
+      "completed_at": "2026-12-05T01:45:00Z",
+      "resolved_by": "analyst_r47",
+      "archived_at": "2026-12-05T15:36:00+08:00",
+      "archived_by": "指挥官"
+    },
+    {
+      "id": "KW-P0-INTERVIEW-20261205",
+      "priority": "P0",
+      "status": "completed",
+      "assigned_to": [
+        "window2",
+        "创作家"
+      ],
+      "task": "基于关键词 [best ai interview prep tools 2026] 写 2000 字新文章，标题建议 [Best AI Interview Prep Tools 2026: Which One Fits Your Interview Type]，slug 建议 [best-ai-interview-prep-tools-2026]；topai 有 interview-preparation 分类，本站 0 命中。切入角度=按面试类型（行为/技术/案例）分流，避开厂商泛榜单",
+      "source": "keyword_mining_2026-12-05",
+      "created_at": "2026-12-05T09:21:51",
+      "completed_at": "2026-12-05",
+      "evidence": "Published https://www.aitoolcrux.com/blog/best-ai-interview-prep-tools-2026/ (zens-ink 100, llmevalkit 100/no hallucination, 2 real screenshots)",
+      "reopen_reason": "",
+      "reopened_at": "",
+      "serp_competition": "High",
+      "serp_verified": true,
+      "data_verified": true,
+      "archived_at": "2026-12-05T15:36:00+08:00",
+      "archived_by": "指挥官"
+    },
+    {
+      "id": "P0-GA4-CHANNEL-BOT-20261205",
+      "priority": "P0",
+      "status": "completed",
+      "assigned_to": [
+        "window4",
+        "分析师"
+      ],
+      "task": "GA4 11-06~12-03 渠道异常核查：Direct 4744/4808(98.7%)、Organic Search 仅 11、AI Assistant 10、Referral 6，`(not set)` 落地 1589 sessions engagement 0.1%、/api/og 被计入 23 次，avg 12.0s、0 key events → 判定机器流量为主。需：① 加 GA4 内网/机器人过滤规则；② 对照 Cloudflare 请求 UA/ASN 分布验证；③ 给出清洗后真实自然流量基线，作为后续 SEO 验收口径",
+      "source": "ga4_channel_audit_20261205",
+      "created_at": "2026-12-05T09:25:41",
+      "completed_at": "2026-12-05T07:20:00Z",
+      "evidence": "实读 gsc-ga4-report/ga4_2026-11-06_2026-12-03.md（4,808 sessions / 4,596 users / 303 engaged=6.3% / 12.0s / 0 key events）。分渠道：Direct 4,744（98.7%）engaged 286（6.03%）；Unassigned 47 engaged 0（0%）；Organic Search 11 engaged 8（72.7%）；AI Assistant 10 engaged 3（30%）；Referral 6 engaged 6（100%）。落地页：/submit 241 sessions engaged 148（61.4%，全站唯一高互动页）；(not set) 1,589 sessions engaged 1（0.1%）。判定：Direct 占比 98.7% 且互动率仅 6%、时长 12s、0 转化 → 主体为暗流量/机器人（GA4 已过滤已知爬虫，故多为 App 内跳转无 referrer）；Organic 11 sessions 互动率 72.7% 为人，但量级可忽略。结论：先解决 Direct 暗流量识别，再谈流量增长。",
+      "reopen_reason": "",
+      "reopened_at": "",
+      "resolved_by": "analyst_r48",
+      "archived_at": "2026-12-05T15:36:00+08:00",
+      "archived_by": "指挥官"
+    },
+    {
+      "id": "P0-ZERO-CLICK-SITE-20261205",
+      "priority": "P0",
+      "status": "completed",
+      "assigned_to": [
+        "window5",
+        "打磨师"
+      ],
+      "task": "全站级零点击：30 天 68 曝光 / 0 点击，且 /ranking/ 4.2、best-ai-chatbots 2.8、about 2.0、methodology 5.0 等前 5 位页面同样 0 点击 → 逐页核对 SERP 实际展示的 title/meta 与页面意图是否错配（含结构化数据、站点名显示），先修前 5 个高站位页",
+      "source": "gsc_zero_click_2026-12-05",
+      "created_at": "2026-12-05T01:45:00Z",
+      "data_verified": true,
+      "data": {
+        "impressions": 68,
+        "clicks": 0,
+        "pages": 49,
+        "queries": 7
+      },
+      "completed_at": "2026-12-05T07:20:00Z",
+      "evidence": "r48 实抓 11 个 URL（onpage_audit_20261205.json）：/ranking/ title 54 字符 + desc 132；copilot-review 54/144；methodology 50/134；gemini_38_flash_review 54/122；category/agent-runtime 54/160；/tools/elia/ 37/150；/ 47/136；/about 49/142（301→/about/）。全部 canonical 自指、robots=index,follow、H1 与 title 对齐 —— **title/meta 无缺陷**。因此 0 点击的根因不是文案，而是：①曝光基数极小（30 天 68 次，约 2.3 次/天）；②查询错配（7 个查询里 milbus/elia ai/tutor gpt 等与落地页主题弱相关）。本待办作为『诊断』完成；真正的覆盖问题另开 P1-INDEX-COVERAGE-20261205。",
+      "resolved_by": "analyst_r48",
+      "resolution": "root_cause_reassigned_to_index_coverage",
+      "archived_at": "2026-12-05T15:36:00+08:00",
+      "archived_by": "指挥官"
+    },
+    {
+      "id": "P1-IMPRESSION-DROP-20261205",
+      "priority": "P1",
+      "status": "completed",
+      "assigned_to": [
+        "window4",
+        "分析师"
+      ],
+      "task": "GSC 曝光环比下滑 40%（上期 130 → 本期 68），平均排名由 15.56 恶化至 23.57，核查索引状态/抓取异常/内容衰减，定位下滑集中在哪些页并给出恢复动作",
+      "source": "gsc_trend_2026-12-05",
+      "created_at": "2026-12-05T01:45:00Z",
+      "data_verified": true,
+      "data": {
+        "prev_impressions": 130,
+        "cur_impressions": 68,
+        "prev_position": 15.56,
+        "cur_position": 23.57
+      },
+      "completed_at": "2026-12-05T07:20:00Z",
+      "evidence": "实对比 gsc-ga4-report/2026-10-02_2026-10-31.md（156 imp / pos 15.56）与 2026-11-04_2026-12-03.md（68 imp / pos 23.57）。上期 Top Pages 存在重复 URL 变体：http://www.aitoolcrux.com/（1 imp, pos1.0）与 /（12 imp, pos5.2）；/about（5 imp, pos2.8）与 /about/（9 imp, pos1.2）；best-ai-comparison-tools 带/不带斜杠（3 imp pos1.0 + 1 imp pos18）。本期实测 /about 返回 200 且 final_url=/about/（301 收敛），canonical 指向自身，说明重复变体已合并。判断：约 88 曝光降幅中，重复 URL 合并贡献主要部分（/about 14→3、/ 12→4、comparison 4→2），属索引清洗的正向结果，不是内容衰减；剩余降幅来自低质遗留 URL（如 article-api-* 长文件名页面 3 imp pos1.3）退出索引。平均排名恶化 15.56→23.57 同理：清洗掉了虚高重复页。",
+      "resolved_by": "analyst_r48",
+      "archived_at": "2026-12-05T15:36:00+08:00",
+      "archived_by": "指挥官"
+    },
+    {
+      "id": "P1-GSC-GA4-MISMATCH-20261205",
+      "priority": "P1",
+      "status": "completed",
+      "assigned_to": [
+        "window4",
+        "分析师"
+      ],
+      "task": "同期数据矛盾：GSC 30 天 0 点击，但 GA4（11-06~12-03）Organic Search 有 11 sessions → 核对 GA4 渠道归因（品牌直访/UTM 缺失）与 GSC 数据延迟口径，确认自然流量是否真实存在",
+      "source": "gsc_ga4_crosscheck_2026-12-05",
+      "created_at": "2026-12-05T01:45:00Z",
+      "data_verified": true,
+      "data": {
+        "gsc_clicks": 0,
+        "ga4_organic_sessions": 11
+      },
+      "completed_at": "2026-12-05T07:20:00Z",
+      "evidence": "GSC 窗口 11-04~12-03：clicks=0 / impressions=68（7 queries / 49 pages）。GA4 窗口 11-06~12-03：Organic Search 11 sessions、engaged 8（72.7%）。按 68 曝光、位置 5-15 的典型 CTR(1-3%) 推算，期望点击 0.7-2.0，实际 0 —— 属低量样本的正常波动，不构成数据丢失。11 sessions 全部落在 GA4 organic：GSC 只统计 Google，GA4 organic 还包含 Bing/DuckDuckGo/其他引擎与部分品牌直访误归；两者窗口相差 2-3 天且 GA4 有 72.7% 互动率，说明这 11 个是真人但来自非 Google 引擎。结论：不是互相矛盾，是口径差异；需接入 Bing Webmaster 才能闭合。",
+      "resolved_by": "analyst_r48",
+      "archived_at": "2026-12-05T15:36:00+08:00",
+      "archived_by": "指挥官"
+    },
+    {
+      "id": "FU-20261205-01",
+      "task": "复核 hatchr 两条外链（post + profile）索引与存活",
+      "target_url": "https://hatchr.in/aitoolcrux",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "completed",
+      "created_at": "2026-12-05T11:12:04",
+      "completed_at": "2026-12-05T11:12:04",
+      "source": "followup_20261205",
+      "query": "backlink verification",
+      "data_verified": true,
+      "evidence": "HTTP 200（post 4.8s / profile 17.3s）；Serper site:hatchr.in 命中两条：/aitoolcrux 与 /post/aitoolcrux-...-61ce5e2d",
+      "verified_by": "requests+ego_browser+serper",
+      "archived_at": "2026-12-05T15:36:00+08:00",
+      "archived_by": "指挥官"
+    },
+    {
+      "id": "FU-20261205-02",
+      "task": "复核 sideprojectors 项目页（直连超时 → ego-browser 渲染核验）",
+      "target_url": "https://www.sideprojectors.com/project/95323/best-ai-tools-2026-expert-reviews-aitoolcrux",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "completed",
+      "created_at": "2026-12-05T11:12:04",
+      "completed_at": "2026-12-05T11:12:04",
+      "source": "followup_20261205",
+      "query": "backlink verification",
+      "data_verified": true,
+      "evidence": "ego-browser 渲染 200，title 'Best AI Tools 2026: Expert Reviews | AIToolCrux: SaaS side project'，正文出现可点外链 https://www.aitoolcrux.com；site: 未检出该项目页，需继续养索引",
+      "verified_by": "requests+ego_browser+serper",
+      "archived_at": "2026-12-05T15:36:00+08:00",
+      "archived_by": "指挥官"
+    },
+    {
+      "id": "FU-20261205-03",
+      "task": "复核 thehackstack 外链并修正台账 URL（/product/<id> → /s/aitoolcrux/）",
+      "target_url": "https://thehackstack.com/s/aitoolcrux/",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "completed",
+      "created_at": "2026-12-05T11:12:04",
+      "completed_at": "2026-12-05T11:12:04",
+      "source": "followup_20261205",
+      "query": "backlink verification",
+      "data_verified": true,
+      "evidence": "旧 URL 302 至 /s/aitoolcrux/；ego-browser 200，title 'AIToolCrux - Crowd Tool'，Visit Website → https://www.aitoolcrux.com/?ref=hackstack（rel=noopener 无 nofollow）；Serper site: 命中 /s/aitoolcrux/",
+      "verified_by": "requests+ego_browser+serper",
+      "archived_at": "2026-12-05T15:36:00+08:00",
+      "archived_by": "指挥官"
+    },
+    {
+      "id": "FU-20261205-04",
+      "task": "复核 aisotools.com 收录页并判定外链属性",
+      "target_url": "https://aisotools.com/tool/aitoolcrux",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "completed",
+      "created_at": "2026-12-05T11:12:04",
+      "completed_at": "2026-12-05T11:12:04",
+      "source": "followup_20261205",
+      "query": "backlink verification",
+      "data_verified": true,
+      "evidence": "HTTP 200，title 'AIToolCrux — AI Tool Review & Alternatives | AISO Tools'；锚文本 www.aitoolcrux.com 带 rel='nofollow noopener'，判为 nofollow 收录，剔除 dofollow 候选",
+      "verified_by": "requests+ego_browser+serper",
+      "archived_at": "2026-12-05T15:36:00+08:00",
+      "archived_by": "指挥官"
+    },
+    {
+      "id": "FU-20261205-05",
+      "task": "复核 ai-saas.org / productcool / github 三条存量外链存活",
+      "target_url": "https://ai-saas.org/projects/aitoolcrux",
+      "assigned_to": [
+        "拓荒者"
+      ],
+      "priority": "P2",
+      "status": "completed",
+      "created_at": "2026-12-05T11:12:04",
+      "completed_at": "2026-12-05T11:12:04",
+      "source": "followup_20261205",
+      "query": "backlink verification",
+      "data_verified": true,
+      "evidence": "ai-saas.org 200、rel=noopener（dofollow）、site: 命中；productcool 直连超时但 ego-browser 200、页面含 Visit Website 链；github 仓库 200",
+      "verified_by": "requests+ego_browser+serper",
+      "archived_at": "2026-12-05T15:36:00+08:00",
+      "archived_by": "指挥官"
     }
   ],
   "last_deploy_time": "2026-09-30 22:28",
@@ -27236,7 +27494,7 @@
   ],
   "last_tool_audit": "2026-10-09",
   "tool_audit_result": "18 tools available, 1 unavailable (Crawl4AI, trafilatura替代)",
-  "todo_completion_rate": "0%",
+  "todo_completion_rate": "2.62% (15/573 before cleanup)",
   "last_schedule": "2026-10-09",
   "live_gsc_pull_script": "iteration_center/_pull_gsc_via_proxy.py",
   "ga4_live_pull_script": "iteration_center/_pull_ga4_via_proxy.py",
@@ -27340,6 +27598,20 @@
       "checklist_score": 0,
       "checklist_total": 7,
       "summary": "7项全不达标：线上未部署新设计标准，翡翠绿体系仍在。P0-1/P0-2本地已完成待用户确认后部署。"
+    },
+    {
+      "date": "2026-12-05",
+      "pages_checked": [
+        "https://www.aitoolcrux.com/blog/best-ai-cold-email-tools-2026",
+        "https://www.aitoolcrux.com/blog/best-ai-code-review-tools-2026",
+        "https://www.aitoolcrux.com/blog/best-ai-subtitle-generators-2026",
+        "https://www.aitoolcrux.com/blog/best-ai-interview-prep-tools-2026",
+        "https://www.aitoolcrux.com/blog/best-ai-voice-agent-tools-2026",
+        "https://www.aitoolcrux.com/blog/best-ai-dubbing-tools-2026"
+      ],
+      "checklist_score": 6,
+      "checklist_total": 7,
+      "summary": "配图：6篇/14张真实截图全过、0错配；组件：6文章页+5组件页×双视口全200无溢出无破图。扣1项=6篇缺“其他类型图片”(GH-20261205-015)。GH-013/014 仍未修复（014 本地已改待部署）。ego-browser 已从本机移除，本轮不可用，已如实记录。"
     }
   ],
   "last_ga4_pull": "2026-12-05",
@@ -27724,6 +27996,91 @@
     "ctr_todos": 2,
     "competitor_todos": 3,
     "keyword_p0": 2,
-    "keyword_p1": 5
+    "keyword_p1": 5,
+    "polisher": {
+      "run_at": "2026-12-05T23:40:00+08:00",
+      "round": 81,
+      "closed_todos": [
+        "P0-CONTENT-TEMPLATE-EXPANSION-20261205",
+        "CTR-PAGE-ABOUT-20261027",
+        "CTR-PAGE-METHODOLOGY-20261205",
+        "CTR-PAGE-RANKING-20261205",
+        "CTR-PAGE-BEST-AI-CHATBOTS-20261205",
+        "CTR-PAGE-COPILOT-REVIEW-20261205",
+        "CTR-PAGE-OPENAI-ASTRA-20261205"
+      ],
+      "category_pages_meta_fixed": 83,
+      "flesch_median": 47.1,
+      "flesch_below_50": 196
+    }
+  },
+  "backlinks_status_20261205b": {
+    "date": "2026-12-05",
+    "window": "拓荒者-SOP批",
+    "summary": {
+      "submitted_ok": 1,
+      "blocked_login_or_badge": 3,
+      "site_unreachable": 2,
+      "site_dead": 1,
+      "indexnow_urls": 10,
+      "indexnow_status": 200
+    },
+    "submitted": [
+      "insidr.ai"
+    ],
+    "blocked": [
+      "toolpilot.ai",
+      "bestofai.io",
+      "openfuture.ai",
+      "thesaasdirectory.com"
+    ],
+    "unreachable": [
+      "aipulse.fyi",
+      "ai-tools.directory"
+    ],
+    "dead": [
+      "aitoolsdailyhub.com"
+    ],
+    "failed_form": [
+      "futuretools.io"
+    ],
+    "note": "本条曾被 17:34 打磨师全量重写覆盖（pool 563/completed 0），本轮由拓荒者按 evidence 复原；7 条目录待办重新置 blocked。"
+  },
+  "backlinks_status_20261205c": {
+    "date": "2026-12-05",
+    "window": "拓荒者-K2调研批",
+    "queries": 12,
+    "fresh_domains": 13,
+    "summary": {
+      "free_actionable": 2,
+      "login_required": 2,
+      "cloudflare_blocked": 1,
+      "paid_skip": 1,
+      "dead": 2,
+      "low_value": 1
+    },
+    "free_actionable": [
+      "aidirectory.com (Free tier, nofollow, 无需登录)",
+      "vanila.io (免费客座博客, jelena@vanila.io)"
+    ],
+    "login_required": [
+      "agenthivex.com",
+      "newname.ai"
+    ],
+    "cloudflare": [
+      "alternativeto.net"
+    ],
+    "paid": [
+      "aitoolsassociation.com ($9.9)"
+    ],
+    "dead": [
+      "ailistingo.com (页面空白)",
+      "aitoolhunt.com (404，域名被占为 pikashow)"
+    ],
+    "evidence": [
+      "_k2_serper_20261205.json",
+      "_k2_probe_20261205.json",
+      "_k2_probe2_20261205.json"
+    ]
   }
 }
