@@ -5072,3 +5072,38 @@ P1 × 1 索引覆盖、P1 × 2 CTR、P1 × 3 竞品类目、P0 × 2 关键词（
 - 页面表新增 `/blog/category/ai-writing-tools`（1 imp / pos 7.0）；`/` 4→5 imp（pos 14.8→12.0）、`/about/` 3→4 imp（pos 2.0→1.8）；`/blog/stable-diffusion-review-2026/` 掉出（原 2 imp / pos 4.0）。
 - 桌面 51→52 imp（pos 20.94）、移动 17→19 imp（pos 30.68）；12-03 当日 3 imp。
 结论方向不变：**全站 30 天零点击**；上表 A/B/D 段的百分比差异不影响判断（±3 曝光量级）。本轮不新增 CTR 待办（新增页仅 1 次曝光，证据量不足以开单），列为观察项。
+
+<!-- r50-20261212 -->
+## r50 分析师数据洞察（2026-12-12，GSC 11-11~12-10 / GA4 11-13~12-10，均为 Actions 实拉）
+
+### A【P1】自然搜索曝光连续两期下滑：117 → 72 → 67，点击 30 天仍为 0
+- 本期 impressions 67（上期 117，-42.7%），avg pos 24.48（上期 24.06，继续变差）。
+- 29 天中 7 天曝光为 0，峰值 2026-11-16 仅 7 次。
+- 判定：站点内容量在增（sitemap 971 URL），但曝光在跌 → 问题在**索引/抓取与页面质量**，不是产量。不要把“再写文章”当解药。
+
+### B【P0】/submit 页吸收 58% 的全站互动，却没有一个转化事件
+- GA4：`/submit` 357 sessions / 236 engaged（66.1%）；全站 engaged 406 → 该页占 **58.1%**。
+- 但 Key Events = 0，无法区分“真实提交者”与“自动化灌库”。这是当前唯一有真实行为密度的页面，必须先定量。
+
+### C【P1】暗流量结构变化：剔除新加坡后互动率 16.2% → 23.7%
+- Singapore 2754 sessions（62.6%）互动 0.5%；US 1189（21.6%）、China 240（22.5%）。
+- `(direct)/(none)` 仍是绝对主力（Direct 4345 sessions，385 engaged）。
+- 结论修正：r49 的“98.7% 暗流量”仍成立，但**真实受众互动率在改善（16.2%→23.7%）**；新加坡占比从 62.8% 降至 62.6%。
+
+### D【P1】CTR 机会（rank 5-15、CTR<3%）
+- 本期新开单 2 条：`/blog/stable-diffusion-review-2026/`（imp 3，pos 5.7）、`/blog/openai_astra_review/`（imp 2，pos 8.0），均 CTR 0.0% → window5。
+- `/blog/microsoft-365-copilot-review-2026/`（imp 5，pos 6.4）已于 2026-12-05 完成 title/meta 优化，**不重复开单**；2 周后若 CTR 仍 0，需复查是否为排名位置问题。
+- 其余候选（video-editors imp1/pos8.0、paid-ai-tools imp1/pos10.0、notion-ai imp1/pos7.0、gemini imp1/pos9.0、category 页 imp1）曝光 ≤1，证据量不足，留观察。
+
+### E【P1】索引覆盖：sitemap 971 URL，报告仅暴露 Top 20 页
+- 结构：tools 533、blog 352、category 17、subcategory 37、compare 11、alternatives 9。
+- Top 20 曝光页中：blog 15、根/关于/政策 3、blog/category 2；**/tools/ 0 页、/compare/ 0 页、/alternatives/ 0 页**——最高商业意图模板集体零曝光。
+- 口径限制：fetch_gsc.py 只写 Top 20 页，无法得出全量“有曝光页数”；本期覆盖率只能报下限 2.06%。
+
+### F【P1】竞品缺口（实抓：futurepedia 50 分类 / topai 17 分类，均 200）
+- 分类缺口 53 行（含同义），语义去重后真实缺口见 `competitor_analysis_2026-12-12.md`。
+- 关键判断：presentations / education 属“有文章、无分类聚合页”；shopping-assistants / aggregators 属“文章与分类皆 0”。
+
+### G【P0】GSC 数据管线已验证可用
+- 12-12 01:04 UTC dispatch 两个 workflow，均 `completed/success`，产出 commit 66ee9ef（GSC）与 01d0841（GA4）。
+- 旧结论“数据断供 9 天”不成立：12-11 已有 11-10~12-09 数据；本期只是把窗口推进到 12-10。

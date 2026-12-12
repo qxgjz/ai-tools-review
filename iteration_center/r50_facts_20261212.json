@@ -1,0 +1,208 @@
+{
+ "generated_at": "2026-12-12T09:09:11+08:00",
+ "gsc": {
+  "clicks": 0,
+  "impressions": 67,
+  "prev_impressions": 117,
+  "avg_pos": 24.48,
+  "period": "2026-11-11~2026-12-10",
+  "pages_rows": 20,
+  "queries_rows": 7,
+  "device": {
+   "DESKTOP": {
+    "imp": 43,
+    "pos": 21.81
+   },
+   "MOBILE": {
+    "imp": 24,
+    "pos": 29.25
+   }
+  },
+  "daily_zero_days": 7,
+  "daily_days": 29,
+  "peak": {
+   "d": "2026-11-16",
+   "imp": 7
+  }
+ },
+ "ga4": {
+  "sessions": 4402,
+  "users": 4197,
+  "engaged": 406,
+  "rate": 9.2,
+  "dur": 16.6,
+  "key_events": 0,
+  "period": "2026-11-13~2026-12-10",
+  "singapore": {
+   "c": "Singapore",
+   "sess": 2754,
+   "eng": 15,
+   "rate": "0.5%"
+  },
+  "us": {
+   "c": "United States",
+   "sess": 1189,
+   "eng": 257,
+   "rate": "21.6%"
+  },
+  "non_sg_sessions": 1648,
+  "non_sg_engaged": 391,
+  "non_sg_rate": 23.7,
+  "submit": {
+   "page": "/submit",
+   "sess": 357,
+   "eng": 236,
+   "rate": "66.1%"
+  },
+  "submit_share_of_engaged": 58.1,
+  "channels": [
+   {
+    "ch": "Direct",
+    "sess": 4345,
+    "eng": 385,
+    "ke": 0
+   },
+   {
+    "ch": "Unassigned",
+    "sess": 34,
+    "eng": 2,
+    "ke": 0
+   },
+   {
+    "ch": "Organic Search",
+    "sess": 14,
+    "eng": 10,
+    "ke": 0
+   },
+   {
+    "ch": "AI Assistant",
+    "sess": 6,
+    "eng": 3,
+    "ke": 0
+   },
+   {
+    "ch": "Referral",
+    "sess": 6,
+    "eng": 6,
+    "ke": 0
+   }
+  ],
+  "devices": [
+   {
+    "d": "desktop",
+    "sess": 3793,
+    "eng": 331,
+    "rate": "8.7%"
+   },
+   {
+    "d": "mobile",
+    "sess": 645,
+    "eng": 74,
+    "rate": "11.5%"
+   }
+  ]
+ },
+ "sitemap": {
+  "url_count": 971,
+  "buckets": {
+   "home": 1,
+   "ranking": 1,
+   "compare": 11,
+   "free-ai-tools-guide": 1,
+   "generator": 1,
+   "blog": 352,
+   "authors": 1,
+   "about": 1,
+   "contact": 1,
+   "disclosure": 1,
+   "privacy": 1,
+   "terms": 1,
+   "methodology": 1,
+   "ai-policy": 1,
+   "alternatives": 9,
+   "tools": 533,
+   "category": 17,
+   "subcategory": 37
+  },
+  "coverage_lower_bound_pct": 2.06
+ },
+ "ctr_candidates": [
+  {
+   "url": "/blog/microsoft-365-copilot-review-2026/",
+   "clicks": 0,
+   "imp": 5,
+   "ctr": "0.0%",
+   "pos": 6.4
+  },
+  {
+   "url": "/blog/stable-diffusion-review-2026/",
+   "clicks": 0,
+   "imp": 3,
+   "ctr": "0.0%",
+   "pos": 5.7
+  },
+  {
+   "url": "/blog/openai_astra_review/",
+   "clicks": 0,
+   "imp": 2,
+   "ctr": "0.0%",
+   "pos": 8.0
+  },
+  {
+   "url": "/blog/best-ai-video-editors-2026/",
+   "clicks": 0,
+   "imp": 1,
+   "ctr": "0.0%",
+   "pos": 8.0
+  },
+  {
+   "url": "/blog/best-paid-ai-tools-worth-buying-2026/",
+   "clicks": 0,
+   "imp": 1,
+   "ctr": "0.0%",
+   "pos": 10.0
+  },
+  {
+   "url": "/blog/category/ai-writing-tools",
+   "clicks": 0,
+   "imp": 1,
+   "ctr": "0.0%",
+   "pos": 7.0
+  },
+  {
+   "url": "/blog/category/guide/",
+   "clicks": 0,
+   "imp": 1,
+   "ctr": "0.0%",
+   "pos": 5.0
+  },
+  {
+   "url": "/blog/gemini_38_flash_review/",
+   "clicks": 0,
+   "imp": 1,
+   "ctr": "0.0%",
+   "pos": 9.0
+  },
+  {
+   "url": "/blog/notion-ai-review-2026/",
+   "clicks": 0,
+   "imp": 1,
+   "ctr": "0.0%",
+   "pos": 7.0
+  }
+ ],
+ "easy_wins": [
+  {
+   "q": "outlines github",
+   "clicks": 0,
+   "imp": 1,
+   "ctr": "0.0%",
+   "pos": 41.0
+  }
+ ],
+ "competitor": {
+  "futurepedia_categories": 50,
+  "topai_categories": 17,
+  "raw_gap_rows": 53
+ }
+}

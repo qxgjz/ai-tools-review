@@ -1,0 +1,384 @@
+{
+ "fetched_at": "2026-12-12T09:06:01.394962+08:00",
+ "sources": {
+  "futurepedia": {
+   "url": "https://futurepedia.io/ai-tools",
+   "status": 200,
+   "bytes": 248850,
+   "categories": [
+    "ai-agents",
+    "ai-detection",
+    "art",
+    "audio-editing",
+    "audio-generators",
+    "automations",
+    "avatar-generator",
+    "business",
+    "cartoon-generators",
+    "chatbots",
+    "code",
+    "code-assistant",
+    "copywriting-assistant",
+    "design-generators",
+    "finance",
+    "gaming",
+    "health",
+    "image",
+    "image-editing",
+    "image-generators",
+    "logo-generator",
+    "marketing",
+    "misc-tools",
+    "music-generator",
+    "no-code",
+    "paraphrasing",
+    "personal-assistant",
+    "portrait-generators",
+    "presentations",
+    "productivity",
+    "project-management",
+    "prompt-generators",
+    "research-assistant",
+    "social-media",
+    "spreadsheet-assistant",
+    "sql-assistant",
+    "storyteller",
+    "text-generators",
+    "text-to-image",
+    "text-to-speech",
+    "text-to-video",
+    "transcriber",
+    "translators",
+    "video",
+    "video-editing",
+    "video-enhancer",
+    "video-generators",
+    "website-builders",
+    "workflows",
+    "writing-generators"
+   ],
+   "count": 50
+  },
+  "topai": {
+   "url": "https://topai.tools",
+   "status": 200,
+   "bytes": 142365,
+   "categories": [
+    "aggregators",
+    "ai-assistant",
+    "chatbot-builder",
+    "code-assistant",
+    "content-creation",
+    "education",
+    "image-generation",
+    "life-assistant",
+    "music",
+    "personal-assistant",
+    "presentations",
+    "search-engine",
+    "shopping-assistants",
+    "speech-to-text",
+    "study-assistant",
+    "video-generation",
+    "writing-assistant"
+   ],
+   "count": 17
+  }
+ },
+ "own": {
+  "status": 200,
+  "bytes": 171260,
+  "url_count": 971,
+  "buckets": {
+   "home": 1,
+   "ranking": 1,
+   "compare": 11,
+   "free-ai-tools-guide": 1,
+   "generator": 1,
+   "blog": 352,
+   "authors": 1,
+   "about": 1,
+   "contact": 1,
+   "disclosure": 1,
+   "privacy": 1,
+   "terms": 1,
+   "methodology": 1,
+   "ai-policy": 1,
+   "alternatives": 9,
+   "tools": 533,
+   "category": 17,
+   "subcategory": 37
+  },
+  "category_urls": [
+   "agent",
+   "agent-framework",
+   "agent-memory",
+   "agent-orchestration",
+   "agent-platforms",
+   "agent-runtime",
+   "ai-search",
+   "audio",
+   "autonomous-agents",
+   "blog-writers",
+   "chat",
+   "code",
+   "code-assistants",
+   "code-review",
+   "database",
+   "deployment",
+   "deployment-platforms",
+   "design",
+   "dev-tools",
+   "document-ai",
+   "email",
+   "evaluation",
+   "evaluation-tools",
+   "general-assistants",
+   "image",
+   "knowledge-bases",
+   "knowledge-management",
+   "llm-frameworks",
+   "llm-monitoring",
+   "memory",
+   "multi-agent",
+   "note-taking",
+   "observability",
+   "productivity",
+   "project-management",
+   "prompt-engineering",
+   "rag",
+   "rag-frameworks",
+   "research-tools",
+   "search",
+   "search-assistants",
+   "task-automation",
+   "testing",
+   "text-to-image",
+   "text-to-video",
+   "ui-design",
+   "vector-databases",
+   "vector-db",
+   "video",
+   "voice-generators",
+   "web-agents",
+   "workflow-automation",
+   "writing"
+  ],
+  "category_count": 53
+ },
+ "gaps": [
+  {
+   "source": "futurepedia",
+   "competitor_category": "ai-agents"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "ai-detection"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "audio-editing"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "automations"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "avatar-generator"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "business"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "cartoon-generators"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "chatbots"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "code-assistant"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "copywriting-assistant"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "finance"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "gaming"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "health"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "image-editing"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "logo-generator"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "marketing"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "misc-tools"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "music-generator"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "no-code"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "paraphrasing"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "personal-assistant"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "portrait-generators"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "presentations"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "prompt-generators"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "research-assistant"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "social-media"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "spreadsheet-assistant"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "sql-assistant"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "storyteller"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "text-generators"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "text-to-speech"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "transcriber"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "translators"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "video-enhancer"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "website-builders"
+  },
+  {
+   "source": "futurepedia",
+   "competitor_category": "workflows"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "aggregators"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "ai-assistant"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "chatbot-builder"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "code-assistant"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "content-creation"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "education"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "image-generation"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "life-assistant"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "music"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "personal-assistant"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "presentations"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "search-engine"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "shopping-assistants"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "speech-to-text"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "study-assistant"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "video-generation"
+  },
+  {
+   "source": "topai",
+   "competitor_category": "writing-assistant"
+  }
+ ],
+ "gap_count": 53
+}

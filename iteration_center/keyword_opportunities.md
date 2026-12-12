@@ -1,4 +1,4 @@
-# 关键词机会报告 - 2026-10-14
+﻿# 关键词机会报告 - 2026-10-14
 
 > 生成时间: 2026-10-14T18:32:09
 > Total keywords analyzed: 18
@@ -846,3 +846,31 @@ Total keywords analyzed: 累计 70+（r29 起 SERP 验证口径），本轮 SERP
 - `ai programing`（pos 67）→ 归入 P1 拼写变体优化。
 - 其余查询排名 68-91，暂不投入。
 
+<!-- r50-20261212-kw -->
+## r50 关键词挖掘（2026-12-12）
+
+**Total keywords analyzed: 15**（P0 3 / P1 5 / P2 7）。搜索量为**预估**，依据为竞品分类覆盖 + SERP 实搜竞争度，非 GSC 官方量级。
+
+### P0（已 SERP 验证，写入 state）
+
+| 关键词 | 建议标题 | slug | SERP 竞争度 | 依据 |
+|---|---|---|---|---|
+| ai shopping assistant | Best AI Shopping Assistants in 2026 (ChatGPT vs Perplexity vs Rufus) | /blog/best-ai-shopping-assistants-2026/ | High | TopAI 有分类；SERP 前 10 为 Amazon 官方 + 4 家评测站 |
+| ai humanizer | Best AI Humanizers in 2026: Detector Pass Rates Tested | /blog/best-ai-humanizers-2026/ | High | 0 文章；benchmark 站占满 SERP，缺独立横评 |
+| ai presentation maker | Best AI Presentation Makers in 2026: PPTX Export Tested | /blog/best-ai-presentation-makers-2026/ | High | 双竞品有分类；本站 3 篇旧文未聚合 |
+
+### P1（未 SERP 验证，按竞品缺口）
+
+| 关键词 | 现状 | 动作 | slug |
+|---|---|---|---|
+| ai image editing tools | 2 篇（best-ai-image-editing-tools / photo-editors），无 image-editing 分类 | 建分税聚合 + 更新 2026 | /category/image-editing |
+| ai spreadsheet assistant | 1 篇（best-ai-spreadsheet-tools-2026） | 刷新 + 补 Excel Copilot 实测 | /blog/best-ai-spreadsheet-tools-2026/ |
+| ai sql assistant | 2 篇重复（sql-generators / sql-tools） | 合并 301 + 单一 canonical | /blog/best-ai-sql-tools-2026/ |
+| ai logo generator free | 1 篇（best-ai-logo-generators-2026） | 补免费额度对比段 | /blog/best-ai-logo-generators-2026/ |
+| ai tool aggregator | 0 篇 | 低优先，先不做长文 | - |
+
+### P2（7 个，仅登记）
+ai transcriber、ai website builder、ai no-code、ai avatar generator、ai story generator、ai translator、ai prompt generator —— 均已有文章，属“刷新/聚合”而非新增。
+
+### GSC Easy Wins
+排名 20-50 且有曝光：仅 `outlines github`（pos 41，1 曝光）→ 不足 5 个，按 SOP 跳过本轮 Easy Wins 批次。
