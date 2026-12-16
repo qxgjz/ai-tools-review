@@ -1,6 +1,6 @@
 # AIToolCrux Context (auto-generated)
 
-> Generated: 2026-12-16 08:04 UTC
+> Generated: 2026-12-16 23:26 UTC
 > This file is auto-updated by GitHub Actions (context-update.yml)
 
 ## Core Info
@@ -47,11 +47,11 @@
 
 | Metric | Value |
 |--------|-------|
-| Clicks | N/A |
-| Impressions | N/A |
-| CTR | N/A |
-| Avg Ranking | N/A |
-| Report | geo_proof_ledger_20261028.md |
+| Clicks | 0 |
+| Impressions | 166 |
+| CTR | 0.00% |
+| Avg Ranking | 14.61 |
+| Report | latest_report_2026-10-27.md |
 
 ## Audit Findings (pending)
 
