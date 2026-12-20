@@ -1,6 +1,6 @@
 # AIToolCrux Context (auto-generated)
 
-> Generated: 2026-12-19 20:17 UTC
+> Generated: 2026-12-20 20:35 UTC
 > This file is auto-updated by GitHub Actions (context-update.yml)
 
 ## Core Info
@@ -47,11 +47,11 @@
 
 | Metric | Value |
 |--------|-------|
-| Clicks | N/A |
-| Impressions | N/A |
-| CTR | N/A |
-| Avg Ranking | N/A |
-| Report | latest_report.md |
+| Clicks | 7 |
+| Impressions | 1506 |
+| CTR | 0.46% |
+| Avg Ranking | 23.87 |
+| Report | prev_gsc.md |
 
 ## Audit Findings (pending)
 
