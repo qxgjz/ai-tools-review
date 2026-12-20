@@ -1,24 +1,31 @@
 {
-  "generatedAt": "2026-12-19T20:55:06.701Z",
+  "generatedAt": "2026-12-20T11:40:15.994Z",
   "pages": [
     {
       "url": "/",
-      "performance": 80,
-      "lcp": "3.4 s",
+      "performance": 61,
+      "lcp": "4.3 s",
       "inp": null,
       "cls": "0"
     },
     {
       "url": "/",
       "performance": 84,
-      "lcp": "4.1 s",
+      "lcp": "4.2 s",
       "inp": null,
       "cls": "0"
     },
     {
       "url": "/",
-      "performance": 82,
-      "lcp": "4.4 s",
+      "performance": 83,
+      "lcp": "4.3 s",
+      "inp": null,
+      "cls": "0"
+    },
+    {
+      "url": "/blog/perplexity-review-2026/",
+      "performance": 76,
+      "lcp": "5.0 s",
       "inp": null,
       "cls": "0"
     },
@@ -32,55 +39,48 @@
     {
       "url": "/blog/perplexity-review-2026/",
       "performance": 76,
-      "lcp": "5.3 s",
-      "inp": null,
-      "cls": "0"
-    },
-    {
-      "url": "/blog/perplexity-review-2026/",
-      "performance": 76,
-      "lcp": "5.3 s",
+      "lcp": "5.2 s",
       "inp": null,
       "cls": "0"
     },
     {
       "url": "/compare/",
-      "performance": 82,
-      "lcp": "4.4 s",
-      "inp": null,
-      "cls": "0"
-    },
-    {
-      "url": "/compare/",
-      "performance": 79,
+      "performance": 78,
       "lcp": "4.7 s",
       "inp": null,
       "cls": "0"
     },
     {
       "url": "/compare/",
-      "performance": 74,
-      "lcp": "4.6 s",
+      "performance": 80,
+      "lcp": "4.5 s",
+      "inp": null,
+      "cls": "0"
+    },
+    {
+      "url": "/compare/",
+      "performance": 82,
+      "lcp": "4.3 s",
       "inp": null,
       "cls": "0"
     },
     {
       "url": "/tools/midjourney/",
       "performance": 72,
-      "lcp": "6.2 s",
+      "lcp": "6.7 s",
       "inp": null,
       "cls": "0"
     },
     {
       "url": "/tools/midjourney/",
-      "performance": 73,
+      "performance": 72,
       "lcp": "6.0 s",
       "inp": null,
       "cls": "0"
     },
     {
       "url": "/tools/midjourney/",
-      "performance": 73,
+      "performance": 74,
       "lcp": "6.1 s",
       "inp": null,
       "cls": "0"
