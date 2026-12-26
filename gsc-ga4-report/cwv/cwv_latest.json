@@ -1,24 +1,31 @@
 {
-  "generatedAt": "2026-12-25T22:30:54.669Z",
+  "generatedAt": "2026-12-26T12:28:09.642Z",
   "pages": [
     {
       "url": "/",
-      "performance": 62,
-      "lcp": "4.7 s",
+      "performance": 81,
+      "lcp": "3.3 s",
       "inp": null,
       "cls": "0"
     },
     {
       "url": "/",
       "performance": 80,
-      "lcp": "4.4 s",
+      "lcp": "4.5 s",
       "inp": null,
       "cls": "0"
     },
     {
       "url": "/",
-      "performance": 81,
-      "lcp": "4.4 s",
+      "performance": 83,
+      "lcp": "4.3 s",
+      "inp": null,
+      "cls": "0"
+    },
+    {
+      "url": "/blog/perplexity-review-2026/",
+      "performance": 76,
+      "lcp": "5.2 s",
       "inp": null,
       "cls": "0"
     },
@@ -31,15 +38,8 @@
     },
     {
       "url": "/blog/perplexity-review-2026/",
-      "performance": 78,
-      "lcp": "4.9 s",
-      "inp": null,
-      "cls": "0"
-    },
-    {
-      "url": "/blog/perplexity-review-2026/",
-      "performance": 77,
-      "lcp": "5.0 s",
+      "performance": 75,
+      "lcp": "5.4 s",
       "inp": null,
       "cls": "0"
     },
@@ -52,7 +52,7 @@
     },
     {
       "url": "/compare/",
-      "performance": 78,
+      "performance": 77,
       "lcp": "4.7 s",
       "inp": null,
       "cls": "0"
@@ -66,14 +66,7 @@
     },
     {
       "url": "/tools/midjourney/",
-      "performance": 73,
-      "lcp": "5.8 s",
-      "inp": null,
-      "cls": "0"
-    },
-    {
-      "url": "/tools/midjourney/",
-      "performance": 72,
+      "performance": 75,
       "lcp": "6.0 s",
       "inp": null,
       "cls": "0"
@@ -81,7 +74,14 @@
     {
       "url": "/tools/midjourney/",
       "performance": 73,
-      "lcp": "5.9 s",
+      "lcp": "5.8 s",
+      "inp": null,
+      "cls": "0"
+    },
+    {
+      "url": "/tools/midjourney/",
+      "performance": 73,
+      "lcp": "6.0 s",
       "inp": null,
       "cls": "0"
     }
