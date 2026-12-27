@@ -1,6 +1,6 @@
 # AIToolCrux Context (auto-generated)
 
-> Generated: 2026-12-26 20:56 UTC
+> Generated: 2026-12-27 21:27 UTC
 > This file is auto-updated by GitHub Actions (context-update.yml)
 
 ## Core Info
