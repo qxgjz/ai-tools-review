@@ -1,66 +1,73 @@
 {
-  "generatedAt": "2026-12-30T13:42:39.369Z",
+  "generatedAt": "2026-12-30T23:18:27.705Z",
   "pages": [
     {
       "url": "/",
       "performance": 69,
-      "lcp": "4.7 s",
+      "lcp": "3.4 s",
       "inp": null,
       "cls": "0"
     },
     {
       "url": "/",
-      "performance": 80,
+      "performance": 78,
       "lcp": "4.6 s",
       "inp": null,
       "cls": "0"
     },
     {
       "url": "/",
-      "performance": 81,
-      "lcp": "4.4 s",
+      "performance": 78,
+      "lcp": "4.6 s",
       "inp": null,
       "cls": "0"
     },
     {
       "url": "/blog/perplexity-review-2026/",
-      "performance": 75,
+      "performance": 71,
       "lcp": "5.3 s",
       "inp": null,
       "cls": "0"
     },
     {
       "url": "/blog/perplexity-review-2026/",
-      "performance": 79,
-      "lcp": "4.7 s",
+      "performance": 74,
+      "lcp": "5.2 s",
       "inp": null,
       "cls": "0"
     },
     {
       "url": "/blog/perplexity-review-2026/",
-      "performance": 75,
+      "performance": 73,
       "lcp": "5.3 s",
-      "inp": null,
-      "cls": "0"
-    },
-    {
-      "url": "/compare/",
-      "performance": 68,
-      "lcp": "5.6 s",
-      "inp": null,
-      "cls": "0"
-    },
-    {
-      "url": "/compare/",
-      "performance": 81,
-      "lcp": "4.4 s",
       "inp": null,
       "cls": "0"
     },
     {
       "url": "/compare/",
       "performance": 76,
-      "lcp": "5.0 s",
+      "lcp": "4.6 s",
+      "inp": null,
+      "cls": "0"
+    },
+    {
+      "url": "/compare/",
+      "performance": 74,
+      "lcp": "4.9 s",
+      "inp": null,
+      "cls": "0"
+    },
+    {
+      "url": "/compare/",
+      "performance": 72,
+      "lcp": "5.1 s",
+      "inp": null,
+      "cls": "0"
+    },
+    {
+      "url": "/tools/midjourney/",
+      "performance": 70,
+      "lcp": "6.1 s",
       "inp": null,
       "cls": "0"
     },
@@ -73,15 +80,8 @@
     },
     {
       "url": "/tools/midjourney/",
-      "performance": 73,
-      "lcp": "5.9 s",
-      "inp": null,
-      "cls": "0"
-    },
-    {
-      "url": "/tools/midjourney/",
-      "performance": 75,
-      "lcp": "5.7 s",
+      "performance": 71,
+      "lcp": "6.0 s",
       "inp": null,
       "cls": "0"
     }
